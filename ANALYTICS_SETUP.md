@@ -1,0 +1,3 @@
+1. Create an Umami Cloud Hobby account yourself (or use a self-hosted Umami instance) and add `calverk.com` as a website; keep the configuration empty until approved.
+2. In `site-config.js`, set `ANALYTICS.provider` to `umami`, `endpoint` to the HTTPS tracker script URL from Umami's install snippet, and `websiteId` to the actual website ID. Local and file previews always stay offline.
+3. Review the privacy notice and data-processing terms before publishing. On the approved live site, confirm pageviews plus the six click events in Umami; the payload excludes personal fields, query strings, referrer and clipboard content. The receiving server still sees the connection IP.

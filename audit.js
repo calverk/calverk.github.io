@@ -44,6 +44,7 @@ startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
   orbit.minDistance=4; orbit.maxDistance=310;
   let flight=null, selected=null, dirty=true;
   function go(id, instant=false) {
+    if (id && id!==selected && colors.has(id) && !instant) window.calverkTrack?.('click_member_diff',{member:'M'+id});
     selected=id; sleeve.material.emissive.setHex(id===106?0x155d47:0);
     const target=id ? center(id) : vec(0,-9,0);
     const distance=id ? (id===82?36:24) : 132;
