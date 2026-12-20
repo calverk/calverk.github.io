@@ -1,0 +1,4442 @@
+[
+  {
+    "id": "1.001",
+    "section": "Original",
+    "case": "AB amplitude",
+    "status": "PASS",
+    "expected": 1.5,
+    "actual": 1.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.002",
+    "section": "Original",
+    "case": "AB mean",
+    "status": "PASS",
+    "expected": -0.5,
+    "actual": -0.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.003",
+    "section": "Original",
+    "case": "AB weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.004",
+    "section": "Original",
+    "case": "BC amplitude",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.005",
+    "section": "Original",
+    "case": "BC mean",
+    "status": "PASS",
+    "expected": -1.0,
+    "actual": -1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.006",
+    "section": "Original",
+    "case": "BC weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.007",
+    "section": "Original",
+    "case": "EF amplitude",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.008",
+    "section": "Original",
+    "case": "EF mean",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.009",
+    "section": "Original",
+    "case": "EF weight",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.010",
+    "section": "Original",
+    "case": "CD amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.011",
+    "section": "Original",
+    "case": "CD mean",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.012",
+    "section": "Original",
+    "case": "CD weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.013",
+    "section": "Original",
+    "case": "DG amplitude",
+    "status": "PASS",
+    "expected": 4.5,
+    "actual": 4.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.014",
+    "section": "Original",
+    "case": "DG mean",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.015",
+    "section": "Original",
+    "case": "DG weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.016",
+    "section": "Original",
+    "case": "GH amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.017",
+    "section": "Original",
+    "case": "GH mean",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.018",
+    "section": "Original",
+    "case": "GH weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.019",
+    "section": "Original",
+    "case": "HI amplitude",
+    "status": "PASS",
+    "expected": 3.0,
+    "actual": 3.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.020",
+    "section": "Original",
+    "case": "HI mean",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.021",
+    "section": "Original",
+    "case": "HI weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.022",
+    "section": "Original",
+    "case": "Pair count",
+    "status": "PASS",
+    "expected": 7.0,
+    "actual": 7.0,
+    "unit": "pairs",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.023",
+    "section": "Original",
+    "case": "Travel",
+    "status": "PASS",
+    "expected": 46.0,
+    "actual": 46.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.024",
+    "section": "Original",
+    "case": "Quadratic sum",
+    "status": "PASS",
+    "expected": 151.0,
+    "actual": 151.0,
+    "unit": "level^2",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.025",
+    "section": "Sign inversion",
+    "case": "AB amplitude",
+    "status": "PASS",
+    "expected": 1.5,
+    "actual": 1.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.026",
+    "section": "Sign inversion",
+    "case": "AB mean",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.027",
+    "section": "Sign inversion",
+    "case": "AB weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.028",
+    "section": "Sign inversion",
+    "case": "BC amplitude",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.029",
+    "section": "Sign inversion",
+    "case": "BC mean",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.030",
+    "section": "Sign inversion",
+    "case": "BC weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.031",
+    "section": "Sign inversion",
+    "case": "EF amplitude",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.032",
+    "section": "Sign inversion",
+    "case": "EF mean",
+    "status": "PASS",
+    "expected": -1.0,
+    "actual": -1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.033",
+    "section": "Sign inversion",
+    "case": "EF weight",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.034",
+    "section": "Sign inversion",
+    "case": "CD amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.035",
+    "section": "Sign inversion",
+    "case": "CD mean",
+    "status": "PASS",
+    "expected": -1.0,
+    "actual": -1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.036",
+    "section": "Sign inversion",
+    "case": "CD weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.037",
+    "section": "Sign inversion",
+    "case": "DG amplitude",
+    "status": "PASS",
+    "expected": 4.5,
+    "actual": 4.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.038",
+    "section": "Sign inversion",
+    "case": "DG mean",
+    "status": "PASS",
+    "expected": -0.5,
+    "actual": -0.5,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.039",
+    "section": "Sign inversion",
+    "case": "DG weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.040",
+    "section": "Sign inversion",
+    "case": "GH amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.041",
+    "section": "Sign inversion",
+    "case": "GH mean",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.042",
+    "section": "Sign inversion",
+    "case": "GH weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.043",
+    "section": "Sign inversion",
+    "case": "HI amplitude",
+    "status": "PASS",
+    "expected": 3.0,
+    "actual": 3.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.044",
+    "section": "Sign inversion",
+    "case": "HI mean",
+    "status": "PASS",
+    "expected": -1.0,
+    "actual": -1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.045",
+    "section": "Sign inversion",
+    "case": "HI weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.046",
+    "section": "Sign inversion",
+    "case": "Pair count",
+    "status": "PASS",
+    "expected": 7.0,
+    "actual": 7.0,
+    "unit": "pairs",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.047",
+    "section": "Sign inversion",
+    "case": "Travel",
+    "status": "PASS",
+    "expected": 46.0,
+    "actual": 46.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.048",
+    "section": "Sign inversion",
+    "case": "Quadratic sum",
+    "status": "PASS",
+    "expected": 151.0,
+    "actual": 151.0,
+    "unit": "level^2",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.049",
+    "section": "Double scale",
+    "case": "AB amplitude",
+    "status": "PASS",
+    "expected": 3.0,
+    "actual": 3.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.050",
+    "section": "Double scale",
+    "case": "AB mean",
+    "status": "PASS",
+    "expected": -1.0,
+    "actual": -1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.051",
+    "section": "Double scale",
+    "case": "AB weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.052",
+    "section": "Double scale",
+    "case": "BC amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.053",
+    "section": "Double scale",
+    "case": "BC mean",
+    "status": "PASS",
+    "expected": -2.0,
+    "actual": -2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.054",
+    "section": "Double scale",
+    "case": "BC weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.055",
+    "section": "Double scale",
+    "case": "EF amplitude",
+    "status": "PASS",
+    "expected": 4.0,
+    "actual": 4.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.056",
+    "section": "Double scale",
+    "case": "EF mean",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.057",
+    "section": "Double scale",
+    "case": "EF weight",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.058",
+    "section": "Double scale",
+    "case": "CD amplitude",
+    "status": "PASS",
+    "expected": 8.0,
+    "actual": 8.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.059",
+    "section": "Double scale",
+    "case": "CD mean",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.060",
+    "section": "Double scale",
+    "case": "CD weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.061",
+    "section": "Double scale",
+    "case": "DG amplitude",
+    "status": "PASS",
+    "expected": 9.0,
+    "actual": 9.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.062",
+    "section": "Double scale",
+    "case": "DG mean",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.063",
+    "section": "Double scale",
+    "case": "DG weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.064",
+    "section": "Double scale",
+    "case": "GH amplitude",
+    "status": "PASS",
+    "expected": 8.0,
+    "actual": 8.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.065",
+    "section": "Double scale",
+    "case": "GH mean",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.066",
+    "section": "Double scale",
+    "case": "GH weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.067",
+    "section": "Double scale",
+    "case": "HI amplitude",
+    "status": "PASS",
+    "expected": 6.0,
+    "actual": 6.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.068",
+    "section": "Double scale",
+    "case": "HI mean",
+    "status": "PASS",
+    "expected": 2.0,
+    "actual": 2.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.069",
+    "section": "Double scale",
+    "case": "HI weight",
+    "status": "PASS",
+    "expected": 0.5,
+    "actual": 0.5,
+    "unit": "cycles",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.070",
+    "section": "Double scale",
+    "case": "Pair count",
+    "status": "PASS",
+    "expected": 7.0,
+    "actual": 7.0,
+    "unit": "pairs",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.071",
+    "section": "Double scale",
+    "case": "Travel",
+    "status": "PASS",
+    "expected": 92.0,
+    "actual": 92.0,
+    "unit": "level",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "1.072",
+    "section": "Double scale",
+    "case": "Quadratic sum",
+    "status": "PASS",
+    "expected": 604.0,
+    "actual": 604.0,
+    "unit": "level^2",
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+  },
+  {
+    "id": "2.001",
+    "section": "AIR S-N range",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 601.5199005290098,
+    "actual": 601.5199005290101,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.002",
+    "section": "AIR S-N amplitude",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 300.7599502645049,
+    "actual": 300.75995026450505,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.003",
+    "section": "AIR S-N range",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 338.2594979918503,
+    "actual": 338.2594979918505,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.004",
+    "section": "AIR S-N amplitude",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 169.12974899592515,
+    "actual": 169.12974899592524,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.005",
+    "section": "AIR S-N range",
+    "case": "B1 / 1e6",
+    "status": "PASS",
+    "expected": 190.21729435895935,
+    "actual": 190.21729435895946,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.006",
+    "section": "AIR S-N amplitude",
+    "case": "B1 / 1e6",
+    "status": "PASS",
+    "expected": 95.10864717947968,
+    "actual": 95.10864717947973,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.007",
+    "section": "AIR S-N range",
+    "case": "B1 / 1e7",
+    "status": "FAIL",
+    "expected": 106.9670453839399,
+    "actual": 106.95473105661608,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.008",
+    "section": "AIR S-N amplitude",
+    "case": "B1 / 1e7",
+    "status": "FAIL",
+    "expected": 53.48352269196995,
+    "actual": 53.47736552830804,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.009",
+    "section": "Direct knee life",
+    "case": "air / B1",
+    "status": "FAIL",
+    "expected": 10000000.0,
+    "actual": 9994245.193792822,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.010",
+    "section": "Printed limits",
+    "case": "air / B1",
+    "status": "REVIEW",
+    "expected": 106.97,
+    "actual": 106.95473105661608,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.011",
+    "section": "AIR S-N range",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 67.48387308707571,
+    "actual": 67.48387308707572,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.012",
+    "section": "AIR S-N amplitude",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 33.741936543537854,
+    "actual": 33.74193654353786,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.013",
+    "section": "AIR S-N range",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 526.4211545407671,
+    "actual": 526.421154540767,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.014",
+    "section": "AIR S-N amplitude",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 263.21057727038357,
+    "actual": 263.2105772703835,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.015",
+    "section": "AIR S-N range",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 244.34305526939718,
+    "actual": 244.34305526939715,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.016",
+    "section": "AIR S-N amplitude",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 122.17152763469859,
+    "actual": 122.17152763469858,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.017",
+    "section": "AIR S-N range",
+    "case": "D / 1e6",
+    "status": "PASS",
+    "expected": 113.4139996909264,
+    "actual": 113.41399969092637,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.018",
+    "section": "AIR S-N amplitude",
+    "case": "D / 1e6",
+    "status": "PASS",
+    "expected": 56.7069998454632,
+    "actual": 56.70699984546319,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.019",
+    "section": "AIR S-N range",
+    "case": "D / 1e7",
+    "status": "FAIL",
+    "expected": 52.642115454076716,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.020",
+    "section": "AIR S-N amplitude",
+    "case": "D / 1e7",
+    "status": "FAIL",
+    "expected": 26.321057727038358,
+    "actual": 26.312978104015905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.021",
+    "section": "Direct knee life",
+    "case": "air / D",
+    "status": "PASS",
+    "expected": 10000000.0,
+    "actual": 9999999.999999993,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.022",
+    "section": "Printed limits",
+    "case": "air / D",
+    "status": "REVIEW",
+    "expected": 52.63,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.023",
+    "section": "AIR S-N range",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 33.204733579750695,
+    "actual": 33.204733579750695,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.024",
+    "section": "AIR S-N amplitude",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 16.602366789875347,
+    "actual": 16.602366789875347,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.025",
+    "section": "AIR S-N range",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 467.7351412871982,
+    "actual": 467.7351412871982,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.026",
+    "section": "AIR S-N amplitude",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 233.8675706435991,
+    "actual": 233.8675706435991,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.027",
+    "section": "AIR S-N range",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 217.10342088869547,
+    "actual": 217.10342088869544,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.028",
+    "section": "AIR S-N amplitude",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 108.55171044434773,
+    "actual": 108.55171044434772,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.029",
+    "section": "AIR S-N range",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 100.77048141361041,
+    "actual": 100.77048141361041,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.030",
+    "section": "AIR S-N amplitude",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 50.385240706805206,
+    "actual": 50.385240706805206,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.031",
+    "section": "AIR S-N range",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 46.77351412871982,
+    "actual": 46.77351412871981,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.032",
+    "section": "AIR S-N amplitude",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 23.38675706435991,
+    "actual": 23.386757064359905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.033",
+    "section": "Direct knee life",
+    "case": "air / E",
+    "status": "PASS",
+    "expected": 10000000.0,
+    "actual": 9999999.999999996,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.034",
+    "section": "Printed limits",
+    "case": "air / E",
+    "status": "REVIEW",
+    "expected": 46.78,
+    "actual": 46.77351412871981,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.035",
+    "section": "AIR S-N range",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 29.512092266663856,
+    "actual": 29.51209226666385,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.036",
+    "section": "AIR S-N amplitude",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 14.756046133331928,
+    "actual": 14.756046133331925,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.037",
+    "section": "AIR S-N range",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 415.2726538879248,
+    "actual": 415.2726538879249,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.038",
+    "section": "AIR S-N amplitude",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 207.6363269439624,
+    "actual": 207.63632694396244,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.039",
+    "section": "AIR S-N range",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 192.7524913190936,
+    "actual": 192.75249131909368,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.040",
+    "section": "AIR S-N amplitude",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 96.3762456595468,
+    "actual": 96.37624565954684,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.041",
+    "section": "AIR S-N range",
+    "case": "F / 1e6",
+    "status": "PASS",
+    "expected": 89.4677811357749,
+    "actual": 89.46778113577491,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.042",
+    "section": "AIR S-N amplitude",
+    "case": "F / 1e6",
+    "status": "PASS",
+    "expected": 44.73389056788745,
+    "actual": 44.73389056788746,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.043",
+    "section": "AIR S-N range",
+    "case": "F / 1e7",
+    "status": "FAIL",
+    "expected": 41.52726538879248,
+    "actual": 41.51451800405685,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.044",
+    "section": "AIR S-N amplitude",
+    "case": "F / 1e7",
+    "status": "FAIL",
+    "expected": 20.76363269439624,
+    "actual": 20.757259002028427,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.045",
+    "section": "Direct knee life",
+    "case": "air / F",
+    "status": "PASS",
+    "expected": 10000000.0,
+    "actual": 10000000.00000001,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.046",
+    "section": "Printed limits",
+    "case": "air / F",
+    "status": "REVIEW",
+    "expected": 41.52,
+    "actual": 41.51451800405685,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.047",
+    "section": "AIR S-N range",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 26.193890037214896,
+    "actual": 26.193890037214885,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.048",
+    "section": "AIR S-N amplitude",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 13.096945018607448,
+    "actual": 13.096945018607443,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.049",
+    "section": "AIR S-N range",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 526.4211545407671,
+    "actual": 526.421154540767,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.050",
+    "section": "AIR S-N amplitude",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 263.21057727038357,
+    "actual": 263.2105772703835,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.051",
+    "section": "AIR S-N range",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 244.34305526939718,
+    "actual": 244.34305526939715,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.052",
+    "section": "AIR S-N amplitude",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 122.17152763469859,
+    "actual": 122.17152763469858,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.053",
+    "section": "AIR S-N range",
+    "case": "T / 1e6",
+    "status": "PASS",
+    "expected": 113.4139996909264,
+    "actual": 113.41399969092637,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.054",
+    "section": "AIR S-N amplitude",
+    "case": "T / 1e6",
+    "status": "PASS",
+    "expected": 56.7069998454632,
+    "actual": 56.70699984546319,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.055",
+    "section": "AIR S-N range",
+    "case": "T / 1e7",
+    "status": "FAIL",
+    "expected": 52.642115454076716,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.056",
+    "section": "AIR S-N amplitude",
+    "case": "T / 1e7",
+    "status": "FAIL",
+    "expected": 26.321057727038358,
+    "actual": 26.312978104015905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.057",
+    "section": "Direct knee life",
+    "case": "air / T",
+    "status": "PASS",
+    "expected": 10000000.0,
+    "actual": 9999999.999999993,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.058",
+    "section": "Printed limits",
+    "case": "air / T",
+    "status": "REVIEW",
+    "expected": 52.63,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.059",
+    "section": "AIR S-N range",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 33.204733579750695,
+    "actual": 33.204733579750695,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.060",
+    "section": "AIR S-N amplitude",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 16.602366789875347,
+    "actual": 16.602366789875347,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+  },
+  {
+    "id": "2.061",
+    "section": "Thickness",
+    "case": "B1 / 20 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.062",
+    "section": "Thickness",
+    "case": "B1 / 35 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.063",
+    "section": "Thickness",
+    "case": "B1 / 50 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.064",
+    "section": "Thickness",
+    "case": "B1 / 60 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.065",
+    "section": "Thickness",
+    "case": "D / 20 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.066",
+    "section": "Thickness",
+    "case": "D / 35 mm",
+    "status": "PASS",
+    "expected": 1.0696103757250688,
+    "actual": 1.0696103757250688,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.067",
+    "section": "Thickness",
+    "case": "D / 50 mm",
+    "status": "PASS",
+    "expected": 1.148698354997035,
+    "actual": 1.148698354997035,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.068",
+    "section": "Thickness",
+    "case": "D / 60 mm",
+    "status": "PASS",
+    "expected": 1.1913578981670916,
+    "actual": 1.1913578981670916,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.069",
+    "section": "Thickness",
+    "case": "E / 20 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.070",
+    "section": "Thickness",
+    "case": "E / 35 mm",
+    "status": "PASS",
+    "expected": 1.0696103757250688,
+    "actual": 1.0696103757250688,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.071",
+    "section": "Thickness",
+    "case": "E / 50 mm",
+    "status": "PASS",
+    "expected": 1.148698354997035,
+    "actual": 1.148698354997035,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.072",
+    "section": "Thickness",
+    "case": "E / 60 mm",
+    "status": "PASS",
+    "expected": 1.1913578981670916,
+    "actual": 1.1913578981670916,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.073",
+    "section": "Thickness",
+    "case": "F / 20 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.074",
+    "section": "Thickness",
+    "case": "F / 35 mm",
+    "status": "PASS",
+    "expected": 1.0877573059372772,
+    "actual": 1.0877573059372772,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.075",
+    "section": "Thickness",
+    "case": "F / 50 mm",
+    "status": "PASS",
+    "expected": 1.189207115002721,
+    "actual": 1.189207115002721,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.076",
+    "section": "Thickness",
+    "case": "F / 60 mm",
+    "status": "PASS",
+    "expected": 1.2446659545769567,
+    "actual": 1.2446659545769567,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.077",
+    "section": "Thickness",
+    "case": "T / 20 mm",
+    "status": "PASS",
+    "expected": 1.0,
+    "actual": 1.0,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.078",
+    "section": "Thickness",
+    "case": "T / 35 mm",
+    "status": "PASS",
+    "expected": 1.0226558723087618,
+    "actual": 1.0226558723087618,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.079",
+    "section": "Thickness",
+    "case": "T / 50 mm",
+    "status": "PASS",
+    "expected": 1.118033988749895,
+    "actual": 1.118033988749895,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.080",
+    "section": "Thickness",
+    "case": "T / 60 mm",
+    "status": "PASS",
+    "expected": 1.170173659660358,
+    "actual": 1.170173659660358,
+    "unit": "factor",
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+  },
+  {
+    "id": "2.081",
+    "section": "CP S-N range",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 536.1051756525973,
+    "actual": 536.1051756525972,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.082",
+    "section": "CP S-N amplitude",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 268.05258782629863,
+    "actual": 268.0525878262986,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.083",
+    "section": "CP S-N range",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 301.4740949178864,
+    "actual": 301.4740949178864,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.084",
+    "section": "CP S-N amplitude",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 150.7370474589432,
+    "actual": 150.7370474589432,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.085",
+    "section": "CP S-N range",
+    "case": "B1 / 1e6",
+    "status": "FAIL",
+    "expected": 169.53134204668532,
+    "actual": 169.51182515314008,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.086",
+    "section": "CP S-N amplitude",
+    "case": "B1 / 1e6",
+    "status": "FAIL",
+    "expected": 84.76567102334266,
+    "actual": 84.75591257657004,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.087",
+    "section": "Direct knee life",
+    "case": "cp / B1",
+    "status": "PASS",
+    "expected": 1000000.0,
+    "actual": 999999.9999999999,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.088",
+    "section": "CP S-N range",
+    "case": "B1 / 1e7",
+    "status": "PASS",
+    "expected": 106.95473105661604,
+    "actual": 106.95473105661608,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.089",
+    "section": "CP S-N amplitude",
+    "case": "B1 / 1e7",
+    "status": "PASS",
+    "expected": 53.47736552830802,
+    "actual": 53.47736552830804,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.090",
+    "section": "Printed limits",
+    "case": "cp / B1",
+    "status": "REVIEW",
+    "expected": 106.97,
+    "actual": 106.95473105661608,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.091",
+    "section": "CP S-N range",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 67.48387308707571,
+    "actual": 67.48387308707572,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.092",
+    "section": "CP S-N amplitude",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 33.741936543537854,
+    "actual": 33.74193654353786,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.093",
+    "section": "CP S-N range",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 387.2576449216172,
+    "actual": 387.25764492161704,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.094",
+    "section": "CP S-N amplitude",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 193.6288224608086,
+    "actual": 193.62882246080852,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.095",
+    "section": "CP S-N range",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 179.74907603993609,
+    "actual": 179.74907603993597,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.096",
+    "section": "CP S-N amplitude",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 89.87453801996804,
+    "actual": 89.87453801996799,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.097",
+    "section": "CP S-N range",
+    "case": "D / 1e6",
+    "status": "FAIL",
+    "expected": 83.43213041991817,
+    "actual": 83.40651974086629,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.098",
+    "section": "CP S-N amplitude",
+    "case": "D / 1e6",
+    "status": "FAIL",
+    "expected": 41.71606520995908,
+    "actual": 41.70325987043314,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.099",
+    "section": "Direct knee life",
+    "case": "cp / D",
+    "status": "PASS",
+    "expected": 1000000.0,
+    "actual": 999999.9999999984,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.100",
+    "section": "CP S-N range",
+    "case": "D / 1e7",
+    "status": "PASS",
+    "expected": 52.625956208031816,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.101",
+    "section": "CP S-N amplitude",
+    "case": "D / 1e7",
+    "status": "PASS",
+    "expected": 26.312978104015908,
+    "actual": 26.312978104015905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.102",
+    "section": "Printed limits",
+    "case": "cp / D",
+    "status": "REVIEW",
+    "expected": 52.63,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.103",
+    "section": "CP S-N range",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 33.204733579750695,
+    "actual": 33.204733579750695,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.104",
+    "section": "CP S-N amplitude",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 16.602366789875347,
+    "actual": 16.602366789875347,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.105",
+    "section": "CP S-N range",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 344.0857338265133,
+    "actual": 344.0857338265132,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.106",
+    "section": "CP S-N amplitude",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 172.04286691325666,
+    "actual": 172.0428669132566,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.107",
+    "section": "CP S-N range",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 159.71044999346032,
+    "actual": 159.71044999346026,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.108",
+    "section": "CP S-N amplitude",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 79.85522499673016,
+    "actual": 79.85522499673013,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.109",
+    "section": "CP S-N range",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 74.13102413009175,
+    "actual": 74.13102413009173,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.110",
+    "section": "CP S-N amplitude",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 37.06551206504587,
+    "actual": 37.065512065045866,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.111",
+    "section": "Direct knee life",
+    "case": "cp / E",
+    "status": "PASS",
+    "expected": 1000000.0,
+    "actual": 999999.9999999988,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.112",
+    "section": "CP S-N range",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 46.77351412871982,
+    "actual": 46.77351412871981,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.113",
+    "section": "CP S-N amplitude",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 23.38675706435991,
+    "actual": 23.386757064359905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.114",
+    "section": "Printed limits",
+    "case": "cp / E",
+    "status": "REVIEW",
+    "expected": 46.78,
+    "actual": 46.77351412871981,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.115",
+    "section": "CP S-N range",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 29.512092266663856,
+    "actual": 29.51209226666385,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.116",
+    "section": "CP S-N amplitude",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 14.756046133331928,
+    "actual": 14.756046133331925,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.117",
+    "section": "CP S-N range",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 305.4921113215513,
+    "actual": 305.4921113215513,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.118",
+    "section": "CP S-N amplitude",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 152.74605566077565,
+    "actual": 152.74605566077565,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.119",
+    "section": "CP S-N range",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 141.79687726669047,
+    "actual": 141.79687726669044,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.120",
+    "section": "CP S-N amplitude",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 70.89843863334524,
+    "actual": 70.89843863334522,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.121",
+    "section": "CP S-N range",
+    "case": "F / 1e6",
+    "status": "FAIL",
+    "expected": 65.81628021622322,
+    "actual": 65.79607697293403,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.122",
+    "section": "CP S-N amplitude",
+    "case": "F / 1e6",
+    "status": "FAIL",
+    "expected": 32.90814010811161,
+    "actual": 32.898038486467016,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.123",
+    "section": "Direct knee life",
+    "case": "cp / F",
+    "status": "PASS",
+    "expected": 1000000.0,
+    "actual": 1000000.0,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.124",
+    "section": "CP S-N range",
+    "case": "F / 1e7",
+    "status": "PASS",
+    "expected": 41.51451800405687,
+    "actual": 41.51451800405685,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.125",
+    "section": "CP S-N amplitude",
+    "case": "F / 1e7",
+    "status": "PASS",
+    "expected": 20.757259002028434,
+    "actual": 20.757259002028427,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.126",
+    "section": "Printed limits",
+    "case": "cp / F",
+    "status": "REVIEW",
+    "expected": 41.52,
+    "actual": 41.51451800405685,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.127",
+    "section": "CP S-N range",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 26.193890037214896,
+    "actual": 26.193890037214885,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.128",
+    "section": "CP S-N amplitude",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 13.096945018607448,
+    "actual": 13.096945018607443,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.129",
+    "section": "CP S-N range",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 387.2576449216172,
+    "actual": 387.25764492161704,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.130",
+    "section": "CP S-N amplitude",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 193.6288224608086,
+    "actual": 193.62882246080852,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.131",
+    "section": "CP S-N range",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 179.74907603993609,
+    "actual": 179.74907603993597,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.132",
+    "section": "CP S-N amplitude",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 89.87453801996804,
+    "actual": 89.87453801996799,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.133",
+    "section": "CP S-N range",
+    "case": "T / 1e6",
+    "status": "FAIL",
+    "expected": 83.43213041991817,
+    "actual": 83.40651974086629,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.134",
+    "section": "CP S-N amplitude",
+    "case": "T / 1e6",
+    "status": "FAIL",
+    "expected": 41.71606520995908,
+    "actual": 41.70325987043314,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.135",
+    "section": "Direct knee life",
+    "case": "cp / T",
+    "status": "PASS",
+    "expected": 1000000.0,
+    "actual": 999999.9999999984,
+    "unit": "cycles",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.136",
+    "section": "CP S-N range",
+    "case": "T / 1e7",
+    "status": "PASS",
+    "expected": 52.625956208031816,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.137",
+    "section": "CP S-N amplitude",
+    "case": "T / 1e7",
+    "status": "PASS",
+    "expected": 26.312978104015908,
+    "actual": 26.312978104015905,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.138",
+    "section": "Printed limits",
+    "case": "cp / T",
+    "status": "REVIEW",
+    "expected": 52.63,
+    "actual": 52.62595620803181,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.139",
+    "section": "CP S-N range",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 33.204733579750695,
+    "actual": 33.204733579750695,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.140",
+    "section": "CP S-N amplitude",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 16.602366789875347,
+    "actual": 16.602366789875347,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+  },
+  {
+    "id": "2.141",
+    "section": "FREE S-N range",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 648.6344335482383,
+    "actual": 648.6344335482383,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.142",
+    "section": "FREE S-N amplitude",
+    "case": "B1 / 1e4",
+    "status": "PASS",
+    "expected": 324.3172167741192,
+    "actual": 324.3172167741192,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.143",
+    "section": "FREE S-N range",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 301.0694343854253,
+    "actual": 301.0694343854253,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.144",
+    "section": "FREE S-N amplitude",
+    "case": "B1 / 1e5",
+    "status": "PASS",
+    "expected": 150.53471719271266,
+    "actual": 150.53471719271266,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.145",
+    "section": "FREE S-N range",
+    "case": "B1 / 1e6",
+    "status": "PASS",
+    "expected": 139.74405247855054,
+    "actual": 139.74405247855054,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.146",
+    "section": "FREE S-N amplitude",
+    "case": "B1 / 1e6",
+    "status": "PASS",
+    "expected": 69.87202623927527,
+    "actual": 69.87202623927527,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.147",
+    "section": "FREE S-N range",
+    "case": "B1 / 1e7",
+    "status": "PASS",
+    "expected": 64.86344335482384,
+    "actual": 64.86344335482383,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.148",
+    "section": "FREE S-N amplitude",
+    "case": "B1 / 1e7",
+    "status": "PASS",
+    "expected": 32.43172167741192,
+    "actual": 32.431721677411915,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.149",
+    "section": "FREE S-N range",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 30.106943438542533,
+    "actual": 30.10694343854253,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.150",
+    "section": "FREE S-N amplitude",
+    "case": "B1 / 1e8",
+    "status": "PASS",
+    "expected": 15.053471719271267,
+    "actual": 15.053471719271265,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.151",
+    "section": "FREE S-N range",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 365.03401339160433,
+    "actual": 365.03401339160416,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.152",
+    "section": "FREE S-N amplitude",
+    "case": "D / 1e4",
+    "status": "PASS",
+    "expected": 182.51700669580217,
+    "actual": 182.51700669580208,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.153",
+    "section": "FREE S-N range",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 169.43378004473283,
+    "actual": 169.43378004473277,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.154",
+    "section": "FREE S-N amplitude",
+    "case": "D / 1e5",
+    "status": "PASS",
+    "expected": 84.71689002236641,
+    "actual": 84.71689002236639,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.155",
+    "section": "FREE S-N range",
+    "case": "D / 1e6",
+    "status": "PASS",
+    "expected": 78.64419414924356,
+    "actual": 78.64419414924353,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.156",
+    "section": "FREE S-N amplitude",
+    "case": "D / 1e6",
+    "status": "PASS",
+    "expected": 39.32209707462178,
+    "actual": 39.322097074621766,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.157",
+    "section": "FREE S-N range",
+    "case": "D / 1e7",
+    "status": "PASS",
+    "expected": 36.50340133916043,
+    "actual": 36.50340133916042,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.158",
+    "section": "FREE S-N amplitude",
+    "case": "D / 1e7",
+    "status": "PASS",
+    "expected": 18.251700669580217,
+    "actual": 18.25170066958021,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.159",
+    "section": "FREE S-N range",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 16.943378004473285,
+    "actual": 16.943378004473274,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.160",
+    "section": "FREE S-N amplitude",
+    "case": "D / 1e8",
+    "status": "PASS",
+    "expected": 8.471689002236642,
+    "actual": 8.471689002236637,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.161",
+    "section": "FREE S-N range",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 324.3396173493492,
+    "actual": 324.33961734934906,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.162",
+    "section": "FREE S-N amplitude",
+    "case": "E / 1e4",
+    "status": "PASS",
+    "expected": 162.1698086746746,
+    "actual": 162.16980867467453,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.163",
+    "section": "FREE S-N range",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 150.5451146186981,
+    "actual": 150.54511461869805,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.164",
+    "section": "FREE S-N amplitude",
+    "case": "E / 1e5",
+    "status": "PASS",
+    "expected": 75.27255730934905,
+    "actual": 75.27255730934903,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.165",
+    "section": "FREE S-N range",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 69.8768522969105,
+    "actual": 69.87685229691047,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.166",
+    "section": "FREE S-N amplitude",
+    "case": "E / 1e6",
+    "status": "PASS",
+    "expected": 34.93842614845525,
+    "actual": 34.938426148455235,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.167",
+    "section": "FREE S-N range",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 32.433961734934925,
+    "actual": 32.43396173493491,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.168",
+    "section": "FREE S-N amplitude",
+    "case": "E / 1e7",
+    "status": "PASS",
+    "expected": 16.216980867467463,
+    "actual": 16.216980867467456,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.169",
+    "section": "FREE S-N range",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 15.05451146186981,
+    "actual": 15.054511461869804,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.170",
+    "section": "FREE S-N amplitude",
+    "case": "E / 1e8",
+    "status": "PASS",
+    "expected": 7.527255730934905,
+    "actual": 7.527255730934902,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.171",
+    "section": "FREE S-N range",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 287.96077473887397,
+    "actual": 287.96077473887397,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.172",
+    "section": "FREE S-N amplitude",
+    "case": "F / 1e4",
+    "status": "PASS",
+    "expected": 143.98038736943698,
+    "actual": 143.98038736943698,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.173",
+    "section": "FREE S-N range",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 133.65955165464422,
+    "actual": 133.65955165464425,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.174",
+    "section": "FREE S-N amplitude",
+    "case": "F / 1e5",
+    "status": "PASS",
+    "expected": 66.82977582732211,
+    "actual": 66.82977582732212,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.175",
+    "section": "FREE S-N range",
+    "case": "F / 1e6",
+    "status": "PASS",
+    "expected": 62.039268246588705,
+    "actual": 62.039268246588705,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.176",
+    "section": "FREE S-N amplitude",
+    "case": "F / 1e6",
+    "status": "PASS",
+    "expected": 31.019634123294352,
+    "actual": 31.019634123294352,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.177",
+    "section": "FREE S-N range",
+    "case": "F / 1e7",
+    "status": "PASS",
+    "expected": 28.796077473887397,
+    "actual": 28.7960774738874,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.178",
+    "section": "FREE S-N amplitude",
+    "case": "F / 1e7",
+    "status": "PASS",
+    "expected": 14.398038736943699,
+    "actual": 14.3980387369437,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.179",
+    "section": "FREE S-N range",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 13.365955165464422,
+    "actual": 13.365955165464424,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.180",
+    "section": "FREE S-N amplitude",
+    "case": "F / 1e8",
+    "status": "PASS",
+    "expected": 6.682977582732211,
+    "actual": 6.682977582732212,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.181",
+    "section": "FREE S-N range",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 365.03401339160433,
+    "actual": 365.03401339160416,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.182",
+    "section": "FREE S-N amplitude",
+    "case": "T / 1e4",
+    "status": "PASS",
+    "expected": 182.51700669580217,
+    "actual": 182.51700669580208,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.183",
+    "section": "FREE S-N range",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 169.43378004473283,
+    "actual": 169.43378004473277,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.184",
+    "section": "FREE S-N amplitude",
+    "case": "T / 1e5",
+    "status": "PASS",
+    "expected": 84.71689002236641,
+    "actual": 84.71689002236639,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.185",
+    "section": "FREE S-N range",
+    "case": "T / 1e6",
+    "status": "PASS",
+    "expected": 78.64419414924356,
+    "actual": 78.64419414924353,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.186",
+    "section": "FREE S-N amplitude",
+    "case": "T / 1e6",
+    "status": "PASS",
+    "expected": 39.32209707462178,
+    "actual": 39.322097074621766,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.187",
+    "section": "FREE S-N range",
+    "case": "T / 1e7",
+    "status": "PASS",
+    "expected": 36.50340133916043,
+    "actual": 36.50340133916042,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.188",
+    "section": "FREE S-N amplitude",
+    "case": "T / 1e7",
+    "status": "PASS",
+    "expected": 18.251700669580217,
+    "actual": 18.25170066958021,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.189",
+    "section": "FREE S-N range",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 16.943378004473285,
+    "actual": 16.943378004473274,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.190",
+    "section": "FREE S-N amplitude",
+    "case": "T / 1e8",
+    "status": "PASS",
+    "expected": 8.471689002236642,
+    "actual": 8.471689002236637,
+    "unit": "MPa",
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+  },
+  {
+    "id": "2.191",
+    "section": "Axial SCF",
+    "case": "T / chord saddle",
+    "status": "PASS",
+    "expected": 4.578860652884177,
+    "actual": 4.5788606528841775,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.192",
+    "section": "Axial SCF",
+    "case": "T / chord crown",
+    "status": "PASS",
+    "expected": 3.002493027995796,
+    "actual": 3.002493027995796,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.193",
+    "section": "Axial SCF",
+    "case": "T / brace saddle",
+    "status": "PASS",
+    "expected": 5.728609008404146,
+    "actual": 5.728609008404147,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.194",
+    "section": "Axial SCF",
+    "case": "T / brace crown",
+    "status": "PASS",
+    "expected": 2.876956122123244,
+    "actual": 2.876956122123244,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.195",
+    "section": "Axial SCF",
+    "case": "Y / chord saddle",
+    "status": "PASS",
+    "expected": 1.4702898933550212,
+    "actual": 1.4702898933550215,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.196",
+    "section": "Axial SCF",
+    "case": "Y / chord crown",
+    "status": "PASS",
+    "expected": 2.36237356243537,
+    "actual": 2.36237356243537,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.197",
+    "section": "Axial SCF",
+    "case": "Y / brace saddle",
+    "status": "PASS",
+    "expected": 2.110912336840249,
+    "actual": 2.110912336840249,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.198",
+    "section": "Axial SCF",
+    "case": "Y / brace crown",
+    "status": "PASS",
+    "expected": 2.876956122123244,
+    "actual": 2.876956122123244,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.199",
+    "section": "Axial SCF",
+    "case": "X / chord saddle",
+    "status": "PASS",
+    "expected": 2.2891229872823207,
+    "actual": 2.289122987282321,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (12). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.200",
+    "section": "Axial SCF",
+    "case": "X / chord crown",
+    "status": "PASS",
+    "expected": 1.3499724694187503,
+    "actual": 1.3499724694187503,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (13). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.201",
+    "section": "Axial SCF",
+    "case": "X / brace saddle",
+    "status": "PASS",
+    "expected": 1.997801017367823,
+    "actual": 1.9978010173678227,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (14). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.202",
+    "section": "Axial SCF",
+    "case": "X / brace crown",
+    "status": "PASS",
+    "expected": 2.373274964824566,
+    "actual": 2.3732749648245663,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (15). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.203",
+    "section": "Axial SCF",
+    "case": "K / chord",
+    "status": "PASS",
+    "expected": 1.5880380896345732,
+    "actual": 1.5880380896345725,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (20). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.204",
+    "section": "Axial SCF",
+    "case": "K / brace",
+    "status": "PASS",
+    "expected": 1.6055545445218649,
+    "actual": 1.6055545445218646,
+    "unit": "SCF",
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (21). OC4 members 4 and 37."
+  },
+  {
+    "id": "2.205",
+    "section": "Published X joint",
+    "case": "Design / saddle",
+    "status": "REVIEW",
+    "expected": 22.35,
+    "actual": 21.012453787545578,
+    "unit": "SCF",
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+  },
+  {
+    "id": "2.206",
+    "section": "Published X joint",
+    "case": "Lab mean / saddle",
+    "status": "REVIEW",
+    "expected": 19.87,
+    "actual": 21.012453787545578,
+    "unit": "SCF",
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+  },
+  {
+    "id": "2.207",
+    "section": "Published X joint",
+    "case": "Design / crown",
+    "status": "REVIEW",
+    "expected": 3.16,
+    "actual": 3.1394018634900416,
+    "unit": "SCF",
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+  },
+  {
+    "id": "2.208",
+    "section": "Published X joint",
+    "case": "Lab mean / crown",
+    "status": "REVIEW",
+    "expected": 2.53,
+    "actual": 3.1394018634900416,
+    "unit": "SCF",
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+  },
+  {
+    "id": "2.209",
+    "section": "Published X joint",
+    "case": "As dimensioned",
+    "status": "HELD",
+    "expected": 22.35,
+    "actual": null,
+    "unit": "SCF",
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+  },
+  {
+    "id": "2.210",
+    "section": "Published X joint",
+    "case": "1988 original",
+    "status": "HELD",
+    "expected": null,
+    "actual": null,
+    "unit": "SCF",
+    "source": "Efthymiou (1988), SCF formulae, Egham"
+  },
+  {
+    "id": "3.001",
+    "section": "Dispersion",
+    "case": "Deep 7s 100m",
+    "status": "PASS",
+    "expected": 76.50417834592376,
+    "actual": 76.50417834592379,
+    "unit": "m",
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q22(a). DNV-RP-C205 (Oct 2010), 3.2.2.3."
+  },
+  {
+    "id": "3.002",
+    "section": "Dispersion",
+    "case": "Intermediate 10s 20m",
+    "status": "PASS",
+    "expected": 121.23690665891132,
+    "actual": 121.23690665891134,
+    "unit": "m",
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2A. DNV-RP-C205 (Oct 2010), 3.2.2.3."
+  },
+  {
+    "id": "3.003",
+    "section": "Dispersion",
+    "case": "Shallow 12s 3m",
+    "status": "PASS",
+    "expected": 64.18847322012932,
+    "actual": 64.18847322012932,
+    "unit": "m",
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2B. DNV-RP-C205 (Oct 2010), 3.2.2.3."
+  },
+  {
+    "id": "3.004",
+    "section": "Stokes II",
+    "case": "Crest increment",
+    "status": "PASS",
+    "expected": 0.2116217061160781,
+    "actual": 0.2116217061160781,
+    "unit": "m",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m)."
+  },
+  {
+    "id": "3.005",
+    "section": "Stokes II",
+    "case": "Crest height",
+    "status": "PASS",
+    "expected": 3.211621706116078,
+    "actual": 3.211621706116078,
+    "unit": "m",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m)."
+  },
+  {
+    "id": "3.006",
+    "section": "Stokes II",
+    "case": "u at 0 m",
+    "status": "PASS",
+    "expected": 1.96876807041658,
+    "actual": 1.96876807041658,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.007",
+    "section": "Stokes II",
+    "case": "u at -1.958 m",
+    "status": "PASS",
+    "expected": 1.8182213904755915,
+    "actual": 1.8182213904755915,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.008",
+    "section": "Stokes II",
+    "case": "u at -16.371 m",
+    "status": "PASS",
+    "expected": 1.0358300459060388,
+    "actual": 1.0358300459060392,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.009",
+    "section": "Stokes II",
+    "case": "u at -33.373 m",
+    "status": "PASS",
+    "expected": 0.6008811656489426,
+    "actual": 0.6008811656489428,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.010",
+    "section": "Stokes II",
+    "case": "u at -45.5 m",
+    "status": "PASS",
+    "expected": 0.48941654543259727,
+    "actual": 0.48941654543259744,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.011",
+    "section": "Stokes II",
+    "case": "u at -50 m",
+    "status": "PASS",
+    "expected": 0.4809543607069084,
+    "actual": 0.4809543607069085,
+    "unit": "m/s",
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+  },
+  {
+    "id": "3.012",
+    "section": "Morison vertical",
+    "case": "Drag Fx 0",
+    "status": "PASS",
+    "expected": 16370.512683977198,
+    "actual": 16370.5126839772,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.013",
+    "section": "Morison vertical",
+    "case": "Inertia Fx 270",
+    "status": "PASS",
+    "expected": 29387.250813827475,
+    "actual": 29387.25081382748,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.014",
+    "section": "Morison vertical",
+    "case": "Closure max",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.015",
+    "section": "Morison 45 deg",
+    "case": "Drag Fx 0",
+    "status": "PASS",
+    "expected": 23151.40106068133,
+    "actual": 23151.40106068134,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.016",
+    "section": "Morison 45 deg",
+    "case": "Inertia Fx 270",
+    "status": "PASS",
+    "expected": 41559.848661774595,
+    "actual": 41559.84866177461,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.017",
+    "section": "Morison 45 deg",
+    "case": "Inertia Fy 0",
+    "status": "PASS",
+    "expected": 16149.757140867185,
+    "actual": 16149.757140867185,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.018",
+    "section": "Morison 45 deg",
+    "case": "Inertia Fz 0",
+    "status": "PASS",
+    "expected": -16149.757140867185,
+    "actual": -16149.75714086719,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.019",
+    "section": "Morison 45 deg",
+    "case": "Drag Fz 270",
+    "status": "PASS",
+    "expected": 6294.303658011401,
+    "actual": 6294.303658011402,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.020",
+    "section": "Morison 45 deg",
+    "case": "Drag Fy 270",
+    "status": "PASS",
+    "expected": -6294.303658011401,
+    "actual": -6294.3036580114,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "3.021",
+    "section": "Morison 45 deg",
+    "case": "Closure max",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 6.713165486561975e-13,
+    "unit": "N",
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+  },
+  {
+    "id": "4.001",
+    "section": "SubDyn to SACS",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.002",
+    "section": "SubDyn to SACS",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.003",
+    "section": "SubDyn to SACS",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.004",
+    "section": "SubDyn to SACS",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.005",
+    "section": "SubDyn to SACS",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.006",
+    "section": "SubDyn to SACS",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533589,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.007",
+    "section": "SubDyn to SACS",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.008",
+    "section": "SubDyn to SACS",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.009",
+    "section": "SubDyn to SACS",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.010",
+    "section": "SubDyn to SACS",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.011",
+    "section": "SubDyn to SACS",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+  },
+  {
+    "id": "4.012",
+    "section": "SACS density",
+    "case": "SubDyn to SACS",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1000000000004,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.013",
+    "section": "SubDyn to Sesam",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.014",
+    "section": "SubDyn to Sesam",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.015",
+    "section": "SubDyn to Sesam",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.016",
+    "section": "SubDyn to Sesam",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.017",
+    "section": "SubDyn to Sesam",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.018",
+    "section": "SubDyn to Sesam",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.019",
+    "section": "SubDyn to Sesam",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.020",
+    "section": "SubDyn to Sesam",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.021",
+    "section": "SubDyn to Sesam",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.90156081355787,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.022",
+    "section": "SubDyn to Sesam",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.023",
+    "section": "SubDyn to Sesam",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+  },
+  {
+    "id": "4.024",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.025",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.026",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.027",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.028",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798646,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.029",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.030",
+    "section": "SubDyn to OrcaFlex",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.031",
+    "section": "SubDyn to OrcaFlex",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.032",
+    "section": "SubDyn to OrcaFlex",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.90156081355787,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.033",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.034",
+    "section": "SubDyn to OrcaFlex",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+  },
+  {
+    "id": "4.035",
+    "section": "SACS to SubDyn",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.036",
+    "section": "SACS to SubDyn",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.037",
+    "section": "SACS to SubDyn",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.038",
+    "section": "SACS to SubDyn",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.039",
+    "section": "SACS to SubDyn",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.040",
+    "section": "SACS to SubDyn",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533589,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.041",
+    "section": "SACS to SubDyn",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.042",
+    "section": "SACS to SubDyn",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.043",
+    "section": "SACS to SubDyn",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.044",
+    "section": "SACS to SubDyn",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.045",
+    "section": "SACS to SubDyn",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+  },
+  {
+    "id": "4.046",
+    "section": "SACS density",
+    "case": "SACS to SubDyn",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1000000000004,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.047",
+    "section": "SACS to Sesam",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.048",
+    "section": "SACS to Sesam",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.049",
+    "section": "SACS to Sesam",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.050",
+    "section": "SACS to Sesam",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.051",
+    "section": "SACS to Sesam",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.052",
+    "section": "SACS to Sesam",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533588,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.053",
+    "section": "SACS to Sesam",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.054",
+    "section": "SACS to Sesam",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.055",
+    "section": "SACS to Sesam",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.056",
+    "section": "SACS to Sesam",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.057",
+    "section": "SACS to Sesam",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+  },
+  {
+    "id": "4.058",
+    "section": "SACS density",
+    "case": "SACS to Sesam",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.059",
+    "section": "SACS to OrcaFlex",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.060",
+    "section": "SACS to OrcaFlex",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.061",
+    "section": "SACS to OrcaFlex",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.062",
+    "section": "SACS to OrcaFlex",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.063",
+    "section": "SACS to OrcaFlex",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798646,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.064",
+    "section": "SACS to OrcaFlex",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533589,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.065",
+    "section": "SACS to OrcaFlex",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.066",
+    "section": "SACS to OrcaFlex",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.067",
+    "section": "SACS to OrcaFlex",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.068",
+    "section": "SACS to OrcaFlex",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.069",
+    "section": "SACS to OrcaFlex",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+  },
+  {
+    "id": "4.070",
+    "section": "SACS density",
+    "case": "SACS to OrcaFlex",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1000000000004,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.071",
+    "section": "Sesam to SubDyn",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.072",
+    "section": "Sesam to SubDyn",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.073",
+    "section": "Sesam to SubDyn",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.074",
+    "section": "Sesam to SubDyn",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.075",
+    "section": "Sesam to SubDyn",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.076",
+    "section": "Sesam to SubDyn",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.077",
+    "section": "Sesam to SubDyn",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.078",
+    "section": "Sesam to SubDyn",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.079",
+    "section": "Sesam to SubDyn",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.90156081355787,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.080",
+    "section": "Sesam to SubDyn",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.081",
+    "section": "Sesam to SubDyn",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+  },
+  {
+    "id": "4.082",
+    "section": "Sesam to SACS",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.083",
+    "section": "Sesam to SACS",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.084",
+    "section": "Sesam to SACS",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.085",
+    "section": "Sesam to SACS",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.086",
+    "section": "Sesam to SACS",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.087",
+    "section": "Sesam to SACS",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533589,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.088",
+    "section": "Sesam to SACS",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.089",
+    "section": "Sesam to SACS",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.090",
+    "section": "Sesam to SACS",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.091",
+    "section": "Sesam to SACS",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.092",
+    "section": "Sesam to SACS",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+  },
+  {
+    "id": "4.093",
+    "section": "SACS density",
+    "case": "Sesam to SACS",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1000000000004,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.094",
+    "section": "Sesam to OrcaFlex",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.095",
+    "section": "Sesam to OrcaFlex",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.096",
+    "section": "Sesam to OrcaFlex",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.097",
+    "section": "Sesam to OrcaFlex",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.098",
+    "section": "Sesam to OrcaFlex",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798646,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.099",
+    "section": "Sesam to OrcaFlex",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.100",
+    "section": "Sesam to OrcaFlex",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.101",
+    "section": "Sesam to OrcaFlex",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.102",
+    "section": "Sesam to OrcaFlex",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.90156081355787,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.103",
+    "section": "Sesam to OrcaFlex",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.104",
+    "section": "Sesam to OrcaFlex",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+  },
+  {
+    "id": "4.105",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.106",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.107",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.108",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.109",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798646,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.110",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.111",
+    "section": "OrcaFlex to SubDyn",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.112",
+    "section": "OrcaFlex to SubDyn",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.113",
+    "section": "OrcaFlex to SubDyn",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.90156081355787,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.114",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.115",
+    "section": "OrcaFlex to SubDyn",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+  },
+  {
+    "id": "4.116",
+    "section": "OrcaFlex to SACS",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.117",
+    "section": "OrcaFlex to SACS",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.118",
+    "section": "OrcaFlex to SACS",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.119",
+    "section": "OrcaFlex to SACS",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.120",
+    "section": "OrcaFlex to SACS",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.121",
+    "section": "OrcaFlex to SACS",
+    "case": "Deck mass",
+    "status": "FAIL",
+    "expected": 673882.734682156,
+    "actual": 673881.9493533589,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.122",
+    "section": "OrcaFlex to SACS",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.123",
+    "section": "OrcaFlex to SACS",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.124",
+    "section": "OrcaFlex to SACS",
+    "case": "CG Z",
+    "status": "FAIL",
+    "expected": -21.901560813557875,
+    "actual": -21.901530981639283,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.125",
+    "section": "OrcaFlex to SACS",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.126",
+    "section": "OrcaFlex to SACS",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+  },
+  {
+    "id": "4.127",
+    "section": "SACS density",
+    "case": "OrcaFlex to SACS",
+    "status": "FAIL",
+    "expected": 3339.12,
+    "actual": 3339.1000000000004,
+    "unit": "kg/m3",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+  },
+  {
+    "id": "4.128",
+    "section": "OrcaFlex to Sesam",
+    "case": "Nodes",
+    "status": "PASS",
+    "expected": 64.0,
+    "actual": 64.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.129",
+    "section": "OrcaFlex to Sesam",
+    "case": "Members",
+    "status": "PASS",
+    "expected": 112.0,
+    "actual": 112.0,
+    "unit": "count",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.130",
+    "section": "OrcaFlex to Sesam",
+    "case": "Length",
+    "status": "PASS",
+    "expected": 893.5997871407181,
+    "actual": 893.5997871407183,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.131",
+    "section": "OrcaFlex to Sesam",
+    "case": "Wet area",
+    "status": "PASS",
+    "expected": 1954.6929425087706,
+    "actual": 1954.6929425087708,
+    "unit": "m2",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.132",
+    "section": "OrcaFlex to Sesam",
+    "case": "Steel proxy",
+    "status": "PASS",
+    "expected": 851008.932879864,
+    "actual": 851008.9328798638,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.133",
+    "section": "OrcaFlex to Sesam",
+    "case": "Deck mass",
+    "status": "PASS",
+    "expected": 673882.734682156,
+    "actual": 673882.7346821553,
+    "unit": "kg",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.134",
+    "section": "OrcaFlex to Sesam",
+    "case": "CG X",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.135",
+    "section": "OrcaFlex to Sesam",
+    "case": "CG Y",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.136",
+    "section": "OrcaFlex to Sesam",
+    "case": "CG Z",
+    "status": "PASS",
+    "expected": -21.901560813557875,
+    "actual": -21.901560813557875,
+    "unit": "m",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.137",
+    "section": "OrcaFlex to Sesam",
+    "case": "Max axis",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.138",
+    "section": "OrcaFlex to Sesam",
+    "case": "Max node",
+    "status": "PASS",
+    "expected": 0.0,
+    "actual": 0.0,
+    "unit": "mm",
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+  },
+  {
+    "id": "4.139",
+    "section": "Published mass",
+    "case": "OpenFAST",
+    "status": "REVIEW",
+    "expected": 673883.0,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3"
+  },
+  {
+    "id": "4.140",
+    "section": "Published mass",
+    "case": "ANSYS beam",
+    "status": "REVIEW",
+    "expected": 673881.0,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3"
+  },
+  {
+    "id": "4.141",
+    "section": "Published mass",
+    "case": "Report 56404",
+    "status": "HELD",
+    "expected": null,
+    "actual": 673882.7346821559,
+    "unit": "kg",
+    "source": "NREL/TP-5000-56404 (unconfirmed)"
+  }
+]

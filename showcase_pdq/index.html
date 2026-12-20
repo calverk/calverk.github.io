@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'">
+<link rel="icon" href="data:,"><title>Calverk · Offshore assembly</title>
+<link rel="stylesheet" href="workbench.css">
+<script defer src="lib/three.js"></script><script defer src="lib/optics.js"></script><script defer src="manifest.js"></script><script defer src="lib/m11-waterline.js"></script><script defer src="lib/cinematic.js"></script><script defer src="workbench.js"></script>
+</head><body>
+<canvas id="world" aria-label="Drag to orbit, scroll to zoom, double click to reset"></canvas>
+<div id="ui">
+<header class="glass"><strong><svg width="25" height="25" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk</strong>
+<select id="route" aria-label="Platform"><option value="A">Full 8-Leg PDQ Drilling &amp; Production</option><option value="B">8-Leg CPP Production</option><option value="D">Compact 4-Leg OC4</option></select></header>
+<nav class="glass">
+<select id="light" aria-label="Light"><option value="golden">Golden hour</option><option value="blue">Blue hour</option><option value="noon">High noon</option><option value="storm">Storm</option></select>
+<select id="detail" aria-label="Level of detail"><option value="auto">Auto LOD</option><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option></select>
+<button id="slew" aria-pressed="false">Slew</button>
+<button id="reset" aria-label="Reset view" title="Reset view">↺</button></nav>
+<div id="labels"></div>
+<footer class="glass"><button id="explode">Explode</button><input type="range" min="0" max="4" step=".01" value="0" id="stage" aria-label="Assembly stage">
+<div id="steps"><button data-step="1">S1</button><button data-step="2">S2</button><button data-step="3">S3</button><button data-step="4">S4</button></div></footer>
+<output id="stats" class="glass"></output>
+</div><div id="loading" role="status">Loading offshore assembly…</div>
+</body></html>

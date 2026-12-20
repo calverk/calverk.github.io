@@ -1,0 +1,5 @@
+OC4 jacket geometry derived from OpenFAST r-test, commit dd5feaaaa500ba7283140107806300d551cff0a7.
+NRELOffshrBsline5MW_OC4Jacket_SubDyn.dat was converted to glTF with SI units and member IDs.
+Source SHA-256 b2c56227f93af02f78b20f795d5d30c1d346f260b3f69c38ff9fe6558843b173.
+See OpenFAST-Apache-2.0.txt. The three example revisions are illustrative additions by Calverk.
+The 500 MW substation is a synthetic demonstration, not an operating facility or an approved design.

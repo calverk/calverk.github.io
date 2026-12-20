@@ -1,0 +1,98 @@
+[
+  {
+    "source_format": "subdyn",
+    "target_format": "sacs",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "subdyn",
+    "target_format": "sesam",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "subdyn",
+    "target_format": "orcaflex",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sacs",
+    "target_format": "subdyn",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sacs",
+    "target_format": "sesam",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sacs",
+    "target_format": "orcaflex",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sesam",
+    "target_format": "subdyn",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sesam",
+    "target_format": "sacs",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "sesam",
+    "target_format": "orcaflex",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "orcaflex",
+    "target_format": "subdyn",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "orcaflex",
+    "target_format": "sacs",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  },
+  {
+    "source_format": "orcaflex",
+    "target_format": "sesam",
+    "nodes": 64,
+    "directed_matches": 112,
+    "max_mm": 0.0,
+    "engineering_review": "OPEN"
+  }
+]
