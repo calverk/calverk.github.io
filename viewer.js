@@ -4,7 +4,7 @@ const vec = (...values) => new THREE.Vector3(...values);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 function showError(error) {
   const message = document.querySelector('#error');
-  message.hidden = false;
+  viewerStatus('error');
   message.textContent = 'Viewer unavailable. ' + error.message;
   canvas.dataset.state = 'error';
 }
@@ -54,7 +54,7 @@ async function startViewer(type, prepare) {
   resize();
   new ResizeObserver(resize).observe(canvas.parentElement);
   const reset = () => view.reset();
-  canvas.ondblclick = reset;
+  document.querySelector('#reset').onclick=canvas.ondblclick = reset;
   canvas.onkeydown = e => { if (e.key === 'Escape' || e.key === 'Home') reset() };
   canvas.addEventListener('webglcontextlost', e => {
     e.preventDefault();
@@ -64,7 +64,7 @@ async function startViewer(type, prepare) {
     if (canvas.dataset.state==='error') return;
     try {
       view.draw(time);
-      if (!canvas.dataset.state) canvas.dataset.state = 'ready';
+      if (!canvas.dataset.state) {canvas.dataset.state = 'ready';viewerStatus('ready')}
       requestAnimationFrame(frame);
     } catch (error) { showError(error) }
   }

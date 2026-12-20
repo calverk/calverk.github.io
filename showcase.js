@@ -3,19 +3,35 @@
 (async () => {
   const station = new URLSearchParams(location.search).get('route') === 'OSS';
   const routeSelect = document.querySelector('#route');
-  if (station) {
-    document.querySelector('link[rel=stylesheet]').href = 'style.css';
-    document.body.className = 'B show';
-    document.body.replaceChildren(document.querySelector('#oss').content);
-  } else {
-    routeSelect.disabled = true;
-    routeSelect.addEventListener('change', event => {
-      if (routeSelect.value !== 'OSS') return;
-      event.stopImmediatePropagation();
-      location.assign('showcase.html?route=OSS');
-    });
-    addEventListener('pageshow', event => {
-      if (event.persisted && window.bench) routeSelect.value = bench.state().route;
+  const byId=id=>document.getElementById(id);
+  const settings=byId('settings'),panel=byId('panel');
+  settings.onclick=()=>{
+    panel.hidden=!panel.hidden;
+    settings.setAttribute('aria-expanded',!panel.hidden);
+  };
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!panel.hidden){settings.click();settings.focus()}
+  });
+  routeSelect.value=station?'OSS':'A';
+  routeSelect.addEventListener('change',e=>{
+    viewerStatus('busy');
+    if(station||routeSelect.value==='OSS'){
+      e.stopImmediatePropagation();
+      location.assign('/showcase.html?route='+routeSelect.value);
+    } else history.replaceState(null,'','?route='+routeSelect.value);
+  });
+  addEventListener('pageshow',e=>{
+    if(e.persisted){routeSelect.value=station?'OSS':bench.state().route;viewerStatus('ready')}
+  });
+  if(station){
+    byId('steps').replaceChildren(byId('oss').content);
+    byId('pdq').remove();
+    byId('mode').textContent='500 MW';
+  }else{
+    routeSelect.disabled=true;
+    byId('detail').addEventListener('change',e=>{
+      byId('mode').textContent=e.target.selectedOptions[0].text;
+      viewerStatus('busy','Updating detail…');
     });
   }
   const scripts = station
@@ -36,8 +52,5 @@
     });
   }
 })().catch(error => {
-  const message = document.querySelector('#error, #loading');
-  message.hidden = false;
-  message.textContent = error.message;
-  console.error(error);
+  viewerStatus('error',error.message);
 });

@@ -1,0 +1,86 @@
+# Calverk — Offshore model revisions in 3D
+
+Compare offshore structural model revisions in 3D and find changed members before delivery.
+
+- [Sample revision audit](https://calverk.com/audit.md): Example revision comparison and audit PDF.
+- [3D platform showcase](https://calverk.com/showcase.md): Interactive 3D offshore structure demonstration.
+- [Evidence](https://calverk.com/benchmarks.md): Public benchmark results and limitations.
+- [Request audit](https://calverk.com/contact.md): Audit intake and confidentiality.
+
+[HTML page](https://calverk.com/)
+
+# Calverk — Sample revision audit
+
+Inspect 3 synthetic changes in a public OC4 structural model and download the sample revision audit PDF. Rev A → Rev B:
+
+| Member | Change | Before | After |
+| --- | --- | --- | --- |
+| M104 | Upper leg diameter | 1,200 mm | 1,400 mm |
+| M82 | Brace replaced, outer diameter | 800 mm | 900 mm |
+| M106 | Sleeve added, sleeve length | 0 mm | 2,000 mm |
+
+[Download the OC4 audit PDF](https://calverk.com/assets/docs/Calverk_OC4_Audit.pdf).
+
+[HTML page](https://calverk.com/audit.html)
+
+# Calverk — 3D platform showcase
+
+Interactive 3D offshore assembly demonstration.
+
+- Full 8-Leg PDQ Drilling & Production.
+- 8-Leg CPP Production.
+- Compact 4-Leg OC4.
+- 500 MW Substation.
+
+The platform view offers orbit, zoom, reset, four lighting modes (Golden hour, Blue hour, Day and Storm), automatic or manual LOD 0–2, Crane motion and an exploded assembly view with upper equipment, perimeter, process skid and deck stages. The substation view offers assembled and roof equipment, walls and decks, and topside views.
+
+Public benchmark results and their limitations are described in [Evidence](https://calverk.com/benchmarks.md). For screening and delivery audits only.
+
+[HTML page](https://calverk.com/showcase.html)
+
+# Calverk — Evidence
+
+## File validation
+
+Khronos glTF-Validator checked both sample models: 0 errors / 0 warnings. This result applies to glTF file validity only. File validity alone cannot establish structural integrity.
+
+- [OC4 validation report](https://calverk.com/assets/docs/oc4-validation.json)
+- [OSS validation report](https://calverk.com/assets/docs/substation-validation.json)
+
+## Numeric comparisons
+
+Maximum nodal drift: 0.000000 mm across 12 OC4 routes between SubDyn, SACS, Sesam and OrcaFlex. Numeric comparisons only. Native solver imports remain unverified.
+
+[12 routes](https://calverk.com/assets/docs/routes.json)
+
+## External checks
+
+Of 444 external checks, 390 PASS, 35 FAIL, 16 need review and 3 are held. The 35 deviations include fatigue curves and density rounding. Results share inputs.
+
+[All 444 checks](https://calverk.com/assets/docs/checks.json)
+
+For screening and delivery audits only. Decisions require review and approval by licensed engineers and classification societies where applicable.
+
+[Capability statement](https://calverk.com/assets/docs/Calverk_B2B_Capability_Statement_2026.pdf)
+
+[Sample report](https://calverk.com/assets/docs/Calverk_OC4_Audit.pdf) · [NDA draft](https://calverk.com/assets/docs/Calverk_Mutual_NDA.pdf)
+
+[HTML page](https://calverk.com/benchmarks.html)
+
+# Calverk — Request a model audit
+
+No files uploaded here. Request an offshore model audit at contact@calverk.com. The 72-hour turnaround starts after agreed intake and NDA.
+
+~~~
+Structure type:
+Files or revisions to compare:
+Timing or NDA needs:
+~~~
+
+1. Describe the model: start with the file format, revision count and the checks you need. Keep files and identifying details out of email.
+2. Agree on access: confirm the scope, confidentiality terms and a secure transfer channel before sharing a model. [Preview NDA draft](https://calverk.com/assets/docs/Calverk_Mutual_NDA.pdf).
+3. Prepare a clean copy: remove names, locations and metadata. Keep the ID mapping locally.
+
+Email <contact@calverk.com> to discuss your offshore structural model.
+
+[HTML page](https://calverk.com/contact.html)

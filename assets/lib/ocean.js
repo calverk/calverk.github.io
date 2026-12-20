@@ -118,14 +118,16 @@ function oceanStudio(T,renderer,scene,camera){
    vec3 r=reflect(-v,N);
    float fres=.021+.979*pow(1.-clamp(dot(N,v),0.,1.),5.);
    vec4 proj=mirrorVP*vec4(wp,1.);
-   vec2 uv=proj.xy/proj.w*.5+.5+N.xz*vec2(.042,.137);
-   uv=clamp(uv,.005,.995);
+   vec2 raw=proj.xy/proj.w*.5+.5+N.xz*vec2(.042,.137);
+   // Fade the mirror into reflected sky before clamping texture samples.
+   vec2 edge=smoothstep(vec2(0.),vec2(.04,.06),min(raw,1.-raw));
+   vec2 uv=clamp(raw,.005,.995);
    vec2 dx=vec2(.0012,.004);
    vec4 obj=(texture2D(reflection,uv)*2.+texture2D(reflection,uv+dx)+texture2D(reflection,uv-dx)
      +texture2D(reflection,uv+dx*vec2(-1.,1.))+texture2D(reflection,uv-dx*vec2(-1.,1.)))/6.;
    vec3 reflectedSky=min(vec3(3.5),atmosphere(normalize(vec3(r.x,abs(r.y)+.016,r.z)),0.))*.52;
    reflectedSky=mix(reflectedSky,min(vec3(1.8),atmosphere(normalize(vec3(-v.x,.025,-v.z)),0.))*.86,smoothstep(650.,1600.,dist));
-   obj.a*=1.-smoothstep(425.,780.,dist);
+   obj.a*=edge.x*edge.y*(1.-smoothstep(425.,780.,dist));
    vec3 scatter=vec3(.002,.031,.062)+vec3(.004,.08,.078)*smoothstep(.10,.63,wp.y)*max(0.,dot(v,-sunDir));
    vec3 ocean=mix(scatter,mix(reflectedSky,obj.rgb,clamp(obj.a,0.,1.)),fres*.75+.097);
    float gloss=clamp(dot(r,sunDir),0.,1.);

@@ -13,7 +13,7 @@ startViewer('showcase', ({scene,camera,orbit,renderer,model,gl})=>{
   });
   orbit.minDistance=9; orbit.maxDistance=560;
   const slider=document.querySelector('input'),buttons=[...document.querySelectorAll('[data-stage]')];
-  const station=document.querySelector('#station');
+  const station=document.querySelector('#reset');
   let level=0,goal=0,last=0,dirty=true,autoFrame=true;
   const step=(x,k)=>THREE.MathUtils.smoothstep(x,k,k+1);
   function position(){
@@ -36,6 +36,7 @@ startViewer('showcase', ({scene,camera,orbit,renderer,model,gl})=>{
     dirty=true;
   }
   function select(stage){
+    document.querySelector('#explode').textContent=stage?'Assemble':'Separate';
     goal=stage; autoFrame=true;
     slider.value=stage;
     slider.setAttribute('aria-valuetext',buttons[stage].textContent);
@@ -48,7 +49,7 @@ startViewer('showcase', ({scene,camera,orbit,renderer,model,gl})=>{
     select(0);level=0;
     position();
   }
-  station.onclick=reset;
+  station.onclick=reset; document.querySelector('#explode').onclick=()=>select(goal?0:3);
   orbit.addEventListener('start',()=>autoFrame=false);
   orbit.addEventListener('change',()=>dirty=true);
   select(0);

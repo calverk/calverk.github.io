@@ -1,0 +1,15 @@
+# Calverk
+
+> Compare offshore structural model revisions in 3D and find changed members before delivery.
+
+## Explore
+
+- [Offshore model revisions in 3D](https://calverk.com/index.md): Compare offshore structural model revisions in 3D and find changed members before delivery.
+- [Sample revision audit](https://calverk.com/audit.md): Inspect 3 synthetic changes in a public OC4 structural model and download the sample revision audit PDF.
+- [3D platform showcase](https://calverk.com/showcase.md): Explore offshore platforms A, B and D and a 500 MW substation in 3D. Separate assemblies and inspect individual stages.
+- [Evidence](https://calverk.com/benchmarks.md): Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.
+- [Request a model audit](https://calverk.com/contact.md): Request an offshore model audit at contact@calverk.com. The 72-hour turnaround starts after agreed intake and NDA.
+
+## Optional
+
+- [Full text](https://calverk.com/llms-full.txt)

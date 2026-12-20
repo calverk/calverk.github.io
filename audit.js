@@ -44,7 +44,7 @@ startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
   orbit.minDistance=4; orbit.maxDistance=310;
   let flight=null, selected=null, dirty=true;
   function go(id, instant=false) {
-    selected=id;
+    selected=id; sleeve.material.emissive.setHex(id===106?0x155d47:0);
     const target=id ? center(id) : vec(0,-9,0);
     const distance=id ? (id===82?36:24) : 132;
     const direction=vec(1.12,id ? .59 : 1.4,1.8).normalize();
@@ -54,8 +54,8 @@ startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
     }
     for(const button of changes) {
       const active=Number(button.dataset.member)===id;
-      button.setAttribute('aria-expanded',active);
-      document.getElementById(button.getAttribute('aria-controls')).hidden=!active;
+      button.setAttribute('aria-pressed',active);
+      button.title=active?'Clear selection':'Focus member';
     }
     canvas.dataset.member=id||'';
     flight={time:performance.now(), from:camera.position.clone(), focus:orbit.target.clone(),eye,target};

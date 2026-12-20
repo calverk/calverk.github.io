@@ -1,38 +1,54 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script defer src="status.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calverk | Showcase</title>
+<title>Calverk | 3D platform showcase</title>
 <link rel="icon" href="assets/media/mark.svg">
-<link rel="stylesheet" href="showcase_pdq/workbench.css">
+<link rel="stylesheet" href="style.css">
 <script defer src="showcase.js"></script>
+<meta name="description" content="Explore offshore platforms A, B and D and a 500 MW substation in 3D. Separate assemblies and inspect individual stages.">
+<link rel="canonical" href="https://calverk.com/showcase.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calverk">
+<meta property="og:title" content="Calverk | 3D platform showcase">
+<meta property="og:description" content="Explore offshore platforms A, B and D and a 500 MW substation in 3D. Separate assemblies and inspect individual stages.">
+<meta property="og:url" content="https://calverk.com/showcase.html">
+<meta property="og:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta property="og:image:alt" content="Eight-leg drilling and production platform at blue hour">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calverk | 3D platform showcase">
+<meta name="twitter:description" content="Explore offshore platforms A, B and D and a 500 MW substation in 3D. Separate assemblies and inspect individual stages.">
+<meta name="twitter:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta name="twitter:image:alt" content="Eight-leg drilling and production platform at blue hour">
+<link rel="describedby" href="/llms.txt">
+<link rel="alternate" type="text/markdown" href="/showcase.md">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://calverk.com/showcase.html#webpage",
+  "url": "https://calverk.com/showcase.html",
+  "name": "Calverk | 3D platform showcase",
+  "description": "Explore offshore platforms A, B and D and a 500 MW substation in 3D. Separate assemblies and inspect individual stages.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@id": "https://calverk.com/#website"
+  },
+  "publisher": {
+    "@id": "https://calverk.com/#organization"
+  }
+}</script>
 </head>
-<body>
-<canvas id="world" aria-label="Drag to orbit, scroll to zoom, double click to reset"></canvas>
-<div id="ui">
-<header class="glass"><a href="index.html" aria-label="Calverk home"><strong><svg width="25" height="25" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk</strong></a>
-<select id="route" aria-label="Platform"><option value="A">Full 8-Leg PDQ Drilling &amp; Production</option><option value="B">8-Leg CPP Production</option><option value="D">Compact 4-Leg OC4</option><option value="OSS">500 MW Substation</option></select></header>
-<nav class="glass">
-<select id="light" aria-label="Light"><option value="golden">Golden hour</option><option value="blue">Blue hour</option><option value="noon">High noon</option><option value="storm">Storm</option></select>
-<select id="detail" aria-label="Level of detail"><option value="auto">Auto LOD</option><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option></select>
-<button id="slew" aria-pressed="false">Slew</button>
-<button id="reset" aria-label="Reset view" title="Reset view">↺</button></nav>
-<div id="labels"></div>
-<footer class="glass"><button id="explode">Explode</button><input type="range" min="0" max="4" step=".01" value="0" id="stage" aria-label="Assembly stage">
-<div id="steps"><button data-step="1">S1</button><button data-step="2">S2</button><button data-step="3">S3</button><button data-step="4">S4</button></div></footer>
-<output id="stats" class="glass"></output>
-</div><div id="loading" role="status">Loading offshore assembly…</div>
-<template id="oss">
-<header><a class="brand" href="index.html" aria-label="Calverk home"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk Showcase</a></header><figure><canvas id="world" tabindex="0" aria-label="Drag to orbit, scroll or pinch to zoom. Double-click to reset."></canvas></figure>
-<div class="dock"><div class="assets">
-<button id="station" class="on" aria-pressed="true" title="Reset view">500 MW Substation</button>
-<a href="showcase.html">Back to platforms</a>
-</div>
-<div class="steps">
-<input aria-label="Assembly stage" type="range" min="0" max="3" step="1" value="0">
-<div class="stops"><button data-stage="0">Assembled</button><button data-stage="1">S1</button><button data-stage="2">S2</button><button data-stage="3">S3</button></div>
-</div></div><p role="alert" id="error" hidden></p>
-</template>
-</body>
-</html>
+<body class="showcase" id="ui"><header><a class="brand" href="/" aria-label="Calverk home"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk</a><nav aria-label="Main"><a aria-current="page" class="" href="/audit.html">Demo</a><a class="" href="/benchmarks.html">Evidence</a><a class="" href="/contact.html">Request audit</a></nav></header><nav class="sub" aria-label="Demo"><a class="" href="/audit.html">Sample revision audit</a><a aria-current="page" class="" href="/showcase.html">3D platform showcase</a></nav><main><h1 class="sr">3D platform showcase</h1>
+<div class="row tools"><select id="route" aria-label="Platform"><option value="A">A · 8-leg PDQ</option><option value="B">B · 8-leg CPP</option><option value="D">D · 4-leg OC4</option><option value="OSS">Substation (OSS)</option></select>
+<span id="mode">Auto detail</span><button id="reset">Reset view</button><button id="explode">Separate</button><button id="settings" aria-expanded="false" aria-controls="panel">View settings</button></div>
+<div id="panel" hidden><div id="pdq"><label>Detail (LOD) <select id="detail"><option value="auto">Auto detail</option><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option></select></label>
+<label>Light <select id="light"><option value="golden">Golden hour</option><option value="blue">Blue hour</option><option value="noon">Day</option><option value="storm">Storm</option></select></label>
+<button id="craneMotion" aria-pressed="false">Crane motion</button><span id="stats" hidden></span></div>
+<div id="steps"><label for="stage">Stage</label><input id="stage" type="range" min="0" max="4" step=".01" value="0" aria-label="Assembly stage"><button data-step="1">Upper equipment</button><button data-step="2">Perimeter</button><button data-step="3">Process skids</button><button data-step="4">Deck</button></div></div>
+<figure><canvas id="world" tabindex="0" aria-label="Drag to orbit, scroll or pinch to zoom. Home resets the view."></canvas><div id="loading" role="status">Loading 3D model…</div><div id="error" role="alert" hidden></div><button id="retry" hidden>Retry</button><div id="labels"></div></figure></main>
+<template id="oss"><label for="stationStage">Stage</label><input id="stationStage" type="range" min="0" max="3" step="1" value="0" aria-label="Assembly stage"><button data-stage="0">Assembled</button><button data-stage="1">Roof equipment</button><button data-stage="2">Walls and decks</button><button data-stage="3">Topside</button></template><footer><span>Drag to orbit · Scroll to zoom</span><a class="" href="/benchmarks.html">Next: Evidence →</a><a class="primary" href="/contact.html">Request an audit →</a></footer></body></html>

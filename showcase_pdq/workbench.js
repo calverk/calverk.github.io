@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), T=THREE, V=(...p)=>new T.Vector3(...p);
 const params=new URLSearchParams(location.search),clean=params.get('clean')==='1';
-$('ui').hidden=clean;
+const still=matchMedia('(prefers-reduced-motion: reduce)');
 const assetRoot=new URL('assets/',document.currentScript.src);
 const pending=new Map(),pool=new Map();
 window.CalverkAsset=(key,data)=>pending.get(key)(data);
@@ -82,7 +82,7 @@ function finishFade(){
 }
 const lampMaterial=new T.MeshBasicMaterial({color:new T.Color(20,7.2,1.7)}),bulb=new T.SphereGeometry(.115,8,6);
 const lamps=new T.Group();scene.add(lamps);
-let route,env,entities=[],parts={},rotors=[],cranes=[],lod=-1,loading=false,level=0,target=0,auto=true,angle=0,slew=false,dead=false,raf,measure=null;
+let route,env,entities=[],parts={},rotors=[],cranes=[],lod=-1,loading=false,level=0,target=0,auto=true,angle=0,craneMotion=false,dead=false,raf,measure=null;
 let levels={},distances={},desiredRoute,statsFPS=0,blocked=false;
 const box=new T.Box3();
 const names={M01:'Jacket',M02:'Deck truss',M03:'Compression',M04:'Living quarters',M05:'Helideck',M06:'Flare boom',M08:'Crane',M09:'Lifeboat',M10:'Wellheads',M07:'Derrick',M11:'Conductors',M12:'Gas turbines',M13:'Process towers',M14:'Pipe rack + mast',M15:'Deck cargo'};
@@ -117,26 +117,26 @@ function updateLabels(){
     if(anchor[id])c.set(...anchor[id]);
    }
    const pos=V(c.x,id==='M01'?9:c.z,-c.y).add(g.position).project(camera);
-   const x=(pos.x+1)*innerWidth/2,y=(1-pos.y)*innerHeight/2;
+   const x=(pos.x+1)*canvas.clientWidth/2,y=(1-pos.y)*canvas.clientHeight/2;
    if(pdq){
     const side=['M01','M06','M07','M08','M10','M11','M12','M14'].includes(id)?0:1;
     sides[side].push({el,line,x,y});return;
    }
-   const left=j<5,narrow=innerWidth<780;
-   const px=left?(narrow&&j>=2?[12,12,12,43,99][j]:12):innerWidth-el.offsetWidth-12;
+   const left=j<5,narrow=canvas.clientWidth<780;
+   const px=left?(narrow&&j>=2?[12,12,12,43,99][j]:12):canvas.clientWidth-el.offsetWidth-12;
    const row=j%5;
-   const py=innerWidth<780?(row<2?115+row*41:innerHeight-254+(row-2)*41)
-       :innerHeight*[.14,.235,.47,.675,.825,.165,.34,.585,.76][j];
+   const py=canvas.clientWidth<780?(row<2?50+row*50:canvas.clientHeight-178+(row-2)*50)
+       :canvas.clientHeight*[.14,.235,.47,.675,.825,.165,.34,.585,.76][j];
    el.style.left=px+'px';el.style.top=py+'px';
    for(const [k,v] of Object.entries({x1:left?px+el.offsetWidth*(narrow&&j===2?.58:1):px,y1:narrow&&j===2?py:py+14,x2:x,y2:y}))line.setAttribute(k,v);
  });
  // Distribute the two rails in projected order as the user orbits.
  sides.forEach((rail,side)=>{
   rail.sort((a,b)=>a.y-b.y);
-  const margin=innerWidth<780?127:110;
-  const row=i=>margin+(innerHeight-2*margin)*i/(rail.length-1);
+  const margin=canvas.clientWidth<780?48:74;
+  const row=i=>margin+(canvas.clientHeight-2*margin)*i/(rail.length-1);
   // Uncross leaders with unequal lengths by swapping their origins.
-  const distance=(item,i)=>Math.hypot(item.x-(side?innerWidth:0),item.y-row(i));
+  const distance=(item,i)=>Math.hypot(item.x-(side?canvas.clientWidth:0),item.y-row(i));
   for(let pass=0;pass<rail.length;pass++){
    let swapped=false;
    for(let j=1;j<rail.length;j++)for(let i=0;i<j;i++){
@@ -148,8 +148,8 @@ function updateLabels(){
    if(!swapped)break;
   }
   rail.forEach(({el,line,x,y},i)=>{
-  const narrow=innerWidth<780,edge=narrow?5:14;
-  const px=side?innerWidth-edge-el.offsetWidth:edge;
+  const narrow=canvas.clientWidth<780,edge=narrow?5:14;
+  const px=side?canvas.clientWidth-edge-el.offsetWidth:edge;
   const py=row(i);
   el.style.left=px+'px';el.style.top=(py-el.offsetHeight/2)+'px';
   for(const [k,v] of Object.entries({x1:side?px:px+el.offsetWidth,y1:py,x2:x,y2:y}))line.setAttribute(k,v);
@@ -261,7 +261,7 @@ async function load(r,plan){
    for(const g of Object.values(parts))scene.remove(g);
    parts={};levels={};distances={};route=r;
   }
-  const blend=!change&&target===level;
+  const blend=!still.matches&&!change&&target===level;
   for(const [id,l,g] of pairs){
    if(current[id]!==l)continue; // Camera or manual lock changed during fetch.
    const old=parts[id];
@@ -296,14 +296,14 @@ function pose(eye,aim){
 function frame(){
  if(route==='A'){
   const t=.78*T.MathUtils.smoothstep(level,0,1)+.22*level/4,focus=V(-8+6*t,38+17*t,0);
-  const span=(1+t*.368)*(clean?1:1.085)*Math.max(1,1.32/camera.aspect);
+  const span=(1+t*.368)*(clean?1:1.085)*Math.max(1,1.18/camera.aspect);
   const eye=V(61-25*t,23+16*t,135+12*t).multiplyScalar(span).add(focus);
   pose(eye.toArray(),focus.toArray());return;
  }
- const b=route!=='D',scale=(b?1.06:.9)*Math.max(1,1.23/camera.aspect);
+ const b=route!=='D',scale=(b?1.06:.9)*Math.max(1,(b?1.29:1.19)/camera.aspect);
  const focus=V(b?-8:-5,(b?32:27)+level*6,0);
  // Leave the top instrument bars outside the crane/helideck silhouette.
- const margin=clean||innerWidth<780?1:(b?1.03:1.085)+level*(b?.03:.043);
+ const margin=clean||canvas.clientWidth<780?1:(b?1.05:1.13)+level*(b?.03:.043);
  const eye=V((b?65:31)-level*(b?12:4),13+level*6,119).multiplyScalar(scale*margin*(1+level*.14)).add(focus);
  pose(eye.toArray(),focus.toArray());
 }
@@ -329,13 +329,13 @@ function position(){
  renderer.shadowMap.needsUpdate=true;
 }
 function stage(n){
- target=Number(n);auto=true;$('stage').value=n;$('explode').textContent=n>0?'Assemble':'Explode';
+ target=Number(n);auto=true;$('stage').value=n;$('explode').textContent=n>0?'Assemble':'Separate';
  for(const button of document.querySelectorAll('[data-step]'))button.setAttribute('aria-pressed',+button.dataset.step===target);
 }
 function reset(){camera.zoom=1;camera.updateProjectionMatrix();stage(0);level=0;position();frame()}
 function resize(){
- camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
- renderer.setPixelRatio(clean?2:1);renderer.setSize(innerWidth,innerHeight,false);
+ camera.aspect=canvas.clientWidth/canvas.clientHeight;camera.updateProjectionMatrix();
+ renderer.setPixelRatio(clean?2:1);renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
  if(auto&&route)frame();
 }
 function shot(name){
@@ -370,7 +370,7 @@ function shot(name){
  camera.updateProjectionMatrix();
  pose(...shots[name]);
 }
-function fail(e){blocked=true;$('loading').hidden=false;$('loading').textContent=e.message;console.error(e)}
+function fail(e){blocked=true;viewerStatus('error',e.message);console.error(e)}
 let last=0,count=0,start=0,frames=0;
 function tick(t){
  if(dead)return;
@@ -380,28 +380,28 @@ function tick(t){
   if(transition.value>=1||level!==target)finishFade();
  }
  if(level!==target){
-  level+=Math.sign(target-level)*Math.min(Math.abs(target-level),dt*2.5);
+  level+=Math.sign(target-level)*Math.min(Math.abs(target-level),still.matches?4:dt*2.5);
   if(Math.abs(level-target)<1e-6)level=target;
   position();if(auto)frame();
  }
  controls.update();
  for(const g of fading)g.traverse(m=>{
   if(!m.isMesh)return;
-  if(m.userData.joint.includes('FAN_ROTOR_'))m.rotation.y=t*.00086;
+  if(m.userData.joint.includes('FAN_ROTOR_'))m.rotation.y=still.matches?0:t*.00086;
   if(m.userData.joint==='CRANE_SLEW_GROUP')m.rotation.y=angle;
  });
- rotors.forEach(m=>m.rotation.y=t*.00086);
- angle+=((slew?.103*Math.sin(t*.0005):0)-angle)*(1-Math.exp(-dt*4));
+ rotors.forEach(m=>m.rotation.y=still.matches?0:t*.00086);
+ angle+=((craneMotion?.103*Math.sin(t*.0005):0)-angle)*(1-Math.exp(-dt*4));
  cranes.forEach(m=>m.rotation.y=angle);
- if((slew||Math.abs(angle)>.00001)&&frames%5===0)renderer.shadowMap.needsUpdate=true;
+ if((craneMotion||Math.abs(angle)>.00001)&&frames%5===0)renderer.shadowMap.needsUpdate=true;
  if(!loading&&!blocked){
   if(desiredRoute!==route)switchRoute(desiredRoute).catch(fail);
   else if(!fading.length){
    const changes=desired();
-   if(Object.keys(changes).length)load(route,changes).catch(fail);
+   if(Object.keys(changes).length)load(route,changes).catch(fail);else if(!$('loading').hidden)viewerStatus('ready');
   }
  }
- fire.update(t*.001,route,parts.M06,level);env.update(dt);sky.update(climate,env.time);light.update(env);
+ fire.update(still.matches?2:t*.001,route,parts.M06,level);env.update(still.matches?0:dt);sky.update(climate,env.time);light.update(env);
  renderer.info.reset();sea.render();post.render(scene,camera,sea.compose);
  renderer.setRenderTarget(null);updateLabels();
  const info=renderer.info.render;
@@ -429,7 +429,8 @@ function destroy(){
 async function init(){
  resize();addEventListener('resize',resize);
  $('route').value=Object.hasOwn(assembly.routes,params.get('route'))?params.get('route'):'A';
- $('detail').value=params.get('lod')||'auto';
+ $('detail').value=['0','1','2'].includes(params.get('lod'))?params.get('lod'):'auto';
+ $('mode').textContent=$('detail').selectedOptions[0].text;
  setLight(params.get('light')||'golden');
  await switchRoute($('route').value);
  reset();if(params.get('shot'))shot(params.get('shot'));
@@ -444,7 +445,7 @@ async function init(){
  $('light').onchange=e=>setLight(e.target.value);
  $('route').disabled=false;
  $('route').onchange=e=>{desiredRoute=e.target.value;blocked=false};
- $('slew').onclick=()=>{$('slew').setAttribute('aria-pressed',slew=!slew)};
+ $('craneMotion').onclick=()=>{$('craneMotion').setAttribute('aria-pressed',craneMotion=!craneMotion)};
  $('explode').onclick=()=>stage(target>0?0:4);
  $('stage').oninput=e=>stage(e.target.value);
  for(const b of document.querySelectorAll('[data-step]'))b.onclick=()=>stage(+b.dataset.step);
@@ -452,6 +453,6 @@ async function init(){
  controls.addEventListener('start',()=>auto=false);
  window.bench={inspect(eye,aim){auto=false;pose(eye,aim)},setLight,shot,stage,reset,destroy,distance,choose,begin(){measure=[]},end(){const rows=measure;measure=null;return rows},
  state:()=>({frames,tip:fire.position.toArray(),route,lod,offsets:Object.fromEntries(Object.entries(parts).map(([k,g])=>[k,g.position.toArray()])),cache:[...pool.keys()],levels:{...levels},distances:{...distances},...stats(),hud:$('stats').textContent,near:camera.near,sides:[coat,incoming,outgoing].map(m=>m.side),minDistance:controls.minDistance,loading,blend:transition.value,level,target,angle,contacts:+canvas.dataset.contacts,eye:camera.position.toArray(),aim:controls.target.toArray(),rotors:rotors.map(m=>m.rotation.y),cranes:cranes.length,lights:climate.weather,calls:renderer.info.render.calls,contextLost:gl.isContextLost(),memory:{...renderer.info.memory}})};
- tick(performance.now());$('loading').hidden=true;
+ tick(performance.now());viewerStatus('ready');
 }
 init().catch(fail);

@@ -1,16 +1,12 @@
-const button = document.querySelector('#copy');
-button.onclick = async () => {
-  const email = document.querySelector('#email');
-  try {
-    await navigator.clipboard.writeText(email.textContent);
-    button.textContent = 'Copied';
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(email);
-    const selection = getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
-    button.textContent = document.execCommand('copy') ? 'Copied' : 'Select and copy';
+for(const [id,target] of [['copy','email'],['copyTemplate','template']]){
+ document.getElementById(id).onclick=async()=>{
+  const feedback=document.querySelector('#feedback'),node=document.getElementById(target);
+  try{
+   await navigator.clipboard.writeText(node.textContent);
+   feedback.textContent=target==='email'?'Email copied':'Template copied';
+  }catch{
+   getSelection().selectAllChildren(node);
+   feedback.textContent='Text selected. Copy manually.';
   }
-  setTimeout(() => button.textContent = 'Copy email', 2400);
-};
+ };
+}
