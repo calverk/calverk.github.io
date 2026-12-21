@@ -24,7 +24,7 @@
   let scriptUrl;
   try { scriptUrl = new URL(endpoint); } catch { return; }
   if (scriptUrl.protocol !== 'https:' || scriptUrl.username || scriptUrl.password || scriptUrl.search || scriptUrl.hash) return;
-  const paths = new Set(['/','/index.html','/audit.html','/showcase.html','/benchmarks.html','/contact.html']);
+  const paths = new Set(['/','/index.html','/assets/','/assets/index.html','/audit.html','/showcase.html','/benchmarks.html','/contact.html','/tools/','/tools/index.html','/pro/','/pro/index.html','/contact/','/contact/index.html']);
   if (!paths.has(location.pathname)) return;
   // Only fixed page paths and allowlisted business events can enter the analytics payload.
   window.calverkBeforeSend = (type, payload) => {

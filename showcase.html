@@ -1,11 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calverk | 3D platform showcase</title>
-<link rel="icon" href="assets/media/mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/mark.png">
+<link rel="stylesheet" href="legacy.css">
 <link rel="preload" as="image" href="frames/o00.webp" fetchpriority="high">
 <link rel="stylesheet" href="showcase.css">
 <script defer src="showcase.js"></script>
@@ -46,7 +49,7 @@
 <script defer src="site-config.js"></script>
 <script defer src="analytics.js"></script>
 </head>
-<body class="showcase" id="ui"><header><a class="brand" href="index.html" aria-label="Calverk home"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk</a><nav aria-label="Main"><a aria-current="page" class="" href="audit.html">Demo</a><a class="" href="benchmarks.html">Evidence</a><a class="" href="contact.html">Request audit</a></nav></header><nav class="sub" aria-label="Demo"><a class="" href="audit.html">Sample revision audit</a><a aria-current="page" class="" href="showcase.html" data-analytics="click_showcase">3D platform showcase</a></nav><main><h1 class="sr">3D platform showcase</h1><section class="cinema" data-mode="0" aria-label="Offshore platform cinematic viewer">
+<body class="showcase" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/index.html">3D Assets</a><a href="tools/index.html">Open-Source Tools</a><a href="contact/index.html">Contact</a></nav></header><nav class="sub" aria-label="Demo"><a class="" href="audit.html">Sample revision audit</a><a aria-current="page" class="" href="showcase.html" data-analytics="click_showcase">3D platform showcase</a></nav><main><h1 class="sr">3D platform showcase</h1><section class="cinema" data-mode="0" aria-label="Offshore platform cinematic viewer">
  <div id="scene">
   <canvas id="back" width="96" height="60" aria-hidden="true"></canvas>
   <img id="hero" elementtiming="hero" fetchpriority="high" src="frames/o00.webp" alt="Eight-leg offshore platform at blue hour" draggable="false">
@@ -82,3 +85,4 @@
  </div>
  <div id="progress"></div><div id="error" role="alert"></div>
 </section></main><footer><span>Showing flagship 8-leg PDQ (pre-rendered Cycles preview).</span><a href="benchmarks.html">Next: Evidence →</a><a class="primary" href="contact.html">Request an audit →</a></footer></body></html>
+

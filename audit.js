@@ -1,7 +1,7 @@
 'use strict';
 startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
   const members = new Map(), changes = [...document.querySelectorAll('[data-member]')];
-  const colors = new Map([[104,0x185cff],[82,0xff8300],[106,0x009478]]);
+  const colors = new Map([[104,0x1658cc],[82,0xff8300],[106,0x009478]]);
   model.scene.traverse(mesh => {
     if (!mesh.isMesh) return;
     const id = mesh.userData.member_id;
@@ -51,7 +51,7 @@ startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
     const direction=vec(1.12,id ? .59 : 1.4,1.8).normalize();
     const eye=direction.multiplyScalar(distance*Math.max(1,.69/camera.aspect)).add(target);
     for(const [key,mesh] of members) {
-      mesh.material.emissive.setHex(key===id ? (colors.has(key)?0x242424:0x1255dc):0);
+      mesh.material.emissive.setHex(key===id ? (colors.has(key)?0x242424:0x1658cc):0);
     }
     for(const button of changes) {
       const active=Number(button.dataset.member)===id;

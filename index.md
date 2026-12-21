@@ -1,10 +1,8 @@
-# Calverk — Offshore model revisions in 3D
+# Calverk
 
-Compare offshore structural model revisions in 3D and find changed members before delivery.
+3D assets, open-source tools and custom engineering.
 
-- [Sample revision audit](https://calverk.com/audit.md): Example revision comparison and audit PDF.
-- [3D platform showcase](https://calverk.com/showcase.md): Explore the flagship eight-leg PDQ in a pre-rendered Cycles preview: rotate, separate three platform layers and inspect close-ups.
-- [Evidence](https://calverk.com/benchmarks.md): Public benchmark results and limitations.
-- [Request audit](https://calverk.com/contact.md): Audit intake and confidentiality.
-
-[HTML page](https://calverk.com/)
+- [3D Assets](https://calverk.com/assets/)
+- [Open-source tools](https://calverk.com/tools/)
+- [Custom engineering](https://calverk.com/contact/)
+- [Showcase](https://calverk.com/showcase.html)

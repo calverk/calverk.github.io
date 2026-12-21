@@ -1,11 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calverk | Evidence</title>
-<link rel="icon" href="assets/media/mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/mark.png">
+<link rel="stylesheet" href="legacy.css">
 <script src="site-config.js" defer></script>
 <meta name="description" content="Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.">
 <link rel="canonical" href="https://calverk.com/benchmarks.html">
@@ -43,7 +46,7 @@
 }</script>
 <script defer src="analytics.js"></script>
 </head>
-<body class="benchmarks" id="ui"><header><a class="brand" href="index.html" aria-label="Calverk home"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0 30 8 24 11.5 16 7 8 11.5 8 20.5 16 25 24 20.5 30 24 16 32 2 24 2 8Z"/><path fill="currentColor" d="m11 13 5-3 6 3.5-5 3 5 3L16 22l-5-3Z"/></svg>Calverk</a><nav aria-label="Main"><a class="" href="audit.html">Demo</a><a aria-current="page" class="" href="benchmarks.html">Evidence</a><a class="" href="contact.html">Request audit</a></nav></header><main><h1>Evidence</h1><p>Public checks cover file validity and numerical agreement. They cannot establish structural safety.</p>
+<body class="benchmarks" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/index.html">3D Assets</a><a href="tools/index.html">Open-Source Tools</a><a href="contact/index.html">Contact</a></nav></header><main><h1>Evidence</h1><p>Public checks cover file validity and numerical agreement. They cannot establish structural safety.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Validation results"><table><caption>What these checks actually verify</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Limits</th></tr></thead>
 <tbody><tr><th scope="row">File validity</th><td>0 errors / 0 warnings</td><td>Khronos glTF-Validator checked the OC4 and OSS files only.</td></tr>
 <tr><th scope="row">12 OC4 cases</th><td>0.000000 mm maximum nodal drift</td><td>Numeric comparisons across SubDyn, SACS, Sesam and OrcaFlex. Native solver imports remain unverified.</td></tr>
