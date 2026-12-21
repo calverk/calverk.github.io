@@ -934,3 +934,15 @@ h1 {
     animation: none;
   }
 }
+
+
+/* Stable widths keep both actions in place during feedback. */
+.findings-head { flex-wrap: wrap; gap: 8px; }
+.report-actions { display: grid; grid-template-columns: 1.1fr 1fr; gap: 6px; width: min(100%, 270px); }
+.report-actions button { padding: 0 6px; min-width: 0; }
+.issue-detail, .error-banner, .viewport-state { overflow-wrap: anywhere; }
+@media (max-width: 400px) {
+  .report-actions { width: 100%; }
+  .viewport-controls { gap: 5px; right: 8px; }
+  .vp-btn { padding-inline: 8px; }
+}

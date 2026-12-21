@@ -1,0 +1,7 @@
+Google Draco for glTF (gltf_2.0_draco_extension)
+Copyright The Draco Authors. Licensed under Apache-2.0, see LICENSE.txt.
+Source distribution: Three.js r187, examples/jsm/libs/draco/gltf/
+draco_wasm_wrapper.js -> draco_decoder_gltf.js
+draco_decoder.wasm -> draco_decoder_gltf.wasm
+Both payloads are unchanged. The wrapper receives wasmBinary explicitly.
+https://github.com/google/draco

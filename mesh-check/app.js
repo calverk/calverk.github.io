@@ -39,7 +39,7 @@
     fileError: document.getElementById('file-error'),
     fileErrorTitle: document.getElementById('file-error-title'),
     fileErrorDetail: document.getElementById('file-error-detail'),
-    fileErrorPrev: document.getElementById('file-error-prev'),
+    btnDownload: document.getElementById('btn-download-report'),
     btnDismissError: document.getElementById('btn-dismiss-error'),
     verdictCard: document.getElementById('verdict-card'),
     statusBadge: document.getElementById('status-badge'),
@@ -85,7 +85,6 @@
     dirty: true,
     loadSeq: 0,
     dragDepth: 0,
-    copyTimer: null,
   };
 
   function getDisplayStatus(status) {
@@ -808,13 +807,11 @@
   function clearFileError() {
     els.fileError.hidden = true;
     els.fileErrorDetail.textContent = '';
-    if (els.fileErrorPrev) els.fileErrorPrev.hidden = true;
   }
 
-  function showFileError(title, detail, hasPreviousModel) {
+  function showFileError(title, detail) {
     els.fileErrorTitle.textContent = title;
     els.fileErrorDetail.textContent = detail;
-    if (els.fileErrorPrev) els.fileErrorPrev.hidden = !hasPreviousModel;
     els.fileError.hidden = false;
   }
 
@@ -911,10 +908,7 @@
     renderMetrics(report);
     renderPartialBox(report);
 
-    els.btnCopy.disabled = false;
-    els.btnCopy.classList.remove('is-copied');
-    els.btnCopy.textContent = 'Copy Report';
-    els.findingsList.classList.remove('is-loading');
+    setExportEnabled(true);
 
     const s = report.summary;
     els.findingsList.innerHTML = '';
@@ -987,11 +981,21 @@
     els.canvas.dataset.selectedIssue = '';
     clearAllHighlights();
 
-    els.findingsList.querySelectorAll('.issue-btn').forEach((btn) => {
-      btn.setAttribute('aria-pressed', 'false');
-      const act = btn.querySelector('.issue-action');
-      if (act) act.textContent = 'Focus ↗';
-    });
+    state.report = null;
+    state.activeSampleKey = null;
+    syncSampleButtons();
+    els.findingsList.replaceChildren();
+    els.canvas.dataset.status = 'RUNNING';
+    els.canvas.dataset.state = 'loading';
+    els.canvas.dataset.moving = 'false';
+    if (state.mobileOrbitActive) setMobileOrbit(false);
+    els.canvas.dataset.parts = '0';
+    delete els.canvas.dataset.executionMode;
+    state.flight = null;
+    clearGroup(state.modelGroup);
+    clearGroup(state.helperGroup);
+    state.meshEntries = [];
+    setExportEnabled(false);
 
     if (els.loadingText) els.loadingText.textContent = `Inspecting ${filename}…`;
     if (state.renderer) {
@@ -1009,57 +1013,38 @@
     els.mDims.textContent = '…';
     els.mTime.textContent = '…';
 
-    els.btnCopy.disabled = true;
     els.partialBox.hidden = true;
-    els.findingsList.classList.add('is-loading');
-    els.findingsList.querySelectorAll('button').forEach((b) => { b.disabled = true; });
   }
 
-  function restorePreviousUiAfterError() {
+  function failInspection(err) {
     state.isLoading = false;
-    els.findingsList.classList.remove('is-loading');
-    els.findingsList.querySelectorAll('button').forEach((b) => { b.disabled = false; });
-    els.findingsList.querySelectorAll('.issue-btn').forEach((btn) => {
-      btn.setAttribute('aria-pressed', 'false');
-      const act = btn.querySelector('.issue-action');
-      if (act) act.textContent = 'Focus ↗';
-    });
-    syncSampleButtons();
-
-    if (state.report) {
-      renderVerdict(state.report);
-      renderMetrics(state.report);
-      renderPartialBox(state.report);
-      els.btnCopy.disabled = false;
-      applyHighlight(null);
-    } else {
-      els.verdictCard.dataset.status = 'FAIL';
-      els.statusBadge.textContent = 'ERROR';
-      els.verdictSummary.textContent = 'Invalid file.';
-    }
+    els.loading.hidden = true;
+    els.canvas.dataset.status = 'ERROR';
+    if (state.renderer) showViewportError('No preview. Choose another GLB or load a sample.');
+    els.verdictCard.dataset.status = 'FAIL';
+    els.statusBadge.textContent = 'ERROR';
+    els.verdictSummary.textContent = 'Inspection stopped. No report available.';
+    showFileError('Cannot inspect file', err.message || 'Please check the file and try again.');
   }
 
-  async function inspectAndDisplay(arrayBuffer, filename, activeSampleKey, engineOptions) {
+  // Reserve the sequence number before any file reads. A slow read or preview
+  // from an older drop must never replace a later result.
+  async function inspectAndDisplay(source, filename, activeSampleKey, engineOptions) {
     const seq = ++state.loadSeq;
     clearFileError();
     setLoadingState(filename);
-
-    let report;
+    let arrayBuffer, report;
     try {
+      arrayBuffer = typeof source === 'function' ? await source() : source;
+      if (seq !== state.loadSeq) return;
       report = await window.CalverkMeshEngine.runAsync(arrayBuffer, filename, engineOptions);
     } catch (err) {
-      if (seq !== state.loadSeq) return;
-      els.loading.hidden = true;
-      showFileError(
-        `Cannot inspect "${filename}"`,
-        err && err.message ? err.message : 'Please drop a .glb or self-contained .gltf file.',
-        Boolean(state.report)
-      );
-      restorePreviousUiAfterError();
+      if (seq === state.loadSeq) failInspection(err);
       return;
     }
-
     if (seq !== state.loadSeq) return;
+    const preview = report.preview || arrayBuffer;
+    delete report.preview;
 
     // Only update sample button state AFTER successful parse (prevents broken-file button confusion)
     state.activeSampleKey = activeSampleKey;
@@ -1094,7 +1079,7 @@
     } else if (state.renderer) {
       try {
         const loader = createOfflineGltfLoader();
-        const gltf = await loader.parseAsync(arrayBuffer.slice(0), '');
+        const gltf = await loader.parseAsync(preview, '');
         if (seq !== state.loadSeq) return;
         mountThreeScene(gltf);
       } catch (err) {
@@ -1111,58 +1096,72 @@
     renderReport(report);
   }
 
-  async function loadSample(sampleKey) {
-    try {
-      const { buffer, filename } = await fetchSampleBuffer(sampleKey);
-      await inspectAndDisplay(buffer, filename, sampleKey);
-    } catch (err) {
-      showFileError('Could not load sample model', err && err.message ? err.message : String(err), Boolean(state.report));
-      els.loading.hidden = true;
-      restorePreviousUiAfterError();
-    }
+  function loadSample(key) {
+    return inspectAndDisplay(async () => (await fetchSampleBuffer(key)).buffer, SAMPLES[key].filename, key);
   }
 
-  async function handleLocalFile(file) {
+  function handleLocalFile(file) {
     if (!file) return;
-    if (file.size > window.CalverkMeshEngine.DEFAULT_BUDGET.maxFileBytes) {
-      const mb = (file.size / (1024 * 1024)).toFixed(1);
-      showFileError(
-        `Cannot inspect "${file.name}"`,
-        `File size (${mb} MB) exceeds the 100 MB browser preflight safety cap.`,
-        Boolean(state.report)
-      );
-      return;
-    }
-    const buffer = await file.arrayBuffer();
-    await inspectAndDisplay(buffer, file.name, null);
+    return inspectAndDisplay(() => {
+      if (file.size > window.CalverkMeshEngine.DEFAULT_BUDGET.maxFileBytes) {
+        throw new Error('File exceeds the 100 MB browser preflight safety cap.');
+      }
+      return file.arrayBuffer();
+    }, file.name, null);
   }
 
-  /* ------------------------------------------------------------------ */
-  /* 8. Wire UI Events + Full-Window Drag-and-Drop Hijack               */
-  /* ------------------------------------------------------------------ */
+  const labels = new Map([[els.btnCopy, 'Copy Markdown'], [els.btnDownload, 'Download .md']]);
+  const timers = new Map();
+  function resetFeedback(button) {
+    clearTimeout(timers.get(button));
+    button.textContent = labels.get(button);
+    button.classList.remove('is-copied');
+  }
 
-  function copyReportText() {
-    if (!state.report) return;
+  function setExportEnabled(enabled) {
+    for (const button of labels.keys()) {
+      resetFeedback(button);
+      button.disabled = !enabled;
+    }
+  }
+
+  function feedback(button, text, ok) {
+    resetFeedback(button);
+    button.textContent = text;
+    button.classList.toggle('is-copied', ok);
+    timers.set(button, setTimeout(() => resetFeedback(button), 4800));
+  }
+
+  async function copyReportText() {
+    const report = state.report;
+    if (!report || state.isLoading) return;
+    const md = window.CalverkMeshEngine.formatMarkdownReport(report);
+    let ok = false;
+    try {
+      await navigator.clipboard.writeText(md);
+      ok = true;
+    } catch {
+      if (state.report === report) ok = fallbackCopy(md);
+    }
+    if (state.report !== report) return;
+    if (ok) window.calverkTrack?.('mesh_check_copy_report');
+    feedback(els.btnCopy, ok ? 'Copied ✓' : 'Copy failed', ok);
+  }
+
+  function downloadReport() {
+    if (!state.report || state.isLoading) return;
     const md = window.CalverkMeshEngine.formatMarkdownReport(state.report);
-    window.__lastCopiedReport = md;
-    window.calverkTrack?.('mesh_check_copy_report');
-
-    const confirm = (ok) => {
-      if (state.copyTimer) clearTimeout(state.copyTimer);
-      els.btnCopy.textContent = ok ? 'Copied ✓' : 'Prepared ✓';
-      els.btnCopy.classList.add('is-copied');
-      state.copyTimer = setTimeout(() => {
-        els.btnCopy.textContent = 'Copy Report';
-        els.btnCopy.classList.remove('is-copied');
-      }, 2000);
-    };
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(md).then(() => confirm(true)).catch(() => {
-        confirm(fallbackCopy(md));
-      });
-    } else {
-      confirm(fallbackCopy(md));
+    const url = URL.createObjectURL(new Blob([md], {type:'text/markdown;charset=utf-8'}));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'mesh-check.md';
+    document.body.appendChild(link);
+    try {
+      link.click();
+      feedback(els.btnDownload, 'Started ✓', true);
+    } finally {
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
     }
   }
 
@@ -1204,6 +1203,7 @@
     state.dirty = true;
   });
   els.btnCopy.addEventListener('click', copyReportText);
+  els.btnDownload.addEventListener('click', downloadReport);
 
   els.dropZone.addEventListener('click', () => els.fileInput.click());
   els.dropZone.addEventListener('keydown', (e) => {

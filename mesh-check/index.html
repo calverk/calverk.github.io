@@ -77,7 +77,7 @@
         <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-label="Drop a local GLB or glTF file or choose a file from disk">
           <input type="file" id="file-input" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden>
           <span class="drop-title">Drop local .glb / .gltf anywhere</span>
-          <span class="drop-hint">or click to choose file · 100% local in browser</span>
+          <span class="drop-hint">Choose a file · Draco GLB supported locally</span>
         </div>
 
         <div class="error-banner" id="file-error" role="alert" hidden>
@@ -86,7 +86,6 @@
             <button type="button" class="btn-dismiss" id="btn-dismiss-error" aria-label="Dismiss error">Dismiss ×</button>
           </div>
           <p id="file-error-detail"></p>
-          <p class="error-prev-note" id="file-error-prev" hidden>Showing previous model below.</p>
         </div>
 
         <div class="verdict-card" id="verdict-card" data-status="loading">
@@ -118,7 +117,10 @@
 
         <div class="findings-head">
           <h2>Findings</h2>
-          <button type="button" class="btn-copy" id="btn-copy-report" disabled>Copy Report</button>
+          <div class="report-actions" role="group" aria-label="Markdown report">
+            <button type="button" class="btn-copy" id="btn-copy-report" aria-live="polite" disabled>Copy Markdown</button>
+            <button type="button" class="btn-copy" id="btn-download-report" aria-live="polite" disabled>Download .md</button>
+          </div>
         </div>
 
         <div class="partial-box" id="partial-box" hidden>

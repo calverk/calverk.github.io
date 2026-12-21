@@ -1,10 +1,10 @@
 /* Calverk Mesh Check — Pure Client-Side GLB/glTF Geometric Preflight Engine
- * Deterministic, zero-dependency, offline geometry & assembly inspector aligned
+ * Deterministic, local-only, offline geometry & assembly inspector aligned
  * with agent-mesh-preflight 0.2.0 topology rules and honesty boundaries.
  *
  * Works in:
  *   - Browser main thread (window.CalverkMeshEngine)
- *   - Browser Blob Worker (true background thread on HTTP & file://)
+ *   - Browser Worker (HTTP, with Blob fallback for uncompressed file://)
  *   - Node.js (CommonJS module.exports)
  */
 (function (root, engineFactory) {
@@ -16,11 +16,15 @@
     root.CalverkMeshEngine = api;
   }
   if (typeof self !== 'undefined' && typeof window === 'undefined' && typeof self.postMessage === 'function') {
-    self.onmessage = function (ev) {
+    self.onmessage = async function (ev) {
       const msg = ev.data || {};
       try {
-        const result = api.inspectBuffer(msg.buffer, msg.filename || 'model.glb', msg.options || {});
-        self.postMessage({ id: msg.id, ok: true, result });
+        const result = await api.inspectForPreview(msg.buffer, msg.filename, msg.options, parsed => {
+          importScripts('draco/adapter.js');
+          return unpackDraco(parsed, Object.assign({}, api.DEFAULT_BUDGET, msg.options), loadBundledDecoder);
+        });
+        result.executionMode = 'web_worker';
+        self.postMessage({ id: msg.id, ok: true, result }, result.preview ? [result.preview] : []);
       } catch (err) {
         self.postMessage({
           id: msg.id,
@@ -49,6 +53,7 @@
 
   // Safe required extensions that do not alter static base-pose triangle positions
   const ALLOWED_REQUIRED_EXTENSIONS = new Set([
+    'KHR_draco_mesh_compression',
     'KHR_materials_unlit',
     'KHR_materials_pbrSpecularGlossiness',
     'KHR_materials_ior',
@@ -222,14 +227,13 @@
       }
     }
 
-    // Explicit user-friendly message for Blender Draco compression
+    // The extension flag alone is insufficient evidence of compressed data.
     const reqExts = Array.isArray(doc.extensionsRequired) ? doc.extensionsRequired : [];
     const usedExts = Array.isArray(doc.extensionsUsed) ? doc.extensionsUsed : [];
-    if (reqExts.includes('KHR_draco_mesh_compression') || usedExts.includes('KHR_draco_mesh_compression')) {
-      throw makeError(
-        'UNSUPPORTED_EXTENSION',
-        'Draco-compressed GLB is not supported yet — uncheck "Compression" in Blender\'s glTF export settings and re-export.'
-      );
+    const draco = 'KHR_draco_mesh_compression';
+    const compressed = (doc.meshes || []).some(mesh => mesh.primitives?.some(p => p.extensions?.[draco]));
+    if (!compressed && (reqExts.includes(draco) || usedExts.includes(draco))) {
+      throw makeError('INVALID_DRACO', 'Draco is declared but no compressed primitive was found.');
     }
 
     // Reject ANY unsupported required extension (no silent pass on unknown extensions)
@@ -244,7 +248,6 @@
     // Also reject GPU instancing / geometry-altering extensions even when listed only in extensionsUsed or node.extensions
     const GEOMETRY_BLOCKED_EXTENSIONS = new Set([
       'EXT_mesh_gpu_instancing',
-      'KHR_draco_mesh_compression',
       'EXT_meshopt_compression',
     ]);
     const blockedUsed = usedExts.filter((ext) => GEOMETRY_BLOCKED_EXTENSIONS.has(ext));
@@ -292,7 +295,7 @@
     // Pre-decode triangle budget count from JSON accessors before expanding typed arrays
     const declaredStats = estimateDeclaredSceneStats(doc);
 
-    return { doc, buffers, format, byteLength: bytes.byteLength, externalImageUris, declaredStats };
+    return { doc, buffers, format, compressed, byteLength: bytes.byteLength, externalImageUris, declaredStats };
   }
 
   function estimateDeclaredSceneStats(doc) {
@@ -1691,6 +1694,31 @@
     const t0 = typeof performance !== 'undefined' ? performance.now() : Date.now();
     const budget = Object.assign({}, DEFAULT_BUDGET, options || {});
     const parsed = parseGltfContainer(arrayBuffer, filename || 'model.glb', budget);
+    return inspectParsed(parsed, filename, budget, t0);
+  }
+
+  async function inspectForPreview(bytes, filename, options, decode) {
+    const t0 = performance.now();
+    const budget = Object.assign({}, DEFAULT_BUDGET, options || {});
+    const parsed = parseGltfContainer(bytes, filename, budget);
+    let preview;
+    if (parsed.compressed && parsed.declaredStats.declaredTris <= budget.maxDecodeTris) {
+      try {
+        preview = await decode(parsed);
+        parsed.compressed = false;
+      } catch (err) {
+        throw makeError('INVALID_DRACO', 'Cannot decode Draco geometry. ' + err.message);
+      }
+    }
+    const result = inspectParsed(parsed, filename, budget, t0);
+    if (preview) {
+      result.compression = 'Draco';
+      result.preview = preview;
+    }
+    return result;
+  }
+
+  function inspectParsed(parsed, filename, budget, t0) {
     const decl = parsed.declaredStats;
 
     // Pre-decode triangle safety cap: refuse to expand >500k triangles into JS Float64 arrays
@@ -1745,6 +1773,9 @@
       };
     }
 
+    if (parsed.compressed) {
+      throw makeError('DRACO_WORKER_REQUIRED', 'Draco requires a local HTTP or HTTPS worker. Serve the site over localhost and retry.');
+    }
     const scene = extractSceneParts(parsed);
     if (scene.parts.length === 0) {
       throw makeError('EMPTY_SCENE', 'Scene contains no triangle meshes to inspect.');
@@ -2315,55 +2346,51 @@
 
   function formatMarkdownReport(report) {
     const s = report.summary;
-    const isPreDecode = Boolean(report.budgetGuard && report.budgetGuard.stage === 'pre_decode');
-    const displayStatus = report.status === 'HELD' ? 'PARTIAL' : report.status;
-    const geomLine = isPreDecode
-      ? `- **Geometry**: ${s.parts} declared mesh node(s) · ${s.triangles.toLocaleString()} declared triangles (shells & closure: unverified — pre-decode cap)`
-      : `- **Geometry**: ${s.parts} parts (${s.watertightParts} closed) · ${s.triangles.toLocaleString()} triangles · ${s.sizeM[0]} × ${s.sizeM[1]} × ${s.sizeM[2]} m`;
-
+    const pre = report.budgetGuard?.stage === 'pre_decode';
+    const status = report.status === 'HELD' ? 'PARTIAL' : report.status;
+    // File and node names are untrusted. Keep them from breaking out of code
+    // spans or creating links, mentions or HTML when pasted into a PR.
+    function literal(value) {
+      const text = String(value).replace(/[\u0000-\u001f\u007f\u2028\u2029]/g, ' ');
+      const fence = '`'.repeat(1 + (text.match(/`+/g) || []).reduce((n, run) => Math.max(n, run.length), 0));
+      return fence + ' ' + text + ' ' + fence;
+    }
     const lines = [
-      `# Calverk GLB 3D Mesh Check — ${report.file}`,
+      '# Mesh check · ' + status,
       '',
-      `- **Result**: \`${displayStatus}\` (${report.counts.errors} error(s), ${report.counts.warnings} warning(s)${report.counts.held ? `, ${report.counts.held} partial limit(s)` : ''})`,
-      geomLine,
-      '',
+      '- File: ' + literal(report.file) + ' · ' + report.fileBytes.toLocaleString() + ' bytes' +
+        (report.compression ? ' · Draco' : ''),
+      '- Parts: ' + s.parts + (pre ? ' (unverified)' : ' (' + s.watertightParts + ' closed)') +
+        ' · Triangles: ' + s.triangles.toLocaleString() + (pre ? ' (declared)' : ''),
+      '- Dimensions: ' + (pre || !s.sizeM ? 'Unverified' : s.sizeM.map(x=>x.toFixed(2)).join(' × ') + ' m') +
+        ' · Check time: ' + report.elapsedMs.toFixed(1) + ' ms',
+      '- Errors: ' + report.counts.errors + ' · Warnings: ' + report.counts.warnings +
+        (report.counts.held ? ' · Partial checks: ' + report.counts.held : ''),
+      '', '## Findings', ''
     ];
-
-    lines.push('## Findings', '');
-    if (report.issues.length === 0) {
-      if (report.status === 'PASS') {
-        lines.push('No floating gaps, clipping, or flipped-normal defects detected.', '');
-      } else {
-        lines.push('Partial check only — browser limit reached before full verification completed.', '');
-      }
-    } else {
-      for (const item of report.issues) {
-        lines.push(`- **[${item.category}]** ${item.title}`);
-        lines.push(`  - Measurement: ${item.detail}`);
-        if (item.fixHint) {
-          lines.push(`  - Suggested fix: ${item.fixHint}`);
-        }
-      }
-      lines.push('');
+    if (!report.issues.length) {
+      lines.push(status === 'PASS' ? 'No defects detected.' : 'No defects detected in the completed checks.');
     }
-
-    if (report.heldItems && report.heldItems.length > 0) {
-      lines.push('## Partial Check Limits', '');
-      for (const h of report.heldItems) {
-        lines.push(`- **${h.title}**: ${h.detail}`);
+    for (const item of report.issues) {
+      lines.push('- **' + item.severity.toUpperCase() + ' · ' + item.category + '** ' + literal(item.title));
+      const parts = [...(item.parts || []), item.relatedPart].filter(Boolean);
+      if (parts.some(name => !item.title.includes(name) && !item.detail.includes(name))) {
+        lines.push('  - Parts: ' + parts.map(literal).join(', '));
       }
-      lines.push('');
+      lines.push('  - ' + literal(item.detail));
     }
-
-    lines.push(
-      '---',
-      'Offline CLI (full-mesh topology & declared --assembly-spec contracts): https://github.com/calverk/agent-mesh-preflight'
-    );
+    if (report.heldItems?.length) {
+      lines.push('', '## Partial check limits', '');
+      for (const h of report.heldItems) lines.push('- ' + literal(h.title + ' — ' + h.detail));
+    }
+    lines.push('', '---', '', 'Checked locally (no upload) with https://calverk.com/mesh-check/', '');
     return lines.join('\n');
   }
 
   // Non-blocking browser runner using true Blob Worker with hard timeout guard
-  let _cachedWorkerUrl = null;
+  // A classic same-origin worker resolves the two decoder files relative to this script.
+  let _cachedWorkerUrl = typeof document !== 'undefined' && /^https?:$/.test(location.protocol)
+    ? document.currentScript?.src : null;
   function runAsync(arrayBuffer, filename, options) {
     const budget = Object.assign({}, DEFAULT_BUDGET, options || {});
     return new Promise((resolve, reject) => {
@@ -2446,6 +2473,7 @@ self.onmessage = function(ev) {
 
   return {
     inspectBuffer,
+    inspectForPreview,
     runAsync,
     formatMarkdownReport,
     DEFAULT_BUDGET,
