@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>GLB 3D Mesh Check | Calverk</title>
+  <meta name="description" content="Spec-valid doesn't mean parts fit. Check GLB/glTF assembly floating gaps (mm), part clipping, and flipped normals locally in your browser with zero upload.">
+  <link rel="canonical" href="https://calverk.com/mesh-check/">
+  <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../site-config.js"></script>
+  <script defer src="../analytics.js"></script>
+  <script defer src="../assets/lib/three.js"></script>
+  <script defer src="mesh-engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="drop-overlay" id="drop-overlay" hidden aria-hidden="true">
+    <div class="drop-overlay-card">
+      <strong>Drop .glb / .gltf anywhere to inspect locally</strong>
+      <span>Files stay in your browser — zero upload</span>
+    </div>
+  </div>
+
+  <header class="site-header wrap">
+    <a class="brand" href="../index.html" aria-label="Calverk home">
+      <img src="../assets/mark.svg" width="31" height="31" alt="">
+      <span>Calverk</span>
+    </a>
+    <div class="header-right">
+      <span class="trust-pill" id="trust-badge" title="Files never leave your browser — verify in DevTools Network tab">100% Client-Side · Zero Upload</span>
+      <nav aria-label="Main navigation">
+        <a href="../assets/index.html">3D Assets</a>
+        <a href="../tools/index.html" aria-current="page">Open-Source Tools</a>
+        <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap workspace">
+    <section class="intro-row">
+      <div class="intro-copy">
+        <h1>GLB 3D Mesh Check</h1>
+        <p class="subtitle">Spec-valid doesn't mean parts fit. Check assembly floating gaps (mm), part clipping, and flipped normals locally in your browser — zero upload.</p>
+        <p class="trust-note">Files never leave your browser — verify in DevTools Network tab.</p>
+      </div>
+      <div class="sample-switch" role="group" aria-label="Built-in sample assemblies">
+        <button type="button" class="btn-sample" id="btn-sample-flawed" data-sample="flawed" aria-pressed="true">Flawed Sample</button>
+        <button type="button" class="btn-sample" id="btn-sample-clean" data-sample="clean" aria-pressed="false">Clean Sample</button>
+      </div>
+    </section>
+
+    <section class="workbench" aria-label="3D inspector and preflight report">
+      <figure class="viewport-card" id="viewport-wrap">
+        <canvas id="world" tabindex="0" aria-label="Interactive 3D GLB viewport. Drag to orbit, scroll to zoom, press Home to reset view."></canvas>
+
+        <div class="focus-banner" id="focus-banner" hidden>
+          <span class="focus-banner-text" id="focus-banner-text">Focusing defect</span>
+          <button type="button" class="focus-banner-btn" id="btn-exit-focus">Show all ×</button>
+        </div>
+
+        <div class="viewport-state" id="viewport-loading" role="status">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="viewport-loading-text">Running local geometry check…</span>
+        </div>
+        <div class="viewport-state viewport-error" id="viewport-error" role="alert" hidden></div>
+
+        <div class="viewport-controls" aria-label="Viewport controls">
+          <button type="button" class="vp-btn" id="btn-reset-view">Reset view</button>
+          <button type="button" class="vp-btn" id="btn-wireframe" aria-pressed="false">Wireframe</button>
+          <button type="button" class="vp-btn vp-orbit-toggle" id="btn-mobile-orbit" aria-pressed="false">Tap to orbit</button>
+        </div>
+      </figure>
+
+      <aside class="inspector-panel" aria-label="Inspection report">
+        <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-label="Drop a local GLB or glTF file or choose a file from disk">
+          <input type="file" id="file-input" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden>
+          <span class="drop-title">Drop local .glb / .gltf anywhere</span>
+          <span class="drop-hint">or click to choose file · 100% local in browser</span>
+        </div>
+
+        <div class="error-banner" id="file-error" role="alert" hidden>
+          <div class="error-banner-head">
+            <strong id="file-error-title">Could not inspect file</strong>
+            <button type="button" class="btn-dismiss" id="btn-dismiss-error" aria-label="Dismiss error">Dismiss ×</button>
+          </div>
+          <p id="file-error-detail"></p>
+          <p class="error-prev-note" id="file-error-prev" hidden>Showing previous model below.</p>
+        </div>
+
+        <div class="verdict-card" id="verdict-card" data-status="loading">
+          <div class="verdict-head">
+            <span class="status-badge" id="status-badge">RUNNING</span>
+            <span class="verdict-file" id="verdict-file">sample_flawed_assembly.glb</span>
+          </div>
+          <p class="verdict-summary" id="verdict-summary">Inspecting world-space geometry…</p>
+        </div>
+
+        <dl class="metrics-grid" aria-label="Asset metrics">
+          <div class="metric-cell">
+            <dt>Parts (Closed)</dt>
+            <dd id="m-parts">…</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Triangles</dt>
+            <dd id="m-tris">…</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Dimensions (m)</dt>
+            <dd id="m-dims">…</dd>
+          </div>
+          <div class="metric-cell">
+            <dt>Check Time</dt>
+            <dd id="m-time">…</dd>
+          </div>
+        </dl>
+
+        <div class="findings-head">
+          <h2>Findings</h2>
+          <button type="button" class="btn-copy" id="btn-copy-report" disabled>Copy Report</button>
+        </div>
+
+        <div class="partial-box" id="partial-box" hidden>
+          <h3 id="partial-box-title">Partial check — browser limit reached</h3>
+          <p id="partial-box-lead" hidden></p>
+          <ul id="partial-list"></ul>
+          <a class="partial-cli-link" id="partial-cli-link" href="https://github.com/calverk/agent-mesh-preflight" target="_blank" rel="noopener noreferrer" data-analytics="click_github_oss">Run full check with offline CLI ↗</a>
+          <p class="partial-cli-note">Offline CLI runs full-mesh topology checks and explicitly declared assembly contracts (--assembly-spec).</p>
+        </div>
+
+        <div class="findings-list" id="findings-list" aria-label="Detected geometric issues"></div>
+      </aside>
+    </section>
+
+    <section class="next-steps" aria-label="Further tools and services">
+      <article class="exit-item">
+        <h2>Batch CLI &amp; CI Gate</h2>
+        <p>Run offline topology checks and explicitly declared assembly contracts (--assembly-spec) in CI pipelines.</p>
+        <a href="https://github.com/calverk/agent-mesh-preflight" target="_blank" rel="noopener noreferrer" data-analytics="click_github_oss">agent-mesh-preflight on GitHub ↗</a>
+      </article>
+      <article class="exit-item">
+        <h2>Preflighted 3D Assets</h2>
+        <p>Browse offshore and industrial PBR 3D models screened with Calverk geometric preflight rules.</p>
+        <a href="../assets/index.html">Explore Calverk 3D Assets ↗</a>
+      </article>
+      <article class="exit-item">
+        <h2>Custom QA &amp; Repair</h2>
+        <p>Need custom assembly rules, batch GLB verification, or engineering mesh cleanup for client deliverables?</p>
+        <a href="mailto:contact@calverk.com?subject=Calverk%20Mesh%20Check%20Pro%20%2F%20Custom%20Inquiry" data-analytics="click_contact_email">Request Custom Inspection ↗</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Calverk · Local browser 3D geometry check</span>
+    <span>Anonymous, cookie-free page views, button clicks, and pass/fail check status counts only — file names and 3D model data are never logged or transmitted.</span>
+  </footer>
+</body>
+</html>

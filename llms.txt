@@ -2,6 +2,7 @@
 
 > 3D assets, open-source tools and custom engineering.
 
+- [GLB 3D Mesh Check (in-browser, zero upload)](https://calverk.com/mesh-check/)
 - [27 PBR listings](https://calverk.com/assets/)
 - [Three MIT-licensed tools](https://calverk.com/tools/)
 - [Custom engineering](https://calverk.com/contact/)
