@@ -835,13 +835,19 @@
     els.mTime.textContent = `${report.elapsedMs.toFixed(1)} ms`;
   }
 
+  function partialMessage(report) {
+    return report.budgetGuard?.triggered === true
+      ? 'Browser limit reached — partial check only'
+      : 'Some checks do not apply to this file';
+  }
+
   function renderVerdict(report) {
     const displayStatus = getDisplayStatus(report.status);
     els.verdictCard.dataset.status = displayStatus;
     els.statusBadge.textContent = displayStatus;
     els.verdictFile.textContent = report.file;
     if (displayStatus === 'PARTIAL') {
-      els.verdictSummary.textContent = 'Browser limit reached — partial check only';
+      els.verdictSummary.textContent = partialMessage(report);
     } else {
       const partialSuffix = report.counts.held > 0 ? ' · partial check only' : '';
       els.verdictSummary.textContent =
@@ -858,11 +864,9 @@
       return;
     }
 
-    const isBudget = Boolean(report.budgetGuard && report.budgetGuard.triggered);
+    const isBudget = report.budgetGuard?.triggered === true;
     const stage = report.budgetGuard && report.budgetGuard.stage;
-    els.partialBoxTitle.textContent = isBudget
-      ? 'Partial check — browser limit reached'
-      : 'Partial check — verification limits';
+    els.partialBoxTitle.textContent = partialMessage(report);
 
     if (isBudget) {
       if (stage === 'pre_decode') {
@@ -917,18 +921,18 @@
         const passDiv = document.createElement('div');
         passDiv.className = 'pass-card';
         const strong = document.createElement('strong');
-        strong.textContent = 'All geometric checks passed';
+        strong.textContent = 'No findings in this screen';
         const p = document.createElement('p');
-        p.textContent = `0 floating parts, 0 clipping intersections, and 0 flipped normals across ${s.parts} closed part(s).`;
+        p.textContent = `No unsupported parts or intersections detected across ${s.parts} closed part(s).`;
         passDiv.append(strong, p);
         els.findingsList.appendChild(passDiv);
       } else {
         const partialCard = document.createElement('div');
         partialCard.className = 'partial-status-card';
         const strong = document.createElement('strong');
-        strong.textContent = 'Partial check only — browser limit reached';
+        strong.textContent = partialMessage(report);
         const p = document.createElement('p');
-        p.textContent = 'No defects were found in completed checks, but full verification could not complete. Review the notice above or run the offline CLI.';
+        p.textContent = 'No defects were found in completed checks, but full verification could not complete. Review the limitations above.';
         partialCard.append(strong, p);
         els.findingsList.appendChild(partialCard);
       }
@@ -1017,6 +1021,7 @@
   }
 
   function failInspection(err) {
+    window.calverkTrack?.('mesh_check_error');
     state.isLoading = false;
     els.loading.hidden = true;
     els.canvas.dataset.status = 'ERROR';
@@ -1158,6 +1163,7 @@
     document.body.appendChild(link);
     try {
       link.click();
+      window.calverkTrack?.('mesh_check_download_report');
       feedback(els.btnDownload, 'Started ✓', true);
     } finally {
       link.remove();

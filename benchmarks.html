@@ -1,32 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
-
 <meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self' https://cloud.umami.is/script.js; style-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://gateway.umami.is https://cloud.umami.is">
+<title>Validation evidence | Calverk</title>
+<meta name="description" content="Review file validity, 12 OC4 routes and 444 regression checks with numerical tolerances and limits.">
+<meta property="og:title" content="Validation evidence | Calverk">
+<meta property="og:description" content="Review file validity, 12 OC4 routes and 444 regression checks with numerical tolerances and limits.">
+<meta property="og:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta property="og:image:alt" content="Eight-leg offshore platform at blue hour">
+<meta property="og:site_name" content="Calverk">
+<meta property="og:url" content="https://calverk.com/benchmarks.html">
+<meta property="og:type" content="website">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:title" content="Validation evidence | Calverk">
+<meta name="twitter:description" content="Review file validity, 12 OC4 routes and 444 regression checks with numerical tolerances and limits.">
+<meta name="twitter:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta name="twitter:image:alt" content="Eight-leg offshore platform at blue hour">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calverk | Evidence</title>
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/mark.png">
 <link rel="stylesheet" href="legacy.css">
 <script src="site-config.js" defer></script>
-<meta name="description" content="Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.">
 <link rel="canonical" href="https://calverk.com/benchmarks.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Calverk">
-<meta property="og:title" content="Calverk | Evidence">
-<meta property="og:description" content="Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.">
-<meta property="og:url" content="https://calverk.com/benchmarks.html">
-<meta property="og:image" content="https://calverk.com/assets/media/hero-social.jpg">
-<meta property="og:image:alt" content="Eight-leg drilling and production platform at blue hour">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="750">
-<meta property="og:image:type" content="image/jpeg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Calverk | Evidence">
-<meta name="twitter:description" content="Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.">
-<meta name="twitter:image" content="https://calverk.com/assets/media/hero-social.jpg">
-<meta name="twitter:image:alt" content="Eight-leg drilling and production platform at blue hour">
 <link rel="describedby" href="llms.txt">
 <link rel="alternate" type="text/markdown" href="benchmarks.md">
 <script type="application/ld+json">{
@@ -35,7 +35,7 @@
   "@id": "https://calverk.com/benchmarks.html#webpage",
   "url": "https://calverk.com/benchmarks.html",
   "name": "Calverk | Evidence",
-  "description": "Review glTF file validation, 12 OC4 numeric comparisons and 444 external checks, including 35 failures and shared input limits.",
+  "description": "Review glTF file validation, 12 OC4 numeric comparisons and 444 regression checks, including 35 failures and shared input limits.",
   "inLanguage": "en",
   "isPartOf": {
     "@id": "https://calverk.com/#website"
@@ -45,11 +45,12 @@
   }
 }</script>
 <script defer src="analytics.js"></script>
+<link rel="stylesheet" href="polish.css">
 </head>
-<body class="benchmarks" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/index.html">3D Assets</a><a href="tools/index.html">Open-Source Tools</a><a href="contact/index.html">Contact</a></nav></header><main><h1>Evidence</h1><p>Public checks cover file validity and numerical agreement. They cannot establish structural safety.</p>
+<body class="benchmarks" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/">3D Assets</a><a href="tools/">Open-Source Tools</a><a href="contact/">Contact</a></nav></header><main><h1>Evidence</h1><p>Public checks cover file validity and numerical agreement. They cannot establish structural safety.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Validation results"><table><caption>What these checks actually verify</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Limits</th></tr></thead>
-<tbody><tr><th scope="row">File validity</th><td>0 errors / 0 warnings</td><td>Khronos glTF-Validator checked the OC4 and OSS files only.</td></tr>
-<tr><th scope="row">12 OC4 cases</th><td>0.000000 mm maximum nodal drift</td><td>Numeric comparisons across SubDyn, SACS, Sesam and OrcaFlex. Native solver imports remain unverified.</td></tr>
-<tr><th scope="row">444 checks</th><td>390 PASS / <strong>35 FAIL</strong> / 16 review / 3 held</td><td>External checks share inputs. Deviations include fatigue curves and density rounding.</td></tr></tbody></table></div>
-<p>For screening and delivery audits only. Decisions require review and approval by licensed engineers and classification societies where applicable.</p>
-<h2>Source reports and documents</h2><div class="downloads"><a href="assets/docs/oc4-validation.json" download>OC4 validation (JSON) ↓</a><a href="assets/docs/substation-validation.json" download>OSS validation (JSON) ↓</a><a href="assets/docs/routes.json" download>12 routes (JSON) ↓</a><a href="assets/docs/checks.json" download>444 checks (JSON) ↓</a><a href="assets/docs/Calverk_B2B_Capability_Statement_2026.pdf" data-analytics="click_pdf_download" download>Capability statement (PDF) ↓</a><a href="assets/docs/Calverk_OC4_Audit.pdf" data-analytics="click_pdf_download" download>Sample report (PDF) ↓</a><a href="assets/docs/Calverk_Mutual_NDA.pdf" data-analytics="click_pdf_download" download>NDA draft (PDF) ↓</a></div></main><footer><a class="" href="audit.html" data-analytics="click_try_audit">Try sample audit →</a><a class="primary" href="contact.html">Request an audit →</a></footer></body></html>
+<tbody><tr><th scope="row">File validity</th><td>0 errors / 0 warnings</td><td>Khronos glTF-Validator checked the OC4 and offshore substation files only.</td></tr>
+<tr><th scope="row">12 OC4 cases</th><td>0.000000 mm maximum nodal drift</td><td>Numeric comparisons across SubDyn, SACS, Sesam and OrcaFlex. Native solver imports remain unverified. All 12 routes have engineering_review: OPEN. Mass and density deviations are listed separately.</td></tr>
+<tr><th scope="row">444 regression checks</th><td>390 within tolerance · <strong>35 outside</strong> · 16 review · 3 held.</td><td>Includes 138 converter comparisons and derived cases. Largest failed deviation: 0.058%.</td></tr></tbody></table></div>
+<p>The counts include 75 amplitude checks derived from S-N ranges and 48 scaled or sign-reversed cases. The 35 results outside tolerance include fatigue and density rounding differences.</p><p>The numerical tolerance is relative to the absolute reference value, or absolute for a zero reference. Exact equality passes. Otherwise the difference must be strictly below the limit. A zero tolerance requires equality.</p><p>DNV-RP-C203 (2011-10) and DNV-RP-C205 (2010-10) reproduce published benchmarks and teaching examples. These historical editions do not establish current code compliance.</p><p>For screening and delivery audits only. Decisions require review and approval by licensed engineers and classification societies where applicable.</p>
+<h2>Source reports and documents</h2><div class="downloads"><a href="assets/docs/oc4-validation.json" download>OC4 validation (JSON) ↓</a><a href="assets/docs/substation-validation.json" download>Offshore substation validation (JSON) ↓</a><a href="assets/docs/routes.json" download>12 routes (JSON) ↓</a><a href="assets/docs/checks.json" download>444 checks (JSON) ↓</a><a href="assets/docs/Calverk_B2B_Capability_Statement_2026.pdf" data-analytics="click_pdf_download" download>Capability statement (PDF) ↓</a><a href="assets/docs/Calverk_OC4_Audit.pdf" data-analytics="click_pdf_download" download>Sample report (PDF) ↓</a><a href="assets/docs/Calverk_Mutual_NDA.pdf" data-analytics="click_pdf_download" download>NDA draft (PDF) ↓</a></div><a href="pro/">Calverk Preflight Pro</a></main><footer><a class="" href="audit.html" data-analytics="click_try_audit">Try sample audit →</a><a class="primary" href="contact/#audit" data-analytics="click_request_audit">Request an audit →</a><details class="privacy"><summary>Privacy</summary><p>Optional analytics sends anonymous page and result status only — never file names, geometry, or raw referrers. Page activity includes selected clicks and a fixed source code when supplied.</p></details></footer></body></html>

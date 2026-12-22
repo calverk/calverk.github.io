@@ -1,13 +1,200 @@
 # Calverk
 
-Offshore structures, reviewed in 3D. 3D assets, open-source tools and custom engineering.
+> Catch 3D model errors before handoff. Free in-browser GLB check. Offshore 3D assets.
 
-3D Assets 27 PBR listings on CGTrader. Offshore, industrial and architectural models for visualization. USD list prices. Current offers and asset details are on CGTrader. Collections Offshore Oil Wind and Marine Fleet 13 Models PBR USD 399 ↗ Port Logistics Energy and Data Centers 6 Models PBR USD 349 ↗ Modern Houses and Interior Furniture 5 Models PBR USD 139 ↗ Offshore & marine 15 MW Floating Offshore Wind Turbine USD 79 ↗ Deepwater FPSO Three Subsea Trees And ROV USD 129 ↗ Four-Leg Offshore Jacket Platform Cranes And Helideck USD 79 ↗ Jack Up Wind Installation Vessel WTIV PBR Model USD 119 ↗ Semi Submersible Drilling Rig PBR Model USD 119 ↗ Work-Class Subsea ROV Eight Thrusters Static Assembly USD 79 ↗ Subsea Manifold and Pipeline Terminal PLET PBR USD 79 ↗ Offshore LNG Process Module 32 m PBR Model USD 119 ↗ Deepwater S Lay Pipelay Vessel PBR Model USD 89 ↗ Offshore Wind Service Vessel SOV PBR Model USD 69 ↗ Offshore Hydrogen Electrolysis Platform PBR Model USD 119 ↗ Subsea Carbon Storage Injection Hub CCS PBR Model USD 99 ↗ Tidal Stream Array 2 Rotors PBR Model USD 89 ↗ Ports & infrastructure Ship to Shore STS Container Crane 123 m PBR Model USD 69 ↗ Container Ship ULCV 24000 TEU Class PBR Model USD 79 ↗ Automated Container Terminal 2 Gantries PBR Model USD 89 ↗ LNG Import Jetty 3 Arms PBR Model USD 99 ↗ Solar Substation and Battery Storage BESS 8 Units PBR Model USD 99 ↗ Liquid Cooled Data Center 68 Racks PBR Model USD 119 ↗ Architecture & interiors Modern Poolside Villa Day And Twilight USD 39 ↗ Modular Sofa Lounge Chairs And Marble Table Set USD 69 ↗ Coastal Pool Villa Exterior 20 m PBR Model USD 35 ↗ Nordic Timber Lakehouse Cabin PBR Model USD 29 ↗ Kitchen Island and Bathroom Fixtures PBR Model USD 35 ↗ Geometry screening All 13 offshore and marine single-asset GLBs, also included in the offshore collection, received topology screening using agent-mesh-preflight . Open or non-manifold geometry findings remain. These are visualization models. Assembly clearance and penetration were outside this asset screening. Offshore substation sample and validation evidence · Commission a bespoke marine asset
+- [GLB 3D Mesh Check (geometry stays local)](https://calverk.com/mesh-check/)
+- [29 live listings (26 standalone models + 3 bundles)](https://calverk.com/assets/)
+- [Three MIT-licensed tools](https://calverk.com/tools/)
+- [Calverk Preflight Pro (controlled local beta)](https://calverk.com/pro/)
+- [Sample audit (synthetic)](https://calverk.com/audit.html)
+- [Contact](https://calverk.com/contact/)
+- [3D showcase (portfolio only)](https://calverk.com/showcase.html)
+- [Validation evidence](https://calverk.com/benchmarks.html)
+- [Full text](https://calverk.com/llms-full.txt)
 
-Open-source tools GLB 3D Mesh Check (In-Browser) 100% client-side, zero upload (https://calverk.com/mesh-check/). Spec-valid doesn't mean parts fit. Check local .glb and self-contained .gltf assemblies for floating gaps (mm), part clipping, and flipped normals directly in the browser without uploading files. Large or complex assemblies fall back to a partial check and link to the offline CLI. Three MIT-licensed Python CLIs for offline preflight. Zero required runtime dependencies. fastfarm-preflight 0.2.1 · FAST.Farm input checks GitHub repository ↗ Find input time-step, wind-grid clearance and wake-added turbulence file issues before simulation. Calibrated against 45 FAST.Farm 5.0.0 runs. Dynamic motion and some solver stops remain outside coverage. hydrodyn-check 0.2.0 · Hydrodynamics input checks GitHub repository ↗ Trace OpenFAST HydroDyn and SeaState inputs, check WAMIT tables and wave settings. 46 OpenFAST 5.0.0 runs. Preflight flagged all 33 inputs that caused solver aborts in the controlled test set. agent-mesh-preflight 0.2.0 · GLB geometry checks GitHub repository ↗ Check mesh topology, declared assembly contacts, non-convex gaps and prohibited penetration. Cached BVH screening took about 0.8 s on one platform test. Open or unreliable containment is held for review. Preflight findings support engineering review within documented limits. Browse 3D assets · Try the revision audit · Validation evidence
+All three CLIs have zero required runtime dependencies in default mode beyond Python. The optional fast extra for agent-mesh-preflight uses NumPy and SciPy.
 
-Custom engineering contact@calverk.com Offshore wind OpenFAST and FAST.Farm preprocessing automation and model handoff workflows. Custom QA rules Offline geometry and input checks, revision comparisons and reproducible audit reports. Bespoke 3D marine assets PBR offshore structures, vessels and industrial equipment for visualization. Share the intended deliverable and timing. Agree on confidentiality and secure transfer before sending files. Model audit request · Technical brief · 3D asset catalog
+## GLB 3D Mesh Check
 
-Evidence Public checks cover file validity and numerical agreement. They cannot establish structural safety. What these checks actually verify Check Result Limits File validity 0 errors / 0 warnings Khronos glTF-Validator checked the OC4 and OSS files only. 12 OC4 cases 0.000000 mm maximum nodal drift Numeric comparisons across SubDyn, SACS, Sesam and OrcaFlex. Native solver imports remain unverified. 444 checks 390 PASS / 35 FAIL / 16 review / 3 held External checks share inputs. Deviations include fatigue curves and density rounding. For screening and delivery audits only. Decisions require review and approval by licensed engineers and classification societies where applicable. Source reports and documents OC4 validation (JSON) ↓ OSS validation (JSON) ↓ 12 routes (JSON) ↓ 444 checks (JSON) ↓ Capability statement (PDF) ↓ Sample report (PDF) ↓ NDA draft (PDF) ↓
+Screen GLB and glTF assemblies locally for gaps and intersections. Mirrored transforms are valid glTF and get a warning. Supported Draco GLB requires indexed triangles and float POSITION. Optional analytics sends anonymous page and result status only — never file names, geometry, or raw referrers. Page activity includes selected clicks and a fixed source code when supplied.
 
-Model handoff Offline file checks, revision comparisons and evidence packs. Preflight Pro 0.2.1 Controlled local beta workbench for STEP, IFC and GLB handoff checks. 472/472 local tests passed across Python 3.11.9 and 3.14.6. Commercial licensing, payments, native Windows and notarized signing remain unverified or unintegrated. Capabilities Directory batch checks, saved baselines, revision differences and offline HTML, JSON and CSV reports. Engineering sign-off requires independent review. Discuss a controlled pilot · Open-source tools
+## 3D Assets
+
+29 live listings (26 standalone models + 3 bundles) on CGTrader. Visualization models for offshore and industrial scenes. 13 marine models had topology screening; open findings are disclosed.
+USD list prices. Current offers and asset details are on CGTrader.
+Collections
+Offshore Oil Wind and Marine Fleet 13 Models PBR
+13 models · USD 399 · USD 1,267 separately ↗
+Port Logistics Energy and Data Centers 6 Models PBR
+6 models · USD 349 · USD 554 separately ↗
+Modern Houses and Interior Furniture 5 Models PBR
+5 models · USD 139 · USD 207 separately ↗
+Industrial equipment
+Rigged 6 Axis Industrial Robot Arm with 4 Tools 3 Animations PBR
+USD 29 ↗
+Modular Industrial Warehouse Kit with 3 Rigged Machines
+USD 29 ↗
+Offshore & marine
+15 MW Floating Offshore Wind Turbine
+USD 79 ↗
+Deepwater FPSO Three Subsea Trees And ROV
+USD 129 ↗
+Four-Leg Offshore Jacket Platform Cranes And Helideck
+USD 79 ↗
+Jack Up Wind Installation Vessel WTIV PBR Model
+USD 119 ↗
+Semi Submersible Drilling Rig PBR Model
+USD 119 ↗
+Work-Class Subsea ROV Eight Thrusters Static Assembly
+USD 79 ↗
+Subsea Manifold and Pipeline Terminal PLET PBR
+USD 79 ↗
+Offshore LNG Process Module 32 m PBR Model
+USD 119 ↗
+Deepwater S Lay Pipelay Vessel PBR Model
+USD 89 ↗
+Offshore Wind Service Vessel SOV PBR Model
+USD 69 ↗
+Offshore Hydrogen Electrolysis Platform PBR Model
+USD 119 ↗
+Subsea Carbon Storage Injection Hub CCS PBR Model
+USD 99 ↗
+Tidal Stream Array 2 Rotors PBR Model
+USD 89 ↗
+Ports & infrastructure
+Ship to Shore STS Container Crane 123 m PBR Model
+USD 69 ↗
+Container Ship ULCV 24000 TEU Class PBR Model
+USD 79 ↗
+Automated Container Terminal 2 Gantries PBR Model
+USD 89 ↗
+LNG Import Jetty 3 Arms PBR Model
+USD 99 ↗
+Solar Substation and Battery Storage BESS 8 Units PBR Model
+USD 99 ↗
+Liquid Cooled Data Center 68 Racks PBR Model
+USD 119 ↗
+Architecture & interiors
+Modern Poolside Villa Day And Twilight
+USD 39 ↗
+Modular Sofa Lounge Chairs And Marble Table Set
+USD 69 ↗
+Coastal Pool Villa Exterior 20 m PBR Model
+USD 35 ↗
+Nordic Timber Lakehouse Cabin PBR Model
+USD 29 ↗
+Kitchen Island and Bathroom Fixtures PBR Model
+USD 35 ↗
+Geometry screening
+All 13 offshore and marine single-asset GLBs, also included in the offshore collection, received topology screening using agent-mesh-preflight . Open or non-manifold geometry findings remain. These are visualization models. Assembly clearance and penetration were outside this asset screening.
+Substation validation report · Validation evidence · Commission a bespoke marine asset
+
+## Open-source tools
+
+An in-browser GLB 3D Mesh Check tool and three MIT-licensed Python CLIs for offline preflight.
+GLB 3D Mesh Check (In-Browser)
+Geometry stays local
+Open GLB 3D Mesh Check → ../mesh-check/
+Screen GLB and self-contained glTF assemblies for unsupported parts and intersecting surfaces. Valid mirrored transforms get a compatibility warning.
+Local geometry processing. Try the flawed and clean assemblies or load a supported Draco GLB.
+fastfarm-preflight
+0.2.1 · FAST.Farm input checks
+fastfarm-preflight on GitHub ↗ https://github.com/calverk/fastfarm-preflight
+Find input time-step, wind-grid clearance and wake-added turbulence file issues before simulation.
+45 FAST.Farm 5.0.0 runs. We iterated on the same 40 calibration cases and verified 5 additional cases. No independent external blind holdout set. Dynamic motion and some solver stops remain outside coverage.
+hydrodyn-check
+0.2.0 · Hydrodynamics input checks
+hydrodyn-check on GitHub ↗ https://github.com/calverk/hydrodyn-check
+Trace OpenFAST HydroDyn and SeaState inputs, check WAMIT tables and wave settings.
+46 OpenFAST 5.0.0 runs. Preflight flagged 33/33 solver aborts. Of 13 normal runs, 7 PASS, 4 WARN and 2 HELD, with 0 false rejections.
+agent-mesh-preflight
+0.2.1 · GLB geometry checks
+agent-mesh-preflight on GitHub ↗ https://github.com/calverk/agent-mesh-preflight
+Check topology and near gaps on uncompressed static GLB. Declare assembly rules to check contacts, clearances and prohibited overlaps.
+The browser and CLI use separate rules. Open or unreliable containment is held for review.
+All three CLIs have zero required runtime dependencies in default mode beyond Python. The optional fast extra for agent-mesh-preflight uses NumPy and SciPy.
+Comparing deliveries? Calverk Preflight Pro is in controlled beta.
+Try GLB 3D Mesh Check · Browse 3D assets · Try the revision audit · Validation evidence
+
+## Calverk Preflight Pro
+
+Compare two model deliveries. Get a file-by-file change report.
+Revision changes · v1 → v2
+File 0001 content · result No issue found → Scale mismatch · 1,000× factor
+File 0004 parameters · result No issue found → Span mismatch
+File 0005 removed No issue found → —
+File 0007 added — → No issue found
+File 0008 content · result No issue found → Near gap
+File 0010 content · result No issue found → Unit scale mismatch · Large coordinate
+Works with
+Compare folders of STEP, IFC and GLB files against a saved baseline. Export offline HTML, JSON and CSV reports.
+Doesn't do
+Preflight checks do not repair geometry or certify structural safety. An engineer reviews the findings.
+Current beta limits
+Controlled local pilots only. We confirm file formats and checks before a trial. Commercial licensing and payments are not available.
+Sample audit (synthetic) · Validation evidence · Open-source tools
+Calverk Preflight Pro 0.2.1 · 472/472 local tests passed across Python 3.11.9 and 3.14.6. Requires a POSIX environment and compatible checkers. Native Windows and notarized signing remain unverified.
+
+## Contact
+
+Calverk — independent 3D & engineering preflight studio
+contact@calverk.com Copy email
+Typical response within 1–2 business days (UTC+8)
+Describe the work first. Keep identifying details and files out of email until we agree on scope, confidentiality and secure transfer.
+Request a model audit
+Structure type:
+Files or revisions to compare:
+Timing or NDA needs:
+Calverk Preflight Pro pilot
+Formats and versions:
+Files per handoff:
+Handoffs per month:
+Current check and time spent:
+Client files sent for review are deleted within 14 days of delivery or immediately on request; in-browser Mesh Check geometry never leaves your device.
+Preview NDA draft (PDF) · Sample audit · Calverk Preflight Pro · 3D asset catalog
+Offshore wind
+OpenFAST and FAST.Farm preprocessing automation and model handoff workflows.
+Custom QA rules
+Offline geometry and input checks, revision comparisons and reproducible audit reports.
+Bespoke 3D marine assets
+PBR offshore structures, vessels and industrial equipment for visualization.
+
+## Sample revision audit
+
+3 synthetic changes in a public structural model (OC4). Illustrative viewer. Changes are predefined.
+Rev A → Rev B
+M104 Upper leg diameter 1,200 → 1,400 mm
+M82 Brace outer diameter 800 → 900 mm
+M106 Sleeve length 0 → 2,000 mm
+
+## Validation evidence
+
+Public checks cover file validity and numerical agreement. They cannot establish structural safety.
+Check Result Limits
+File validity 0 errors / 0 warnings Khronos glTF-Validator checked the OC4 and offshore substation files only.
+12 OC4 cases 0.000000 mm maximum nodal drift Numeric comparisons across SubDyn, SACS, Sesam and OrcaFlex. Native solver imports remain unverified. All 12 routes have engineering_review: OPEN. Mass and density deviations are listed separately.
+444 regression checks 390 within tolerance · 35 outside · 16 review · 3 held. Includes 138 converter comparisons and derived cases. Largest failed deviation: 0.058%.
+The counts include 75 amplitude checks derived from S-N ranges and 48 scaled or sign-reversed cases. The 35 results outside tolerance include fatigue and density rounding differences.
+The numerical tolerance is relative to the absolute reference value, or absolute for a zero reference. Exact equality passes. Otherwise the difference must be strictly below the limit. A zero tolerance requires equality.
+DNV-RP-C203 (2011-10) and DNV-RP-C205 (2010-10) reproduce published benchmarks and teaching examples. These historical editions do not establish current code compliance.
+For screening and delivery audits only. Decisions require review and approval by licensed engineers and classification societies where applicable.
+Source reports and documents
+OC4 validation (JSON) ↓ assets/docs/oc4-validation.json
+Offshore substation validation (JSON) ↓ assets/docs/substation-validation.json
+12 routes (JSON) ↓ assets/docs/routes.json
+444 checks (JSON) ↓ assets/docs/checks.json
+Capability statement (PDF) ↓ assets/docs/Calverk_B2B_Capability_Statement_2026.pdf
+Sample report (PDF) ↓ assets/docs/Calverk_OC4_Audit.pdf
+NDA draft (PDF) ↓ assets/docs/Calverk_Mutual_NDA.pdf
+
+## 3D platform showcase
+
+# Calverk — 3D platform showcase
+
+Explore the flagship eight-leg drilling and production platform (PDQ) in a pre-rendered Cycles preview.
+
+- Overview: drag or play through 36 turntable views at 10° intervals.
+- Exploded: separate three vertical layers (jacket, process decks and topsides) and toggle individual layer highlights.
+- Close-ups: inspect flare and deck, drilling and crane, and splash zone with dedicated landscape and portrait views.
+
+Portfolio render — not listed for sale.

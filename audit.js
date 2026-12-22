@@ -1,5 +1,18 @@
 'use strict';
 startViewer('audit', ({scene, camera, orbit, renderer, model}) => {
+  const touch = matchMedia('(pointer: coarse), (max-width: 760px)');
+  const toggle = document.querySelector('#orbit-toggle');
+  function setOrbit(active) {
+    toggle.hidden = !touch.matches;
+    toggle.setAttribute('aria-pressed', String(active));
+    toggle.textContent = active ? 'Done orbiting' : 'Tap to orbit';
+    orbit.enabled = !touch.matches || active;
+    canvas.style.touchAction = orbit.enabled ? 'none' : 'pan-y';
+  }
+  toggle.onclick = () => setOrbit(!orbit.enabled);
+  touch.addEventListener('change', () => setOrbit(false));
+  canvas.addEventListener('pointercancel', () => { down = null; });
+  setOrbit(false);
   const members = new Map(), changes = [...document.querySelectorAll('[data-member]')];
   const colors = new Map([[104,0x1658cc],[82,0xff8300],[106,0x009478]]);
   model.scene.traverse(mesh => {

@@ -77,7 +77,7 @@ input:hover, select:hover { border-color: var(--blue); }
 #empty button { padding: 0 20px; margin-top: 16px; color: var(--blue); font-weight: 600; cursor: pointer; }
 .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding-top: 26px; border-top: 1px solid var(--line); margin-top: 48px; }
 .notes p, .contact-topics p { color: var(--muted); margin-top: 9px; max-width: 64ch; }
-.brief { max-width: 1040px; }
+.brief-main { max-width: 1040px; }
 .brief-block { margin-top: 40px; }
 .brief-block > h2 { color: var(--blue); margin-bottom: 14px; }
 .case, .capability { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px; padding: 22px 0; border-top: 1px solid var(--line); }

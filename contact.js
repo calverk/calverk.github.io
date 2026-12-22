@@ -1,6 +1,6 @@
-for(const [id,target] of [['copy','email'],['copyTemplate','template']]){
+for(const [id,target] of [['copy','email'],['copyTemplate','template'],['copyPilot','pilotTemplate']]){
  document.getElementById(id).onclick=async()=>{
-  const feedback=document.querySelector('#feedback'),node=document.getElementById(target);
+  const feedback=document.getElementById(id).nextElementSibling,node=document.getElementById(target);
   try{
    await navigator.clipboard.writeText(node.textContent);
    feedback.textContent=target==='email'?'Email copied':'Template copied';

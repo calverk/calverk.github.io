@@ -1,11 +1,15 @@
 # Calverk
 
-> 3D assets, open-source tools and custom engineering.
+> Catch 3D model errors before handoff. Free in-browser GLB check. Offshore 3D assets.
 
-- [GLB 3D Mesh Check (in-browser, zero upload)](https://calverk.com/mesh-check/)
-- [27 PBR listings](https://calverk.com/assets/)
+- [GLB 3D Mesh Check (geometry stays local)](https://calverk.com/mesh-check/)
+- [29 live listings (26 standalone models + 3 bundles)](https://calverk.com/assets/)
 - [Three MIT-licensed tools](https://calverk.com/tools/)
-- [Custom engineering](https://calverk.com/contact/)
-- [3D showcase](https://calverk.com/showcase.html)
-- [Public evidence](https://calverk.com/benchmarks.html)
+- [Calverk Preflight Pro (controlled local beta)](https://calverk.com/pro/)
+- [Sample audit (synthetic)](https://calverk.com/audit.html)
+- [Contact](https://calverk.com/contact/)
+- [3D showcase (portfolio only)](https://calverk.com/showcase.html)
+- [Validation evidence](https://calverk.com/benchmarks.html)
 - [Full text](https://calverk.com/llms-full.txt)
+
+All three CLIs have zero required runtime dependencies in default mode beyond Python. The optional fast extra for agent-mesh-preflight uses NumPy and SciPy.

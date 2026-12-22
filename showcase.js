@@ -8,49 +8,63 @@ let focusLayer=0;
 const groups = Array.from($('#tools').children);
 const count=36, step=360/count;
 const key = (prefix,i) => prefix + String(i).padStart(prefix==='c'?1:2,'0');
-const names = ['o','e','c'].flatMap((prefix,i) =>
-  Array.from({length:[count,13,3][i]},(_,n)=>key(prefix,n)));
 const closeName=i=>key('c',i)+(portrait.matches?'-m':'');
-names.push('e12-l1','e12-l2','e12-l3','c0-m','c1-m','c2-m');
 const files = new Map();
-let active = $('#hero'), current = 'o00', requested = current;
+let active = $('#hero'), current = 'o00', requested = null;
 let mode=0, detail=0, rotation=0, separation=0, playing=false, tick=0, drag=null;
-let completed=0;
+const hero = active;
+const error = $('#error');
+const saveData = () => navigator.connection?.saveData === true;
+let pending = 0;
 function load(name) {
   if (!files.has(name)) {
-    const img = name==='o00'? active : new Image();
-    if (img!==active) {
-      img.draggable=false;
-      img.src='frames/'+name+'.webp';
-    }
-    files.set(name,img.decode().then(()=>{
-      progress.style.width=100*(++completed)/names.length+'%';
-      if(completed===names.length) progress.style.opacity=0;
-      return img;
-    }).catch(()=>{
-      $('#error').textContent='Frame unavailable · '+name;
+    const img = name === 'o00' && (!hero.complete || hero.naturalWidth) ? hero : new Image();
+    img.draggable = false;
+    if (img !== hero) img.src = 'frames/' + name + '.webp';
+    pending++;
+    progress.style.width = '45%';
+    progress.style.opacity = 1;
+    files.set(name, img.decode().then(() => img).catch(() => {
+      files.delete(name);
       return null;
+    }).finally(() => {
+      if (--pending === 0) {
+        progress.style.width = '100%';
+        progress.style.opacity = 0;
+        scene.dataset.loaded = files.size;
+      }
     }));
   }
   return files.get(name);
 }
-async function preload(){
-  await load('o00');
-  if(active.naturalWidth) back.getContext('2d').drawImage(active,0,0,96,60);
-  scene.dataset.frame=current;
-  const queue = ['o01','o35','e00',closeName(0),'e12',closeName(1),closeName(2),...names.slice(count),...names.slice(0,count)];
-  async function next(){
-    while(queue.length) await load(queue.shift());
+// Stay one frame ahead and behind, including while dragging or playing.
+function neighbours(name) {
+  if (saveData() || !/^[oe]\d{2}$/.test(name)) return;
+  const n = Number(name.slice(1));
+  for (const offset of [-1, 1]) {
+    const i = n + offset;
+    if (name[0] === 'o') load(key('o', (i + count) % count));
+    else if (i >= 0 && i <= 12) load(key('e', i));
   }
-  await Promise.all(Array.from({length:3},next));
-  scene.dataset.loaded=completed;
 }
-preload();
-async function display(name){
-  if(name===requested) return;
-  requested=name;
-  const image=await load(name);
-  if(!image || requested!==name || current===name) return;
+async function display(name) {
+  if (name === requested) return;
+  requested = name;
+  error.textContent = '';
+  const image = await load(name);
+  if (requested !== name) return;
+  if (!image) {
+    error.textContent = 'Frame unavailable · ' + name;
+    requested = null;
+    return;
+  }
+  error.textContent = '';
+  scene.dataset.frame = name;
+  neighbours(name);
+  if (image === active) {
+    back.getContext('2d').drawImage(image, 0, 0, 96, 60);
+    return;
+  }
   const fade=!reduced.matches && (name[0]!==current[0] || mode===2 || name.includes('-l') || current.includes('-l'));
   const previous=active;
   image.alt=mode===2?$('#details').children[detail].textContent:
@@ -59,7 +73,6 @@ async function display(name){
   scene.append(image);
   active=image;
   current=name;
-  scene.dataset.frame=name;
   back.getContext('2d').drawImage(image,0,0,96,60);
   if(fade){
     const effect=image.animate([{opacity:0},{opacity:1}],{duration:320,easing:'ease-out'});
@@ -159,6 +172,7 @@ scene.onpointermove=e=>{
   drag.time=e.timeStamp;
   update();
 };
+scene.onpointercancel = e => { if (drag?.id === e.pointerId) drag = null; };
 scene.onlostpointercapture=e=>{
   if(!drag || e.pointerId!==drag.id) return;
   if(mode===0 && !reduced.matches && e.timeStamp-drag.time<90)
@@ -167,7 +181,7 @@ scene.onlostpointercapture=e=>{
 };
 let wheelGoal=0,wheelTime=-1000;
 scene.onwheel=e=>{
-  if(mode===2 || e.ctrlKey) return;
+  if(mode===2 || (!e.ctrlKey && document.activeElement !== scene)) return;
   e.preventDefault();
   const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
   if(e.timeStamp-wheelTime>200) wheelGoal=mode===0?rotation:separation;

@@ -1,6 +1,5 @@
 /* Calverk Mesh Check — Pure Client-Side GLB/glTF Geometric Preflight Engine
- * Deterministic, local-only, offline geometry & assembly inspector aligned
- * with agent-mesh-preflight 0.2.0 topology rules and honesty boundaries.
+ * Local heuristic screening of static triangle assemblies.
  *
  * Works in:
  *   - Browser main thread (window.CalverkMeshEngine)
@@ -38,14 +37,14 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function engineFactory(selfFactory) {
   'use strict';
 
-  const CONTACT_EPS = 3e-6;       // 0.003 mm surface band (aligned with agent-mesh-preflight)
+  const CONTACT_EPS = 3e-6;       // 0.003 mm surface band
   const SUPPORT_TOL_M = 0.002;    // 2.0 mm support/ground contact tolerance
   const EPS = 1e-9;
   const DEFAULT_BUDGET = {
     maxFileBytes: 100 * 1024 * 1024, // 100 MB pre-decode guard
     maxDecodeTris: 500000,           // 500k triangles pre-decode guard
     maxFullTris: 150000,             // 150k triangles full BVH assembly guard
-    maxTriPairTests: 600000,         // pairwise triangle-test guard
+    maxTriPairTests: 600000,         // triangle and point-query guard
     maxTimeMs: 9000,                 // engine compute time guard
     workerTimeoutMs: 15000,          // worker hard wall-clock guard
     highPolyPartTris: 50000,
@@ -65,8 +64,7 @@
     'KHR_texture_transform',
   ]);
 
-  const CLI_NOTE =
-    'For large meshes or CI pipelines, run offline CLI agent-mesh-preflight for full-mesh topology checks and explicitly declared assembly contracts (--assembly-spec). Note: CLI assembly mode validates declared contacts/clearances and does not infer assembly relationships or compute general penetration depth.';
+  const CLI_NOTE = 'The separate CLI checks topology and declared assembly rules (--assembly-spec) on uncompressed static GLB only.';
 
   function makeError(code, message) {
     const e = new Error(message);
@@ -231,7 +229,7 @@
     const reqExts = Array.isArray(doc.extensionsRequired) ? doc.extensionsRequired : [];
     const usedExts = Array.isArray(doc.extensionsUsed) ? doc.extensionsUsed : [];
     const draco = 'KHR_draco_mesh_compression';
-    const compressed = (doc.meshes || []).some(mesh => mesh.primitives?.some(p => p.extensions?.[draco]));
+    const compressed = (doc.meshes || []).some(mesh => mesh?.primitives?.some(p => p?.extensions?.[draco]));
     if (!compressed && (reqExts.includes(draco) || usedExts.includes(draco))) {
       throw makeError('INVALID_DRACO', 'Draco is declared but no compressed primitive was found.');
     }
@@ -263,7 +261,7 @@
     if (blockedUsed.length > 0) {
       throw makeError(
         'UNSUPPORTED_EXTENSION',
-        `Unsupported geometry/instancing extension(s): ${blockedUsed.join(', ')}. Offline browser preflight inspects static non-instanced base meshes only (aligned with agent-mesh-preflight).`
+        `Unsupported geometry/instancing extension(s): ${blockedUsed.join(', ')}. Offline browser preflight inspects static non-instanced base meshes only.`
       );
     }
 
@@ -298,16 +296,63 @@
     return { doc, buffers, format, compressed, byteLength: bytes.byteLength, externalImageUris, declaredStats };
   }
 
+  // A scene must be a forest. With no scene list, infer roots from parentage
+  // and also reject cycles in components that have no root.
+  function sceneTraversal(doc, nodes, meshes) {
+    const visited = new Set();
+    const infer = doc.scenes === undefined && doc.scene === undefined;
+    let roots;
+    if (infer) {
+      const children = new Set();
+      for (const node of nodes) {
+        if (node?.children !== undefined && !Array.isArray(node.children)) {
+          throw makeError('CORRUPT_SCENE', 'Invalid child list.');
+        }
+        for (const index of node?.children || []) children.add(index);
+      }
+      roots = nodes.map((_, i) => i).filter(i => !children.has(i));
+    } else {
+      const index = doc.scene === undefined ? 0 : doc.scene;
+      const scene = doc.scenes?.[index];
+      if (!Number.isInteger(index) || !scene || (scene.nodes !== undefined && !Array.isArray(scene.nodes))) {
+        throw makeError('CORRUPT_SCENE', 'Invalid scene or root list.');
+      }
+      roots = scene.nodes || [];
+    }
+    function enter(index) {
+      const node = nodes[index];
+      if (!Number.isInteger(index) || !node || typeof node !== 'object') {
+        throw makeError('CORRUPT_SCENE', `Invalid node index ${index}.`);
+      }
+      if (visited.has(index)) throw makeError('CORRUPT_SCENE', `Repeated node ${index}.`);
+      visited.add(index);
+      if (node.children !== undefined && !Array.isArray(node.children)) {
+        throw makeError('CORRUPT_SCENE', `Invalid children on node ${index}.`);
+      }
+      if (node.mesh !== undefined) {
+        const mesh = meshes[node.mesh];
+        if (!Number.isInteger(node.mesh) || !Array.isArray(mesh?.primitives) || !mesh.primitives.length) {
+          throw makeError('CORRUPT_SCENE', `Invalid mesh index or empty mesh on node ${index}.`);
+        }
+      }
+      return node;
+    }
+    function finish() {
+      if (infer && visited.size !== nodes.length) throw makeError('CORRUPT_SCENE', 'Rootless node cycle.');
+    }
+    return { roots, enter, finish };
+  }
+
+  function isDeformed(node, mesh) {
+    return node.skin !== undefined || node.weights !== undefined || mesh.weights !== undefined ||
+      mesh.primitives.some(prim => prim.targets?.length);
+  }
+
   function estimateDeclaredSceneStats(doc) {
     const nodes = doc.nodes || [];
     const meshes = doc.meshes || [];
     const accessors = doc.accessors || [];
-    const scenes = doc.scenes || [];
-    const sceneIdx = typeof doc.scene === 'number' ? doc.scene : 0;
-    const scene = scenes[sceneIdx];
-    const roots = scene && Array.isArray(scene.nodes)
-      ? scene.nodes
-      : nodes.map((_, idx) => idx);
+    const { roots, enter, finish } = sceneTraversal(doc, nodes, meshes);
 
     let declaredTris = 0;
     let declaredMeshNodes = 0;
@@ -318,9 +363,9 @@
 
     function visit(nodeIdx, depth) {
       if (depth > 256) throw makeError('CORRUPT_SCENE', 'Node hierarchy depth exceeds 256 (possible cycle).');
-      const node = nodes[nodeIdx];
-      if (!node) return;
-      if (typeof node.skin === 'number') hasSkins = true;
+      const node = enter(nodeIdx);
+      if (node.skin !== undefined) hasSkins = true;
+      if (node.weights !== undefined || meshes[node.mesh]?.weights !== undefined) hasMorphTargets = true;
       if (typeof node.mesh === 'number') {
         const mesh = meshes[node.mesh];
         if (mesh && Array.isArray(mesh.primitives) && mesh.primitives.length > 0) {
@@ -351,6 +396,7 @@
     }
 
     for (const r of roots) visit(r, 0);
+    finish();
     return {
       declaredTris,
       declaredMeshNodes,
@@ -422,12 +468,7 @@
     const { doc, buffers } = parsed;
     const nodes = doc.nodes || [];
     const meshes = doc.meshes || [];
-    const scenes = doc.scenes || [];
-    const sceneIdx = typeof doc.scene === 'number' ? doc.scene : 0;
-    const scene = scenes[sceneIdx];
-    const roots = scene && Array.isArray(scene.nodes)
-      ? scene.nodes
-      : nodes.map((_, idx) => idx);
+    const { roots, enter, finish } = sceneTraversal(doc, nodes, meshes);
 
     const parts = [];
     const emptyNodes = [];
@@ -441,12 +482,17 @@
       return seen === 0 ? base : `${base} [#${seen + 1}]`;
     }
 
+    const joints = new Set();
+    for (const skin of doc.skins || []) {
+      joints.add(skin.skeleton);
+      for (const joint of skin.joints || []) joints.add(joint);
+    }
+
     function walk(nodeIdx, parentWorld) {
-      const node = nodes[nodeIdx];
-      if (!node) return false;
+      const node = enter(nodeIdx);
       const local = mat4FromNode(node);
       const world = mat4Mul(parentWorld, local);
-      let hasMeshInSubtree = false;
+      let hasMeshInSubtree = joints.has(nodeIdx);
 
       if (typeof node.mesh === 'number') {
         const mesh = meshes[node.mesh];
@@ -562,7 +608,8 @@
               name: displayName,
               rawName,
               det,
-              mirrored: det < -1e-9,
+              mirrored: det < 0,
+              skipPairs: isDeformed(node, mesh) || det === 0,
               vertexCount,
               nanInfCount,
               materialCount: matSet.size,
@@ -588,6 +635,7 @@
     for (const rootIdx of roots) {
       walk(rootIdx, identity);
     }
+    finish();
 
     return {
       parts,
@@ -1103,7 +1151,7 @@
     return [lo, hi];
   }
 
-  // Strict transverse triangle-triangle crossing (aligned with mesh_bvh.py)
+  // Strict transverse triangle-triangle crossing
   function trianglesCrossing(trisA, idxA, trisB, idxB) {
     const na = triangleUnitNormal(trisA, idxA);
     const nb = triangleUnitNormal(trisB, idxB);
@@ -1133,7 +1181,7 @@
   }
 
   // 2D convex polygon clipping (Sutherland-Hodgman) to check strict positive overlap area
-  // of two coplanar same-side triangles (aligned with mesh_bvh.py same_side check)
+  // of two coplanar same-side triangles
   function sameSideCoplanarOverlap(trisA, idxA, trisB, idxB) {
     const na = triangleUnitNormal(trisA, idxA);
     const nb = triangleUnitNormal(trisB, idxB);
@@ -1267,7 +1315,17 @@
     return { dist: Math.sqrt(bestD2), p: bestP, q: bestQ };
   }
 
-  function pointToShellDistance(px, py, pz, shell) {
+  // Charge even rejected point queries, plus distance, ray and winding work.
+  function chargeTest(tracker) {
+    if (tracker.triTests >= tracker.maxTriTests) {
+      tracker.exhausted = true;
+      return false;
+    }
+    tracker.triTests++;
+    return true;
+  }
+
+  function pointToShellDistance(px, py, pz, shell, tracker) {
     let bestD2 = Infinity;
     const pBox = [px, py, pz, px, py, pz];
     const stack = [getBVH(shell)];
@@ -1281,6 +1339,7 @@
       if (node.ids.length <= 6) {
         for (let k = 0; k < node.ids.length; k++) {
           const ti = node.ids[k];
+          if (!chargeTest(tracker)) return Infinity;
           const tg = boxGapArr(pBox, 0, triBoxes, ti * 6);
           if (tg * tg >= bestD2) continue;
           const o = ti * 9;
@@ -1310,10 +1369,12 @@
     return Math.sqrt(bestD2);
   }
 
-  function pointStateInSolid(px, py, pz, target) {
+  function pointStateInSolid(px, py, pz, target, tracker) {
+    if (!chargeTest(tracker)) return 'unknown';
     const pBox = [px, py, pz, px, py, pz];
     if (boxGap(pBox, target.box) > CONTACT_EPS) return 'outside';
-    const surfDist = pointToShellDistance(px, py, pz, target);
+    const surfDist = pointToShellDistance(px, py, pz, target, tracker);
+    if (tracker.exhausted) return 'unknown';
     if (surfDist <= CONTACT_EPS) return 'boundary';
 
     let total = 0;
@@ -1332,6 +1393,7 @@
         continue;
       }
       for (let k = 0; k < node.ids.length; k++) {
+        if (!chargeTest(tracker)) return 'unknown';
         const ti = node.ids[k];
         const o = ti * 9;
         const ax = tris[o],     ay = tris[o + 1], az = tris[o + 2];
@@ -1369,6 +1431,7 @@
 
     let solidAngle = 0;
     for (let ti = 0; ti < target.triCount; ti++) {
+      if (!chargeTest(tracker)) return 'unknown';
       const o = ti * 9;
       const ax = tris[o] - px,     ay = tris[o + 1] - py, az = tris[o + 2] - pz;
       const bx = tris[o + 3] - px, by = tris[o + 4] - py, bz = tris[o + 5] - pz;
@@ -1415,9 +1478,7 @@
             const tj = y.ids[j];
             const tg = boxGapArr(boxesA, ti * 6, boxesB, tj * 6);
             if (tg >= best) continue;
-            tracker.triTests++;
-            if (tracker.triTests > tracker.maxTriTests) {
-              tracker.exhausted = true;
+            if (!chargeTest(tracker)) {
               return found ? { dist: best, p: bestP, q: bestQ } : null;
             }
             const res = triangleTriangleDistance(trisA, ti, trisB, tj);
@@ -1471,7 +1532,6 @@
     const hitTrisA = new Set();
     const hitTrisB = new Set();
     let sumX = 0, sumY = 0, sumZ = 0;
-    let maxSpanEstimate = 0;
 
     while (stack.length > 0 && !crossingCapped) {
       const pair = stack.pop();
@@ -1484,11 +1544,7 @@
           for (let j = 0; j < y.ids.length && !crossingCapped; j++) {
             const tj = y.ids[j];
             if (boxGapArr(boxesA, ti * 6, boxesB, tj * 6) > CONTACT_EPS) continue;
-            tracker.triTests++;
-            if (tracker.triTests > tracker.maxTriTests) {
-              tracker.exhausted = true;
-              break;
-            }
+            if (!chargeTest(tracker)) break;
             if (trianglesCrossing(trisA, ti, trisB, tj)) {
               crossingPairs++;
               hitTrisA.add(ti);
@@ -1503,8 +1559,6 @@
               sumX += (ox0 + ox1) * 0.5;
               sumY += (oy0 + oy1) * 0.5;
               sumZ += (oz0 + oz1) * 0.5;
-              const minSpan = Math.min(Math.max(0, ox1 - ox0), Math.max(0, oy1 - oy0), Math.max(0, oz1 - oz0));
-              if (minSpan > maxSpanEstimate) maxSpanEstimate = minSpan;
               if (crossingPairs >= MAX_CROSSING_PER_PAIR) crossingCapped = true;
             } else if (sameSidePairs < 8 && sameSideCoplanarOverlap(trisA, ti, trisB, tj)) {
               sameSidePairs++;
@@ -1542,8 +1596,10 @@
             vy < dstBox[1] || vy > dstBox[4] ||
             vz < dstBox[2] || vz > dstBox[5]
           ) continue;
-          if (pointStateInSolid(vx, vy, vz, dst) === 'inside') {
-            const d = pointToShellDistance(vx, vy, vz, dst);
+          if (tracker.exhausted) break;
+          if (pointStateInSolid(vx, vy, vz, dst, tracker) === 'inside') {
+            const d = pointToShellDistance(vx, vy, vz, dst, tracker);
+            if (tracker.exhausted) break;
             if (d > maxD) {
               maxD = d;
               maxPt = [vx, vy, vz];
@@ -1564,8 +1620,6 @@
           deepestPt = rBA.pt;
         }
         depthMethod = 'interior_vertex_distance';
-      } else {
-        depthM = maxSpanEstimate;
       }
 
       return {
@@ -1574,7 +1628,7 @@
         crossingCapped,
         hitTrisA: hitTrisA.size,
         hitTrisB: hitTrisB.size,
-        penetrationMm: depthM * 1000,
+        sampleMm: deepestPt ? depthM * 1000 : null,
         depthMethod,
         focusPoint: deepestPt || [sumX / crossingPairs, sumY / crossingPairs, sumZ / crossingPairs],
       };
@@ -1591,10 +1645,9 @@
     const iy1 = Math.min(shellA.box[4], shellB.box[4]);
     const iz1 = Math.min(shellA.box[5], shellB.box[5]);
     const overlapCenter = [(ix0 + ix1) * 0.5, (iy0 + iy1) * 0.5, (iz0 + iz1) * 0.5];
-    const minOverlapSpan = Math.min(Math.max(0, ix1 - ix0), Math.max(0, iy1 - iy0), Math.max(0, iz1 - iz0));
 
     if (shellA.solidCertified && shellB.solidCertified) {
-      // 1) Check vertices of each shell against the other solid (aligned with mesh_bvh.py)
+      // 1) Check vertices of each shell against the other solid
       for (const [src, dst] of [[shellA, shellB], [shellB, shellA]]) {
         const verts = src.uniqueVerts;
         const vCount = verts.length / 3;
@@ -1607,10 +1660,12 @@
 
         for (let k = 0; k < vCount; k += step) {
           const vx = verts[k * 3], vy = verts[k * 3 + 1], vz = verts[k * 3 + 2];
-          const st = pointStateInSolid(vx, vy, vz, dst);
+          const st = pointStateInSolid(vx, vy, vz, dst, tracker);
+          if (tracker.exhausted) return null;
           if (st === 'inside') {
             hasInside = true;
-            const d = pointToShellDistance(vx, vy, vz, dst);
+            const d = pointToShellDistance(vx, vy, vz, dst, tracker);
+            if (tracker.exhausted) break;
             if (d > maxInteriorDist) {
               maxInteriorDist = d;
               maxInteriorPt = [vx, vy, vz];
@@ -1621,13 +1676,14 @@
             hasUnknown = true;
           }
         }
+        if (tracker.exhausted) return null;
         if (hasInside) {
           if (!hasOutside && !hasUnknown) {
             return { type: 'embedded', inner: src.name, outer: dst.name, focusPoint: src.center };
           }
           return {
             type: 'coplanar_overlap',
-            penetrationMm: Math.max(maxInteriorDist, minOverlapSpan) * 1000,
+            sampleMm: maxInteriorDist * 1000,
             sameSidePairs,
             focusPoint: maxInteriorPt || overlapCenter,
             detailNote: 'solid interior vertices overlap opposing volume',
@@ -1638,16 +1694,33 @@
         }
       }
 
+      // Rings on contact planes can leave every vertex on or outside the
+      // opposing solid. Check face interiors after testing both vertex sets.
+      for (const [src, dst] of [[shellA, shellB], [shellB, shellA]]) {
+        const q = src.tris;
+        for (let t = 0; t < src.triCount; t++) {
+          const o = t * 9;
+          const c = [0, 1, 2].map(i => (q[o+i] + q[o+3+i] + q[o+6+i]) / 3);
+          const state = pointStateInSolid(c[0], c[1], c[2], dst, tracker);
+          if (tracker.exhausted) return null;
+          if (state === 'unknown') return { type: 'containment_undetermined' };
+          if (state === 'inside') {
+            return { type: 'coplanar_overlap', sameSidePairs, focusPoint: c,
+              detailNote: 'a triangle centroid lies inside the opposing solid' };
+          }
+        }
+      }
+
       // 2) Aligned/coincident boxes (e.g., identical copies or axis-shifted overlapping boxes)
       // can share boundary planes with zero strictly interior vertices. Check overlap interior point
-      // and same-side coplanar face overlap (aligned with mesh_bvh.py line 284).
+      // and same-side coplanar face overlap.
       if (overlapVol > 1e-12) {
-        const cInA = pointStateInSolid(overlapCenter[0], overlapCenter[1], overlapCenter[2], shellA);
-        const cInB = pointStateInSolid(overlapCenter[0], overlapCenter[1], overlapCenter[2], shellB);
+        const cInA = pointStateInSolid(overlapCenter[0], overlapCenter[1], overlapCenter[2], shellA, tracker);
+        const cInB = pointStateInSolid(overlapCenter[0], overlapCenter[1], overlapCenter[2], shellB, tracker);
+        if (tracker.exhausted) return null;
         if (cInA === 'inside' && cInB === 'inside') {
           return {
             type: 'coplanar_overlap',
-            penetrationMm: minOverlapSpan * 1000,
             sameSidePairs,
             focusPoint: overlapCenter,
             detailNote: sameSidePairs > 0
@@ -1659,7 +1732,6 @@
       if (sameSidePairs > 0) {
         return {
           type: 'coplanar_overlap',
-          penetrationMm: minOverlapSpan * 1000,
           sameSidePairs,
           focusPoint: overlapCenter,
           detailNote: `${sameSidePairs} same-facing coplanar overlapping triangle pair(s)`,
@@ -1671,7 +1743,6 @@
     if (sameSidePairs > 0) {
       return {
         type: 'coplanar_overlap',
-        penetrationMm: minOverlapSpan * 1000,
         sameSidePairs,
         focusPoint: overlapCenter,
         detailNote: `${sameSidePairs} same-facing coplanar overlapping triangle pair(s) on open/non-solid mesh`,
@@ -1684,6 +1755,10 @@
   /* ------------------------------------------------------------------ */
   /* 6. Main Inspection Pipeline                                        */
   /* ------------------------------------------------------------------ */
+
+  function vertexLabel(mm) {
+    return `Deepest sampled vertex: ${mm < 0.05 ? '<0.1' : mm.toFixed(1)} mm inside`;
+  }
 
   function round(v, digits) {
     const p = Math.pow(10, digits);
@@ -1726,8 +1801,7 @@
       const elapsedMs = round((typeof performance !== 'undefined' ? performance.now() : Date.now()) - t0, 1);
       const reason = `Model declares ${decl.declaredTris.toLocaleString()} triangles across ${decl.declaredMeshNodes} mesh node(s), exceeding the ${budget.maxDecodeTris.toLocaleString()}-triangle browser decode safety cap. ${CLI_NOTE}`;
       return {
-        engine: 'calverk-mesh-check-browser-0.2.1',
-        alignedCli: 'agent-mesh-preflight 0.2.0',
+        engine: 'calverk-mesh-check-browser-1.2.0',
         file: filename || 'model.glb',
         format: parsed.format,
         fileBytes: parsed.byteLength,
@@ -1811,9 +1885,7 @@
         if (p.box[4] > sMaxY) sMaxY = p.box[4];
         if (p.box[5] > sMaxZ) sMaxZ = p.box[5];
       }
-      for (const sh of p.shells) {
-        allShells.push(sh);
-      }
+      if (!p.skipPairs) for (const sh of p.shells) allShells.push(sh);
     }
 
     const sizeM = [
@@ -1853,16 +1925,18 @@
         count: scene.unsupportedPrimitives.length,
       });
     }
-    if (decl.hasSkins || decl.hasMorphTargets || decl.hasAnimations) {
-      const flags = [
-        decl.hasSkins ? 'skins' : null,
-        decl.hasMorphTargets ? 'morph targets' : null,
-        decl.hasAnimations ? 'animations' : null,
-      ].filter(Boolean);
+    if (decl.hasSkins || decl.hasMorphTargets) {
       heldItems.push({
-        code: 'base_pose_only',
-        title: `Static base pose inspected only (${flags.join(', ')} present)`,
-        detail: 'Geometry checks evaluate the static base pose only; deformed or animated states are not verified.',
+        code: 'deformation_skipped',
+        title: 'Incomplete assembly checks',
+        detail: 'Skinned/morphed nodes skipped; joint matrices and morph weights are not evaluated.',
+      });
+    }
+    if (decl.hasAnimations) {
+      heldItems.push({
+        code: 'animation_skipped',
+        title: 'Animation skipped',
+        detail: 'Animation channels are not evaluated.',
       });
     }
 
@@ -1895,7 +1969,13 @@
           metrics: { count: p.nanInfCount },
         });
       }
+      if (p.det === 0) {
+        heldItems.push({ code: 'singular_transform', title: `Singular transform on ${p.name}`,
+          detail: 'Zero determinant. Check the scale before testing fit.' });
+      }
       if (p.degenerateCount > 0) {
+        heldItems.push({ code: 'degenerate_geometry', title: `Degenerate geometry on ${p.name}`,
+          detail: 'Zero-area or sliver faces prevent a complete check.' });
         addIssue({
           code: 'degenerate_faces',
           category: 'Topology',
@@ -1931,19 +2011,19 @@
         });
       }
       if (p.mirrored) {
+        const det = Math.abs(p.det) < 1e-3 ? p.det.toExponential(2) : round(p.det, 4);
         addIssue({
           code: 'negative_scale',
-          category: 'Normals',
-          severity: 'error',
-          title: `Flipped faces from negative scale on ${p.name}`,
-          shortLabel: `${p.name} · negative scale (det = ${round(p.det, 4)})`,
-          fixHint: 'Apply Scale (Ctrl+A in Blender) and recalculate normals outward.',
-          detail: `Negative scale flips faces inside-out (scale det = ${round(p.det, 4)}). Fix: Apply Scale (Ctrl+A in Blender) and recalculate normals outward.`,
+          category: 'Transform',
+          severity: 'warning',
+          title: `Mirrored transform on ${p.name} (det = ${det})`,
+          shortLabel: `${p.name} · mirrored transform (det = ${det})`,
+          detail: 'Mirrored transform (det < 0). Valid glTF; compliant renderers reverse winding. Some DCC, physics or baking pipelines do not.',
           parts: [p.name],
           partNodeIndices: [p.nodeIndex],
           focusPoint: p.center,
           metrics: {
-            determinant: round(p.det, 4),
+            determinant: p.det,
             raw_signed_volume_m3: round(p.rawSignedVolume, 6),
           },
         });
@@ -1958,7 +2038,7 @@
               title: `Inverted normals on ${sh.name}`,
               shortLabel: `${sh.name} · inverted normals`,
               fixHint: 'Recalculate normals outward (Shift+N in Blender Edit Mode).',
-              detail: `Closed shell faces point inside-out (signed volume ${round(sh.rawSignedVolume * 1e6, 2)} cm³). Fix: Recalculate normals outward (Shift+N in Blender).`,
+              detail: `Closed shell has inward winding (signed volume ${round(sh.rawSignedVolume * 1e6, 2)} cm³). Fix: Recalculate normals outward (Shift+N in Blender).`,
               parts: [p.name],
               partNodeIndices: [p.nodeIndex],
               focusPoint: sh.center,
@@ -2064,10 +2144,8 @@
                 linked = true;
                 adj[i].push(j);
                 adj[j].push(i);
-                const penMm = round(intRes.penetrationMm, 1);
-                const methodNote = intRes.depthMethod === 'interior_vertex_distance'
-                  ? 'measured from interior vertices to opposing surface'
-                  : 'conservative span estimate (open or edge-grazing surface)';
+                const measurement = intRes.sampleMm == null
+                  ? 'Surfaces cross; depth not computed' : vertexLabel(intRes.sampleMm);
                 const pairStr = intRes.crossingCapped ? `${intRes.crossingPairs}+` : String(intRes.crossingPairs);
                 const faceStr = `${intRes.hitTrisA + intRes.hitTrisB}${intRes.crossingCapped ? '+' : ''}`;
                 addIssue({
@@ -2075,14 +2153,13 @@
                   category: 'Clipping',
                   severity: 'error',
                   title: `Mesh clipping: ${sA.name} ↔ ${sB.name}`,
-                  shortLabel: `${sA.name} ↔ ${sB.name} · ${penMm.toFixed(1)} mm clipping`,
-                  fixHint: `Separate or trim ${sA.name} and ${sB.name} by at least ${penMm.toFixed(1)} mm so surfaces meet cleanly.`,
-                  detail: `Penetration depth: ${penMm.toFixed(1)} mm (${methodNote}). ${pairStr} intersecting triangle pair(s) across ${faceStr} faces.`,
+                  shortLabel: `${sA.name} ↔ ${sB.name} · ${measurement}`,
+                  detail: `${measurement}. ${pairStr} intersecting triangle pair(s) across ${faceStr} faces.`,
                   parts: pairParts,
                   partNodeIndices: pairNodeIds,
                   focusPoint: intRes.focusPoint,
                   metrics: {
-                    penetration_mm: penMm,
+                    sampled_vertex_mm: intRes.sampleMm ?? null,
                     crossing_pairs: intRes.crossingPairs,
                     crossing_capped: Boolean(intRes.crossingCapped),
                     hit_faces_a: intRes.hitTrisA,
@@ -2094,22 +2171,22 @@
                 linked = true;
                 adj[i].push(j);
                 adj[j].push(i);
-                const penMm = round(intRes.penetrationMm, 1);
+                const measurement = intRes.sampleMm == null
+                  ? 'Overlap detected; depth not computed' : vertexLabel(intRes.sampleMm);
                 addIssue({
                   code: 'mesh_clipping',
                   category: 'Clipping',
                   severity: 'error',
                   title: `Volumetric / coplanar overlap: ${sA.name} ↔ ${sB.name}`,
-                  shortLabel: `${sA.name} ↔ ${sB.name} · ${penMm.toFixed(1)} mm overlap`,
-                  fixHint: `Remove duplicate volume or offset ${sA.name} and ${sB.name} so they no longer occupy the same space.`,
-                  detail: `Estimated overlap thickness: ${penMm.toFixed(1)} mm (${intRes.detailNote}).`,
+                  shortLabel: `${sA.name} ↔ ${sB.name} · ${measurement}`,
+                  detail: `${measurement} (${intRes.detailNote}).`,
                   parts: pairParts,
                   partNodeIndices: pairNodeIds,
                   focusPoint: intRes.focusPoint,
                   metrics: {
-                    penetration_mm: penMm,
+                    sampled_vertex_mm: intRes.sampleMm ?? null,
                     same_side_pairs: intRes.sameSidePairs || 0,
-                    depth_method: 'coplanar_volume_overlap',
+                    depth_method: intRes.sampleMm == null ? 'coplanar_volume_overlap' : 'interior_vertex_distance',
                   },
                 });
               } else if (intRes.type === 'embedded') {
@@ -2133,6 +2210,7 @@
             }
           }
 
+          if (tracker.exhausted) break;
           if (!linked) {
             const distRes = measureShellDistance(sA, sB, SUPPORT_TOL_M, tracker);
             if (distRes && distRes.dist <= SUPPORT_TOL_M + EPS) {
@@ -2147,17 +2225,18 @@
       if (openOverlapPairs.length > 0) {
         heldItems.push({
           code: 'containment_undetermined',
-          title: `Containment unverified on ${openOverlapPairs.length} open-mesh overlap pair(s)`,
-          detail: `No transverse triangle crossing detected, but at least one operand is an open/non-manifold shell so full enclosure cannot be certified (e.g. ${openOverlapPairs.slice(0, 3).map((x) => `${x[0]} ↔ ${x[1]}`).join(', ')}).`,
+          title: `Containment unverified on ${openOverlapPairs.length} overlap pair(s)`,
+          detail: `No transverse triangle crossing detected, but full enclosure could not be determined (e.g. ${openOverlapPairs.slice(0, 3).map((x) => `${x[0]} ↔ ${x[1]}`).join(', ')}).`,
           count: openOverlapPairs.length,
         });
       }
 
-      // BFS from grounded shells (touching reference floor Y = sMinY within SUPPORT_TOL_M)
+      // Excluded meshes cannot set the reference floor or provide support.
+      const floorY = validShells.reduce((y, sh) => Math.min(y, sh.box[1]), Infinity);
       const supported = new Uint8Array(n);
       const queue = [];
       for (let i = 0; i < n; i++) {
-        if (validShells[i].box[1] - sMinY <= SUPPORT_TOL_M + EPS) {
+        if (validShells[i].box[1] - floorY <= SUPPORT_TOL_M + EPS) {
           supported[i] = 1;
           queue.push(i);
         }
@@ -2180,11 +2259,11 @@
           break;
         }
         const sh = validShells[i];
-        let bestDist = sh.box[1] - sMinY;
+        let bestDist = sh.box[1] - floorY;
         let bestTarget = 'Reference Floor Plane';
         let bestTargetNodeIndex = null;
         let bestWitnessA = [sh.center[0], sh.box[1], sh.center[2]];
-        let bestWitnessB = [sh.center[0], sMinY, sh.center[2]];
+        let bestWitnessB = [sh.center[0], floorY, sh.center[2]];
 
         const cands = [];
         for (let j = 0; j < n; j++) {
@@ -2208,6 +2287,7 @@
           if (tracker.exhausted) break;
         }
 
+        if (tracker.exhausted) break;
         if (bestDist > SUPPORT_TOL_M + EPS) {
           const gapMm = round(bestDist * 1000, 1);
           addIssue({
@@ -2216,8 +2296,7 @@
             severity: 'error',
             title: `Floating part: ${sh.name} (${gapMm.toFixed(1)} mm gap)`,
             shortLabel: `${sh.name} · ${gapMm.toFixed(1)} mm floating gap`,
-            fixHint: `Move ${sh.name} down by ${gapMm.toFixed(1)} mm so it rests flush on ${bestTarget}.`,
-            detail: `Disconnected from supported structure. Minimum surface gap is ${gapMm.toFixed(1)} mm above ${bestTarget} (tolerance: ${(SUPPORT_TOL_M * 1000).toFixed(1)} mm).`,
+            detail: `Disconnected from supported structure. Minimum surface gap is ${gapMm.toFixed(1)} mm from ${bestTarget} (tolerance: ${(SUPPORT_TOL_M * 1000).toFixed(1)} mm).`,
             parts: [sh.partName],
             partNodeIndices: [sh.nodeIndex],
             relatedPart: bestTarget,
@@ -2236,7 +2315,7 @@
       if (tracker.exhausted) {
         budgetGuard.triggered = true;
         budgetGuard.stage = 'pairwise_bvh';
-        budgetGuard.reason = `Model complexity exceeded the browser's safe check limit (checked partial pairs only: ${budget.maxTriPairTests.toLocaleString()} triangle-pair checks). ${CLI_NOTE}`;
+        budgetGuard.reason = `Model complexity exceeded the browser's safe check limit (${tracker.triTests.toLocaleString()} triangle and point tests completed). ${CLI_NOTE}`;
         heldItems.push({
           code: 'budget_guard_partial',
           title: 'Partial check — browser complexity limit reached',
@@ -2245,25 +2324,12 @@
       }
     }
 
-    if (openPartsCount > 0 && openPartsCount === scene.parts.length) {
+    if (openPartsCount > 0) {
       heldItems.push({
         code: 'open_meshes_present',
-        title: `${openPartsCount} of ${scene.parts.length} parts have open boundary edges`,
-        detail: 'Open surfaces still undergo transverse crossing and surface-gap checks, but solid containment cannot be certified.',
+        title: `${openPartsCount} of ${scene.parts.length} parts are not watertight`,
+        detail: 'Containment cannot be certified for open or non-manifold parts.',
         count: openPartsCount,
-      });
-    } else if (openPartsCount > 0) {
-      const openParts = scene.parts.filter((p) => !p.watertight);
-      const openNames = openParts.slice(0, 4).map((p) => p.name);
-      addIssue({
-        code: 'open_mesh',
-        category: 'Topology',
-        severity: 'warning',
-        title: `${openPartsCount} non-watertight mesh part(s)`,
-        detail: `Boundary or non-manifold edges detected on: ${openNames.join(', ')}${openPartsCount > 4 ? '…' : ''}.`,
-        parts: openNames,
-        partNodeIndices: openParts.slice(0, 4).map((p) => p.nodeIndex),
-        metrics: { open_parts: openPartsCount },
       });
     }
 
@@ -2275,8 +2341,7 @@
     const elapsedMs = round((typeof performance !== 'undefined' ? performance.now() : Date.now()) - t0, 1);
 
     return {
-      engine: 'calverk-mesh-check-browser-0.2.1',
-      alignedCli: 'agent-mesh-preflight 0.2.0',
+      engine: 'calverk-mesh-check-browser-1.2.0',
       file: filename || 'model.glb',
       format: parsed.format,
       fileBytes: parsed.byteLength,
@@ -2316,9 +2381,9 @@
         maxDecodeTris: budget.maxDecodeTris,
       },
       assumptions: {
-        groundPlane: 'Scene minimum Y bounding plane (Y = minY)',
+        groundPlane: 'Lowest eligible shell, +Y up',
         supportConnectivity: '2.0 mm surface contact graph across connected shells',
-        penetrationDepth: 'Interior-vertex surface distance for certified solids; conservative span estimate on open/coplanar surfaces',
+        sampling: 'Distance from sampled interior vertices to the opposing surface, when available',
       },
       budgetGuard,
       issues,
@@ -2332,7 +2397,7 @@
         vertices: p.vertexCount,
         watertight: p.watertight,
         mirrored: p.mirrored,
-        determinant: round(p.det, 4),
+        determinant: p.det,
         boundaryEdges: p.boundaryEdges,
         nonManifoldEdges: p.nonManifoldEdges,
         inconsistentWindingEdges: p.inconsistentWindingEdges,
@@ -2383,7 +2448,7 @@
       lines.push('', '## Partial check limits', '');
       for (const h of report.heldItems) lines.push('- ' + literal(h.title + ' — ' + h.detail));
     }
-    lines.push('', '---', '', 'Checked locally (no upload) with https://calverk.com/mesh-check/', '');
+    lines.push('', '---', '', 'Heuristic screen (+Y up, support inferred from lowest eligible point). Checked locally with https://calverk.com/mesh-check/', '');
     return lines.join('\n');
   }
 

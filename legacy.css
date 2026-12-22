@@ -39,7 +39,7 @@ footer span,#mode{margin-right:auto;font-size:14px;color:#455b70}
 .changes button:after{content:'↗';margin-left:auto}
 .changes [aria-pressed=true]:after{content:'×'}
 figure{position:relative;overflow:hidden;border-radius:12px}
-canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:grab}
+canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y;cursor:grab}
 canvas:focus-visible{outline-offset:-4px}
 #loading,#error,#retry{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:white;border-radius:8px;padding:12px;font-size:14px}
 #retry{margin-top:70px}

@@ -1,5 +1,5 @@
 /* Calverk GLB 3D Mesh Check — Minimal Industrial Engineering Theme
- * Strictly 3 type sizes across entire UI: 14px (--small), 17px (--body), 36px (--title).
+ * Strictly 3 type sizes across entire UI: 14px (--small), 17px (--body), 44px (--title).
  * Zero external fonts, zero decorative colored sidebars, zero neon/glow clutter.
  */
 :root {
@@ -25,7 +25,7 @@
 
   --small: 14px;
   --body: 17px;
-  --title: 36px;
+  --title: 44px;
 
   color: var(--ink);
   background: var(--white);

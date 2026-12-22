@@ -17,5 +17,7 @@
  world.addEventListener('keydown',e=>{
   if(['Home','Escape'].includes(e.key)){e.preventDefault();document.querySelector('#reset').click()}
  });
- window.addEventListener('error',e=>{if(e.message||e.target instanceof HTMLScriptElement)viewerStatus('error','Viewer unavailable.')},true);
+ window.addEventListener('error',e=>{if(e.target instanceof HTMLScriptElement
+   ? new URL(e.target.src, location.href).origin === location.origin
+   : Boolean(e.message))viewerStatus('error','Viewer unavailable.')},true);
 })();

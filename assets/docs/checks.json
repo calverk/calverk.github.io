@@ -7,7 +7,9 @@
     "expected": 1.5,
     "actual": 1.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.002",
@@ -17,7 +19,9 @@
     "expected": -0.5,
     "actual": -0.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.003",
@@ -27,7 +31,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.004",
@@ -37,7 +43,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.005",
@@ -47,7 +55,9 @@
     "expected": -1.0,
     "actual": -1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.006",
@@ -57,7 +67,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.007",
@@ -67,7 +79,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.008",
@@ -77,7 +91,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.009",
@@ -87,7 +103,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.010",
@@ -97,7 +115,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.011",
@@ -107,7 +127,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.012",
@@ -117,7 +139,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.013",
@@ -127,7 +151,9 @@
     "expected": 4.5,
     "actual": 4.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.014",
@@ -137,7 +163,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.015",
@@ -147,7 +175,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.016",
@@ -157,7 +187,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.017",
@@ -167,7 +199,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.018",
@@ -177,7 +211,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.019",
@@ -187,7 +223,9 @@
     "expected": 3.0,
     "actual": 3.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.020",
@@ -197,7 +235,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.021",
@@ -207,7 +247,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "published"
   },
   {
     "id": "1.022",
@@ -217,7 +259,9 @@
     "expected": 7.0,
     "actual": 7.0,
     "unit": "pairs",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.023",
@@ -227,7 +271,9 @@
     "expected": 46.0,
     "actual": 46.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.024",
@@ -237,7 +283,9 @@
     "expected": 151.0,
     "actual": 151.0,
     "unit": "level^2",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.025",
@@ -247,7 +295,9 @@
     "expected": 1.5,
     "actual": 1.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.026",
@@ -257,7 +307,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.027",
@@ -267,7 +319,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.028",
@@ -277,7 +331,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.029",
@@ -287,7 +343,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.030",
@@ -297,7 +355,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.031",
@@ -307,7 +367,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.032",
@@ -317,7 +379,9 @@
     "expected": -1.0,
     "actual": -1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.033",
@@ -327,7 +391,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.034",
@@ -337,7 +403,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.035",
@@ -347,7 +415,9 @@
     "expected": -1.0,
     "actual": -1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.036",
@@ -357,7 +427,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.037",
@@ -367,7 +439,9 @@
     "expected": 4.5,
     "actual": 4.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.038",
@@ -377,7 +451,9 @@
     "expected": -0.5,
     "actual": -0.5,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.039",
@@ -387,7 +463,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.040",
@@ -397,7 +475,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.041",
@@ -407,7 +487,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.042",
@@ -417,7 +499,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.043",
@@ -427,7 +511,9 @@
     "expected": 3.0,
     "actual": 3.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.044",
@@ -437,7 +523,9 @@
     "expected": -1.0,
     "actual": -1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.045",
@@ -447,7 +535,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.046",
@@ -457,7 +547,9 @@
     "expected": 7.0,
     "actual": 7.0,
     "unit": "pairs",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.047",
@@ -467,7 +559,9 @@
     "expected": 46.0,
     "actual": 46.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.048",
@@ -477,7 +571,9 @@
     "expected": 151.0,
     "actual": 151.0,
     "unit": "level^2",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.049",
@@ -487,7 +583,9 @@
     "expected": 3.0,
     "actual": 3.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.050",
@@ -497,7 +595,9 @@
     "expected": -1.0,
     "actual": -1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.051",
@@ -507,7 +607,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.052",
@@ -517,7 +619,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.053",
@@ -527,7 +631,9 @@
     "expected": -2.0,
     "actual": -2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.054",
@@ -537,7 +643,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.055",
@@ -547,7 +655,9 @@
     "expected": 4.0,
     "actual": 4.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.056",
@@ -557,7 +667,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.057",
@@ -567,7 +679,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.058",
@@ -577,7 +691,9 @@
     "expected": 8.0,
     "actual": 8.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.059",
@@ -587,7 +703,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.060",
@@ -597,7 +715,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.061",
@@ -607,7 +727,9 @@
     "expected": 9.0,
     "actual": 9.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.062",
@@ -617,7 +739,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.063",
@@ -627,7 +751,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.064",
@@ -637,7 +763,9 @@
     "expected": 8.0,
     "actual": 8.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.065",
@@ -647,7 +775,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.066",
@@ -657,7 +787,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.067",
@@ -667,7 +799,9 @@
     "expected": 6.0,
     "actual": 6.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.068",
@@ -677,7 +811,9 @@
     "expected": 2.0,
     "actual": 2.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.069",
@@ -687,7 +823,9 @@
     "expected": 0.5,
     "actual": 0.5,
     "unit": "cycles",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.070",
@@ -697,7 +835,9 @@
     "expected": 7.0,
     "actual": 7.0,
     "unit": "pairs",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.071",
@@ -707,7 +847,9 @@
     "expected": 92.0,
     "actual": 92.0,
     "unit": "level",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "1.072",
@@ -717,7 +859,9 @@
     "expected": 604.0,
     "actual": 604.0,
     "unit": "level^2",
-    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3"
+    "source": "ASTM E1049-85 (2017), 5.4.4.2, Fig. 6 and Table X1.3",
+    "tolerance": 0,
+    "check_type": "derived"
   },
   {
     "id": "2.001",
@@ -727,7 +871,9 @@
     "expected": 601.5199005290098,
     "actual": 601.5199005290101,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.002",
@@ -737,7 +883,9 @@
     "expected": 300.7599502645049,
     "actual": 300.75995026450505,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.003",
@@ -747,7 +895,9 @@
     "expected": 338.2594979918503,
     "actual": 338.2594979918505,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.004",
@@ -757,7 +907,9 @@
     "expected": 169.12974899592515,
     "actual": 169.12974899592524,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.005",
@@ -767,7 +919,9 @@
     "expected": 190.21729435895935,
     "actual": 190.21729435895946,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.006",
@@ -777,7 +931,9 @@
     "expected": 95.10864717947968,
     "actual": 95.10864717947973,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.007",
@@ -787,7 +943,9 @@
     "expected": 106.9670453839399,
     "actual": 106.95473105661608,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.008",
@@ -797,7 +955,9 @@
     "expected": 53.48352269196995,
     "actual": 53.47736552830804,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.009",
@@ -807,7 +967,9 @@
     "expected": 10000000.0,
     "actual": 9994245.193792822,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.010",
@@ -817,7 +979,9 @@
     "expected": 106.97,
     "actual": 106.95473105661608,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.011",
@@ -827,7 +991,9 @@
     "expected": 67.48387308707571,
     "actual": 67.48387308707572,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.012",
@@ -837,7 +1003,9 @@
     "expected": 33.741936543537854,
     "actual": 33.74193654353786,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.013",
@@ -847,7 +1015,9 @@
     "expected": 526.4211545407671,
     "actual": 526.421154540767,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.014",
@@ -857,7 +1027,9 @@
     "expected": 263.21057727038357,
     "actual": 263.2105772703835,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.015",
@@ -867,7 +1039,9 @@
     "expected": 244.34305526939718,
     "actual": 244.34305526939715,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.016",
@@ -877,7 +1051,9 @@
     "expected": 122.17152763469859,
     "actual": 122.17152763469858,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.017",
@@ -887,7 +1063,9 @@
     "expected": 113.4139996909264,
     "actual": 113.41399969092637,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.018",
@@ -897,7 +1075,9 @@
     "expected": 56.7069998454632,
     "actual": 56.70699984546319,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.019",
@@ -907,7 +1087,9 @@
     "expected": 52.642115454076716,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.020",
@@ -917,7 +1099,9 @@
     "expected": 26.321057727038358,
     "actual": 26.312978104015905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.021",
@@ -927,7 +1111,9 @@
     "expected": 10000000.0,
     "actual": 9999999.999999993,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.022",
@@ -937,7 +1123,9 @@
     "expected": 52.63,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.023",
@@ -947,7 +1135,9 @@
     "expected": 33.204733579750695,
     "actual": 33.204733579750695,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.024",
@@ -957,7 +1147,9 @@
     "expected": 16.602366789875347,
     "actual": 16.602366789875347,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.025",
@@ -967,7 +1159,9 @@
     "expected": 467.7351412871982,
     "actual": 467.7351412871982,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.026",
@@ -977,7 +1171,9 @@
     "expected": 233.8675706435991,
     "actual": 233.8675706435991,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.027",
@@ -987,7 +1183,9 @@
     "expected": 217.10342088869547,
     "actual": 217.10342088869544,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.028",
@@ -997,7 +1195,9 @@
     "expected": 108.55171044434773,
     "actual": 108.55171044434772,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.029",
@@ -1007,7 +1207,9 @@
     "expected": 100.77048141361041,
     "actual": 100.77048141361041,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.030",
@@ -1017,7 +1219,9 @@
     "expected": 50.385240706805206,
     "actual": 50.385240706805206,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.031",
@@ -1027,7 +1231,9 @@
     "expected": 46.77351412871982,
     "actual": 46.77351412871981,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.032",
@@ -1037,7 +1243,9 @@
     "expected": 23.38675706435991,
     "actual": 23.386757064359905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.033",
@@ -1047,7 +1255,9 @@
     "expected": 10000000.0,
     "actual": 9999999.999999996,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.034",
@@ -1057,7 +1267,9 @@
     "expected": 46.78,
     "actual": 46.77351412871981,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.035",
@@ -1067,7 +1279,9 @@
     "expected": 29.512092266663856,
     "actual": 29.51209226666385,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.036",
@@ -1077,7 +1291,9 @@
     "expected": 14.756046133331928,
     "actual": 14.756046133331925,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.037",
@@ -1087,7 +1303,9 @@
     "expected": 415.2726538879248,
     "actual": 415.2726538879249,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.038",
@@ -1097,7 +1315,9 @@
     "expected": 207.6363269439624,
     "actual": 207.63632694396244,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.039",
@@ -1107,7 +1327,9 @@
     "expected": 192.7524913190936,
     "actual": 192.75249131909368,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.040",
@@ -1117,7 +1339,9 @@
     "expected": 96.3762456595468,
     "actual": 96.37624565954684,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.041",
@@ -1127,7 +1351,9 @@
     "expected": 89.4677811357749,
     "actual": 89.46778113577491,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.042",
@@ -1137,7 +1363,9 @@
     "expected": 44.73389056788745,
     "actual": 44.73389056788746,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.043",
@@ -1147,7 +1375,9 @@
     "expected": 41.52726538879248,
     "actual": 41.51451800405685,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.044",
@@ -1157,7 +1387,9 @@
     "expected": 20.76363269439624,
     "actual": 20.757259002028427,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.045",
@@ -1167,7 +1399,9 @@
     "expected": 10000000.0,
     "actual": 10000000.00000001,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.046",
@@ -1177,7 +1411,9 @@
     "expected": 41.52,
     "actual": 41.51451800405685,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.047",
@@ -1187,7 +1423,9 @@
     "expected": 26.193890037214896,
     "actual": 26.193890037214885,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.048",
@@ -1197,7 +1435,9 @@
     "expected": 13.096945018607448,
     "actual": 13.096945018607443,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.049",
@@ -1207,7 +1447,9 @@
     "expected": 526.4211545407671,
     "actual": 526.421154540767,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.050",
@@ -1217,7 +1459,9 @@
     "expected": 263.21057727038357,
     "actual": 263.2105772703835,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.051",
@@ -1227,7 +1471,9 @@
     "expected": 244.34305526939718,
     "actual": 244.34305526939715,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.052",
@@ -1237,7 +1483,9 @@
     "expected": 122.17152763469859,
     "actual": 122.17152763469858,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.053",
@@ -1247,7 +1495,9 @@
     "expected": 113.4139996909264,
     "actual": 113.41399969092637,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.054",
@@ -1257,7 +1507,9 @@
     "expected": 56.7069998454632,
     "actual": 56.70699984546319,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.055",
@@ -1267,7 +1519,9 @@
     "expected": 52.642115454076716,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.056",
@@ -1277,7 +1531,9 @@
     "expected": 26.321057727038358,
     "actual": 26.312978104015905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.057",
@@ -1287,7 +1543,9 @@
     "expected": 10000000.0,
     "actual": 9999999.999999993,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.058",
@@ -1297,7 +1555,9 @@
     "expected": 52.63,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.059",
@@ -1307,7 +1567,9 @@
     "expected": 33.204733579750695,
     "actual": 33.204733579750695,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.060",
@@ -1317,7 +1579,9 @@
     "expected": 16.602366789875347,
     "actual": 16.602366789875347,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-1"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-1",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.061",
@@ -1327,7 +1591,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.062",
@@ -1337,7 +1603,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.063",
@@ -1347,7 +1615,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.064",
@@ -1357,7 +1627,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.065",
@@ -1367,7 +1639,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.066",
@@ -1377,7 +1651,9 @@
     "expected": 1.0696103757250688,
     "actual": 1.0696103757250688,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.067",
@@ -1387,7 +1663,9 @@
     "expected": 1.148698354997035,
     "actual": 1.148698354997035,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.068",
@@ -1397,7 +1675,9 @@
     "expected": 1.1913578981670916,
     "actual": 1.1913578981670916,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.069",
@@ -1407,7 +1687,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.070",
@@ -1417,7 +1699,9 @@
     "expected": 1.0696103757250688,
     "actual": 1.0696103757250688,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.071",
@@ -1427,7 +1711,9 @@
     "expected": 1.148698354997035,
     "actual": 1.148698354997035,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.072",
@@ -1437,7 +1723,9 @@
     "expected": 1.1913578981670916,
     "actual": 1.1913578981670916,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.073",
@@ -1447,7 +1735,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.074",
@@ -1457,7 +1747,9 @@
     "expected": 1.0877573059372772,
     "actual": 1.0877573059372772,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.075",
@@ -1467,7 +1759,9 @@
     "expected": 1.189207115002721,
     "actual": 1.189207115002721,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.076",
@@ -1477,7 +1771,9 @@
     "expected": 1.2446659545769567,
     "actual": 1.2446659545769567,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.077",
@@ -1487,7 +1783,9 @@
     "expected": 1.0,
     "actual": 1.0,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.078",
@@ -1497,7 +1795,9 @@
     "expected": 1.0226558723087618,
     "actual": 1.0226558723087618,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.079",
@@ -1507,7 +1807,9 @@
     "expected": 1.118033988749895,
     "actual": 1.118033988749895,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.080",
@@ -1517,7 +1819,9 @@
     "expected": 1.170173659660358,
     "actual": 1.170173659660358,
     "unit": "factor",
-    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses."
+    "source": "DNV-RP-C203 (Oct 2011), Sec. 2.4 and Table 2-1. Vorpahl et al. (2013), OC4 Table 2.2 thicknesses.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.081",
@@ -1527,7 +1831,9 @@
     "expected": 536.1051756525973,
     "actual": 536.1051756525972,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.082",
@@ -1537,7 +1843,9 @@
     "expected": 268.05258782629863,
     "actual": 268.0525878262986,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.083",
@@ -1547,7 +1855,9 @@
     "expected": 301.4740949178864,
     "actual": 301.4740949178864,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.084",
@@ -1557,7 +1867,9 @@
     "expected": 150.7370474589432,
     "actual": 150.7370474589432,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.085",
@@ -1567,7 +1879,9 @@
     "expected": 169.53134204668532,
     "actual": 169.51182515314008,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.086",
@@ -1577,7 +1891,9 @@
     "expected": 84.76567102334266,
     "actual": 84.75591257657004,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.087",
@@ -1587,7 +1903,9 @@
     "expected": 1000000.0,
     "actual": 999999.9999999999,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.088",
@@ -1597,7 +1915,9 @@
     "expected": 106.95473105661604,
     "actual": 106.95473105661608,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.089",
@@ -1607,7 +1927,9 @@
     "expected": 53.47736552830802,
     "actual": 53.47736552830804,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.090",
@@ -1617,7 +1939,9 @@
     "expected": 106.97,
     "actual": 106.95473105661608,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.091",
@@ -1627,7 +1951,9 @@
     "expected": 67.48387308707571,
     "actual": 67.48387308707572,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.092",
@@ -1637,7 +1963,9 @@
     "expected": 33.741936543537854,
     "actual": 33.74193654353786,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.093",
@@ -1647,7 +1975,9 @@
     "expected": 387.2576449216172,
     "actual": 387.25764492161704,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.094",
@@ -1657,7 +1987,9 @@
     "expected": 193.6288224608086,
     "actual": 193.62882246080852,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.095",
@@ -1667,7 +1999,9 @@
     "expected": 179.74907603993609,
     "actual": 179.74907603993597,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.096",
@@ -1677,7 +2011,9 @@
     "expected": 89.87453801996804,
     "actual": 89.87453801996799,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.097",
@@ -1687,7 +2023,9 @@
     "expected": 83.43213041991817,
     "actual": 83.40651974086629,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.098",
@@ -1697,7 +2035,9 @@
     "expected": 41.71606520995908,
     "actual": 41.70325987043314,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.099",
@@ -1707,7 +2047,9 @@
     "expected": 1000000.0,
     "actual": 999999.9999999984,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.100",
@@ -1717,7 +2059,9 @@
     "expected": 52.625956208031816,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.101",
@@ -1727,7 +2071,9 @@
     "expected": 26.312978104015908,
     "actual": 26.312978104015905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.102",
@@ -1737,7 +2083,9 @@
     "expected": 52.63,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.103",
@@ -1747,7 +2095,9 @@
     "expected": 33.204733579750695,
     "actual": 33.204733579750695,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.104",
@@ -1757,7 +2107,9 @@
     "expected": 16.602366789875347,
     "actual": 16.602366789875347,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.105",
@@ -1767,7 +2119,9 @@
     "expected": 344.0857338265133,
     "actual": 344.0857338265132,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.106",
@@ -1777,7 +2131,9 @@
     "expected": 172.04286691325666,
     "actual": 172.0428669132566,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.107",
@@ -1787,7 +2143,9 @@
     "expected": 159.71044999346032,
     "actual": 159.71044999346026,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.108",
@@ -1797,7 +2155,9 @@
     "expected": 79.85522499673016,
     "actual": 79.85522499673013,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.109",
@@ -1807,7 +2167,9 @@
     "expected": 74.13102413009175,
     "actual": 74.13102413009173,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.110",
@@ -1817,7 +2179,9 @@
     "expected": 37.06551206504587,
     "actual": 37.065512065045866,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.111",
@@ -1827,7 +2191,9 @@
     "expected": 1000000.0,
     "actual": 999999.9999999988,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.112",
@@ -1837,7 +2203,9 @@
     "expected": 46.77351412871982,
     "actual": 46.77351412871981,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.113",
@@ -1847,7 +2215,9 @@
     "expected": 23.38675706435991,
     "actual": 23.386757064359905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.114",
@@ -1857,7 +2227,9 @@
     "expected": 46.78,
     "actual": 46.77351412871981,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.115",
@@ -1867,7 +2239,9 @@
     "expected": 29.512092266663856,
     "actual": 29.51209226666385,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.116",
@@ -1877,7 +2251,9 @@
     "expected": 14.756046133331928,
     "actual": 14.756046133331925,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.117",
@@ -1887,7 +2263,9 @@
     "expected": 305.4921113215513,
     "actual": 305.4921113215513,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.118",
@@ -1897,7 +2275,9 @@
     "expected": 152.74605566077565,
     "actual": 152.74605566077565,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.119",
@@ -1907,7 +2287,9 @@
     "expected": 141.79687726669047,
     "actual": 141.79687726669044,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.120",
@@ -1917,7 +2299,9 @@
     "expected": 70.89843863334524,
     "actual": 70.89843863334522,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.121",
@@ -1927,7 +2311,9 @@
     "expected": 65.81628021622322,
     "actual": 65.79607697293403,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.122",
@@ -1937,7 +2323,9 @@
     "expected": 32.90814010811161,
     "actual": 32.898038486467016,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.123",
@@ -1947,7 +2335,9 @@
     "expected": 1000000.0,
     "actual": 1000000.0,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.124",
@@ -1957,7 +2347,9 @@
     "expected": 41.51451800405687,
     "actual": 41.51451800405685,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.125",
@@ -1967,7 +2359,9 @@
     "expected": 20.757259002028434,
     "actual": 20.757259002028427,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.126",
@@ -1977,7 +2371,9 @@
     "expected": 41.52,
     "actual": 41.51451800405685,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.127",
@@ -1987,7 +2383,9 @@
     "expected": 26.193890037214896,
     "actual": 26.193890037214885,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.128",
@@ -1997,7 +2395,9 @@
     "expected": 13.096945018607448,
     "actual": 13.096945018607443,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.129",
@@ -2007,7 +2407,9 @@
     "expected": 387.2576449216172,
     "actual": 387.25764492161704,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.130",
@@ -2017,7 +2419,9 @@
     "expected": 193.6288224608086,
     "actual": 193.62882246080852,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.131",
@@ -2027,7 +2431,9 @@
     "expected": 179.74907603993609,
     "actual": 179.74907603993597,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.132",
@@ -2037,7 +2443,9 @@
     "expected": 89.87453801996804,
     "actual": 89.87453801996799,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.133",
@@ -2047,7 +2455,9 @@
     "expected": 83.43213041991817,
     "actual": 83.40651974086629,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.134",
@@ -2057,7 +2467,9 @@
     "expected": 41.71606520995908,
     "actual": 41.70325987043314,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.135",
@@ -2067,7 +2479,9 @@
     "expected": 1000000.0,
     "actual": 999999.9999999984,
     "unit": "cycles",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.136",
@@ -2077,7 +2491,9 @@
     "expected": 52.625956208031816,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.137",
@@ -2087,7 +2503,9 @@
     "expected": 26.312978104015908,
     "actual": 26.312978104015905,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.138",
@@ -2097,7 +2515,9 @@
     "expected": 52.63,
     "actual": 52.62595620803181,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.139",
@@ -2107,7 +2527,9 @@
     "expected": 33.204733579750695,
     "actual": 33.204733579750695,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.140",
@@ -2117,7 +2539,9 @@
     "expected": 16.602366789875347,
     "actual": 16.602366789875347,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-2"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-2",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.141",
@@ -2127,7 +2551,9 @@
     "expected": 648.6344335482383,
     "actual": 648.6344335482383,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.142",
@@ -2137,7 +2563,9 @@
     "expected": 324.3172167741192,
     "actual": 324.3172167741192,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.143",
@@ -2147,7 +2575,9 @@
     "expected": 301.0694343854253,
     "actual": 301.0694343854253,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.144",
@@ -2157,7 +2587,9 @@
     "expected": 150.53471719271266,
     "actual": 150.53471719271266,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.145",
@@ -2167,7 +2599,9 @@
     "expected": 139.74405247855054,
     "actual": 139.74405247855054,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.146",
@@ -2177,7 +2611,9 @@
     "expected": 69.87202623927527,
     "actual": 69.87202623927527,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.147",
@@ -2187,7 +2623,9 @@
     "expected": 64.86344335482384,
     "actual": 64.86344335482383,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.148",
@@ -2197,7 +2635,9 @@
     "expected": 32.43172167741192,
     "actual": 32.431721677411915,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.149",
@@ -2207,7 +2647,9 @@
     "expected": 30.106943438542533,
     "actual": 30.10694343854253,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.150",
@@ -2217,7 +2659,9 @@
     "expected": 15.053471719271267,
     "actual": 15.053471719271265,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.151",
@@ -2227,7 +2671,9 @@
     "expected": 365.03401339160433,
     "actual": 365.03401339160416,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.152",
@@ -2237,7 +2683,9 @@
     "expected": 182.51700669580217,
     "actual": 182.51700669580208,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.153",
@@ -2247,7 +2695,9 @@
     "expected": 169.43378004473283,
     "actual": 169.43378004473277,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.154",
@@ -2257,7 +2707,9 @@
     "expected": 84.71689002236641,
     "actual": 84.71689002236639,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.155",
@@ -2267,7 +2719,9 @@
     "expected": 78.64419414924356,
     "actual": 78.64419414924353,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.156",
@@ -2277,7 +2731,9 @@
     "expected": 39.32209707462178,
     "actual": 39.322097074621766,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.157",
@@ -2287,7 +2743,9 @@
     "expected": 36.50340133916043,
     "actual": 36.50340133916042,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.158",
@@ -2297,7 +2755,9 @@
     "expected": 18.251700669580217,
     "actual": 18.25170066958021,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.159",
@@ -2307,7 +2767,9 @@
     "expected": 16.943378004473285,
     "actual": 16.943378004473274,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.160",
@@ -2317,7 +2779,9 @@
     "expected": 8.471689002236642,
     "actual": 8.471689002236637,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.161",
@@ -2327,7 +2791,9 @@
     "expected": 324.3396173493492,
     "actual": 324.33961734934906,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.162",
@@ -2337,7 +2803,9 @@
     "expected": 162.1698086746746,
     "actual": 162.16980867467453,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.163",
@@ -2347,7 +2815,9 @@
     "expected": 150.5451146186981,
     "actual": 150.54511461869805,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.164",
@@ -2357,7 +2827,9 @@
     "expected": 75.27255730934905,
     "actual": 75.27255730934903,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.165",
@@ -2367,7 +2839,9 @@
     "expected": 69.8768522969105,
     "actual": 69.87685229691047,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.166",
@@ -2377,7 +2851,9 @@
     "expected": 34.93842614845525,
     "actual": 34.938426148455235,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.167",
@@ -2387,7 +2863,9 @@
     "expected": 32.433961734934925,
     "actual": 32.43396173493491,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.168",
@@ -2397,7 +2875,9 @@
     "expected": 16.216980867467463,
     "actual": 16.216980867467456,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.169",
@@ -2407,7 +2887,9 @@
     "expected": 15.05451146186981,
     "actual": 15.054511461869804,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.170",
@@ -2417,7 +2899,9 @@
     "expected": 7.527255730934905,
     "actual": 7.527255730934902,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.171",
@@ -2427,7 +2911,9 @@
     "expected": 287.96077473887397,
     "actual": 287.96077473887397,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.172",
@@ -2437,7 +2923,9 @@
     "expected": 143.98038736943698,
     "actual": 143.98038736943698,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.173",
@@ -2447,7 +2935,9 @@
     "expected": 133.65955165464422,
     "actual": 133.65955165464425,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.174",
@@ -2457,7 +2947,9 @@
     "expected": 66.82977582732211,
     "actual": 66.82977582732212,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.175",
@@ -2467,7 +2959,9 @@
     "expected": 62.039268246588705,
     "actual": 62.039268246588705,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.176",
@@ -2477,7 +2971,9 @@
     "expected": 31.019634123294352,
     "actual": 31.019634123294352,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.177",
@@ -2487,7 +2983,9 @@
     "expected": 28.796077473887397,
     "actual": 28.7960774738874,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.178",
@@ -2497,7 +2995,9 @@
     "expected": 14.398038736943699,
     "actual": 14.3980387369437,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.179",
@@ -2507,7 +3007,9 @@
     "expected": 13.365955165464422,
     "actual": 13.365955165464424,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.180",
@@ -2517,7 +3019,9 @@
     "expected": 6.682977582732211,
     "actual": 6.682977582732212,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.181",
@@ -2527,7 +3031,9 @@
     "expected": 365.03401339160433,
     "actual": 365.03401339160416,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.182",
@@ -2537,7 +3043,9 @@
     "expected": 182.51700669580217,
     "actual": 182.51700669580208,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.183",
@@ -2547,7 +3055,9 @@
     "expected": 169.43378004473283,
     "actual": 169.43378004473277,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.184",
@@ -2557,7 +3067,9 @@
     "expected": 84.71689002236641,
     "actual": 84.71689002236639,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.185",
@@ -2567,7 +3079,9 @@
     "expected": 78.64419414924356,
     "actual": 78.64419414924353,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.186",
@@ -2577,7 +3091,9 @@
     "expected": 39.32209707462178,
     "actual": 39.322097074621766,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.187",
@@ -2587,7 +3103,9 @@
     "expected": 36.50340133916043,
     "actual": 36.50340133916042,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.188",
@@ -2597,7 +3115,9 @@
     "expected": 18.251700669580217,
     "actual": 18.25170066958021,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.189",
@@ -2607,7 +3127,9 @@
     "expected": 16.943378004473285,
     "actual": 16.943378004473274,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.190",
@@ -2617,7 +3139,9 @@
     "expected": 8.471689002236642,
     "actual": 8.471689002236637,
     "unit": "MPa",
-    "source": "DNV-RP-C203 (Oct 2011), Table 2-3"
+    "source": "DNV-RP-C203 (Oct 2011), Table 2-3",
+    "tolerance": 1e-11,
+    "check_type": "derived"
   },
   {
     "id": "2.191",
@@ -2627,7 +3151,9 @@
     "expected": 4.578860652884177,
     "actual": 4.5788606528841775,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.192",
@@ -2637,7 +3163,9 @@
     "expected": 3.002493027995796,
     "actual": 3.002493027995796,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.193",
@@ -2647,7 +3175,9 @@
     "expected": 5.728609008404146,
     "actual": 5.728609008404147,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.194",
@@ -2657,7 +3187,9 @@
     "expected": 2.876956122123244,
     "actual": 2.876956122123244,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.195",
@@ -2667,7 +3199,9 @@
     "expected": 1.4702898933550212,
     "actual": 1.4702898933550215,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (1). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.196",
@@ -2677,7 +3211,9 @@
     "expected": 2.36237356243537,
     "actual": 2.36237356243537,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (2). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.197",
@@ -2687,7 +3223,9 @@
     "expected": 2.110912336840249,
     "actual": 2.110912336840249,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (3). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.198",
@@ -2697,7 +3235,9 @@
     "expected": 2.876956122123244,
     "actual": 2.876956122123244,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (4). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.199",
@@ -2707,7 +3247,9 @@
     "expected": 2.2891229872823207,
     "actual": 2.289122987282321,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (12). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (12). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.200",
@@ -2717,7 +3259,9 @@
     "expected": 1.3499724694187503,
     "actual": 1.3499724694187503,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (13). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (13). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.201",
@@ -2727,7 +3271,9 @@
     "expected": 1.997801017367823,
     "actual": 1.9978010173678227,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (14). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (14). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.202",
@@ -2737,7 +3283,9 @@
     "expected": 2.373274964824566,
     "actual": 2.3732749648245663,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (15). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (15). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.203",
@@ -2747,7 +3295,9 @@
     "expected": 1.5880380896345732,
     "actual": 1.5880380896345725,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (20). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (20). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.204",
@@ -2757,7 +3307,9 @@
     "expected": 1.6055545445218649,
     "actual": 1.6055545445218646,
     "unit": "SCF",
-    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (21). OC4 members 4 and 37."
+    "source": "DNV-RP-C203 (Oct 2011), App. B, Eq. (21). OC4 members 4 and 37.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "2.205",
@@ -2767,7 +3319,9 @@
     "expected": 22.35,
     "actual": 21.012453787545578,
     "unit": "SCF",
-    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.206",
@@ -2777,7 +3331,9 @@
     "expected": 19.87,
     "actual": 21.012453787545578,
     "unit": "SCF",
-    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8",
+    "tolerance": 1e-11,
+    "check_type": "experiment"
   },
   {
     "id": "2.207",
@@ -2787,7 +3343,9 @@
     "expected": 3.16,
     "actual": 3.1394018634900416,
     "unit": "SCF",
-    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.208",
@@ -2797,7 +3355,9 @@
     "expected": 2.53,
     "actual": 3.1394018634900416,
     "unit": "SCF",
-    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8",
+    "tolerance": 1e-11,
+    "check_type": "experiment"
   },
   {
     "id": "2.209",
@@ -2807,7 +3367,9 @@
     "expected": 22.35,
     "actual": null,
     "unit": "SCF",
-    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8"
+    "source": "Materials 14 (2021) 4220, Sec. 3.1 and Table 8",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "2.210",
@@ -2817,7 +3379,9 @@
     "expected": null,
     "actual": null,
     "unit": "SCF",
-    "source": "Efthymiou (1988), SCF formulae, Egham"
+    "source": "Efthymiou (1988), SCF formulae, Egham",
+    "tolerance": 1e-11,
+    "check_type": "gap"
   },
   {
     "id": "3.001",
@@ -2827,7 +3391,9 @@
     "expected": 76.50417834592376,
     "actual": 76.50417834592379,
     "unit": "m",
-    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q22(a). DNV-RP-C205 (Oct 2010), 3.2.2.3."
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q22(a). DNV-RP-C205 (Oct 2010), 3.2.2.3.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.002",
@@ -2837,7 +3403,9 @@
     "expected": 121.23690665891132,
     "actual": 121.23690665891134,
     "unit": "m",
-    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2A. DNV-RP-C205 (Oct 2010), 3.2.2.3."
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2A. DNV-RP-C205 (Oct 2010), 3.2.2.3.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.003",
@@ -2847,7 +3415,9 @@
     "expected": 64.18847322012932,
     "actual": 64.18847322012932,
     "unit": "m",
-    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2B. DNV-RP-C205 (Oct 2010), 3.2.2.3."
+    "source": "Apsley, Hydraulics 3, Examples (Waves), Autumn 2025, Q2B. DNV-RP-C205 (Oct 2010), 3.2.2.3.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.004",
@@ -2857,7 +3427,9 @@
     "expected": 0.2116217061160781,
     "actual": 0.2116217061160781,
     "unit": "m",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m)."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m).",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.005",
@@ -2867,7 +3439,9 @@
     "expected": 3.211621706116078,
     "actual": 3.211621706116078,
     "unit": "m",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m)."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m).",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.006",
@@ -2877,7 +3451,9 @@
     "expected": 1.96876807041658,
     "actual": 1.96876807041658,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.007",
@@ -2887,7 +3463,9 @@
     "expected": 1.8182213904755915,
     "actual": 1.8182213904755915,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.008",
@@ -2897,7 +3475,9 @@
     "expected": 1.0358300459060388,
     "actual": 1.0358300459060392,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.009",
@@ -2907,7 +3487,9 @@
     "expected": 0.6008811656489426,
     "actual": 0.6008811656489428,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.010",
@@ -2917,7 +3499,9 @@
     "expected": 0.48941654543259727,
     "actual": 0.48941654543259744,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.011",
@@ -2927,7 +3511,9 @@
     "expected": 0.4809543607069084,
     "actual": 0.4809543607069085,
     "unit": "m/s",
-    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels."
+    "source": "DNV-RP-C205 (Oct 2010), 3.2.3 and Table 3-1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a inputs only (H=6 m, T=10 s, d=50 m). OC4 levels.",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.012",
@@ -2937,7 +3523,9 @@
     "expected": 16370.512683977198,
     "actual": 16370.5126839772,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.013",
@@ -2947,7 +3535,9 @@
     "expected": 29387.250813827475,
     "actual": 29387.25081382748,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.014",
@@ -2957,7 +3547,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-09,
+    "check_type": "derived"
   },
   {
     "id": "3.015",
@@ -2967,7 +3559,9 @@
     "expected": 23151.40106068133,
     "actual": 23151.40106068134,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.016",
@@ -2977,7 +3571,9 @@
     "expected": 41559.848661774595,
     "actual": 41559.84866177461,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.017",
@@ -2987,7 +3583,9 @@
     "expected": 16149.757140867185,
     "actual": 16149.757140867185,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.018",
@@ -2997,7 +3595,9 @@
     "expected": -16149.757140867185,
     "actual": -16149.75714086719,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.019",
@@ -3007,7 +3607,9 @@
     "expected": 6294.303658011401,
     "actual": 6294.303658011402,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.020",
@@ -3017,7 +3619,9 @@
     "expected": -6294.303658011401,
     "actual": -6294.3036580114,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-11,
+    "check_type": "equation"
   },
   {
     "id": "3.021",
@@ -3027,7 +3631,9 @@
     "expected": 0.0,
     "actual": 6.713165486561975e-13,
     "unit": "N",
-    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a"
+    "source": "DNV-RP-C205 (Oct 2010), 6.1.2 and 6.2.1. Popko et al., NREL/CP-5000-54124, Table 2 LC 2.3a",
+    "tolerance": 1e-09,
+    "check_type": "derived"
   },
   {
     "id": "4.001",
@@ -3037,7 +3643,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.002",
@@ -3047,7 +3655,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.003",
@@ -3057,7 +3667,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.004",
@@ -3067,7 +3679,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.005",
@@ -3077,7 +3691,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.006",
@@ -3087,7 +3703,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533589,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.007",
@@ -3097,7 +3715,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.008",
@@ -3107,7 +3727,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.009",
@@ -3117,7 +3739,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.010",
@@ -3127,7 +3751,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.011",
@@ -3137,7 +3763,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.012",
@@ -3147,7 +3775,9 @@
     "expected": 3339.12,
     "actual": 3339.1000000000004,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.013",
@@ -3157,7 +3787,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.014",
@@ -3167,7 +3799,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.015",
@@ -3177,7 +3811,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.016",
@@ -3187,7 +3823,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.017",
@@ -3197,7 +3835,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.018",
@@ -3207,7 +3847,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.019",
@@ -3217,7 +3859,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.020",
@@ -3227,7 +3871,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.021",
@@ -3237,7 +3883,9 @@
     "expected": -21.901560813557875,
     "actual": -21.90156081355787,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.022",
@@ -3247,7 +3895,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.023",
@@ -3257,7 +3907,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.024",
@@ -3267,7 +3919,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.025",
@@ -3277,7 +3931,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.026",
@@ -3287,7 +3943,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.027",
@@ -3297,7 +3955,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.028",
@@ -3307,7 +3967,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798646,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.029",
@@ -3317,7 +3979,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.030",
@@ -3327,7 +3991,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.031",
@@ -3337,7 +4003,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.032",
@@ -3347,7 +4015,9 @@
     "expected": -21.901560813557875,
     "actual": -21.90156081355787,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.033",
@@ -3357,7 +4027,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.034",
@@ -3367,7 +4039,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SubDyn to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.035",
@@ -3377,7 +4051,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.036",
@@ -3387,7 +4063,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.037",
@@ -3397,7 +4075,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.038",
@@ -3407,7 +4087,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.039",
@@ -3417,7 +4099,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.040",
@@ -3427,7 +4111,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533589,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.041",
@@ -3437,7 +4123,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.042",
@@ -3447,7 +4135,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.043",
@@ -3457,7 +4147,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.044",
@@ -3467,7 +4159,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.045",
@@ -3477,7 +4171,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.046",
@@ -3487,7 +4183,9 @@
     "expected": 3339.12,
     "actual": 3339.1000000000004,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.047",
@@ -3497,7 +4195,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.048",
@@ -3507,7 +4207,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.049",
@@ -3517,7 +4219,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.050",
@@ -3527,7 +4231,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.051",
@@ -3537,7 +4243,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.052",
@@ -3547,7 +4255,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533588,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.053",
@@ -3557,7 +4267,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.054",
@@ -3567,7 +4279,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.055",
@@ -3577,7 +4291,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.056",
@@ -3587,7 +4303,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.057",
@@ -3597,7 +4315,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.058",
@@ -3607,7 +4327,9 @@
     "expected": 3339.12,
     "actual": 3339.1,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.059",
@@ -3617,7 +4339,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.060",
@@ -3627,7 +4351,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.061",
@@ -3637,7 +4363,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.062",
@@ -3647,7 +4375,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.063",
@@ -3657,7 +4387,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798646,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.064",
@@ -3667,7 +4399,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533589,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.065",
@@ -3677,7 +4411,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.066",
@@ -3687,7 +4423,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.067",
@@ -3697,7 +4435,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.068",
@@ -3707,7 +4447,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.069",
@@ -3717,7 +4459,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / SACS to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.070",
@@ -3727,7 +4471,9 @@
     "expected": 3339.12,
     "actual": 3339.1000000000004,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.071",
@@ -3737,7 +4483,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.072",
@@ -3747,7 +4495,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.073",
@@ -3757,7 +4507,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.074",
@@ -3767,7 +4519,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.075",
@@ -3777,7 +4531,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.076",
@@ -3787,7 +4543,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.077",
@@ -3797,7 +4555,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.078",
@@ -3807,7 +4567,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.079",
@@ -3817,7 +4579,9 @@
     "expected": -21.901560813557875,
     "actual": -21.90156081355787,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.080",
@@ -3827,7 +4591,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.081",
@@ -3837,7 +4603,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.082",
@@ -3847,7 +4615,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.083",
@@ -3857,7 +4627,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.084",
@@ -3867,7 +4639,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.085",
@@ -3877,7 +4651,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.086",
@@ -3887,7 +4663,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.087",
@@ -3897,7 +4675,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533589,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.088",
@@ -3907,7 +4687,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.089",
@@ -3917,7 +4699,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.090",
@@ -3927,7 +4711,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.091",
@@ -3937,7 +4723,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.092",
@@ -3947,7 +4735,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.093",
@@ -3957,7 +4747,9 @@
     "expected": 3339.12,
     "actual": 3339.1000000000004,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.094",
@@ -3967,7 +4759,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.095",
@@ -3977,7 +4771,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.096",
@@ -3987,7 +4783,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.097",
@@ -3997,7 +4795,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.098",
@@ -4007,7 +4807,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798646,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.099",
@@ -4017,7 +4819,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.100",
@@ -4027,7 +4831,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.101",
@@ -4037,7 +4843,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.102",
@@ -4047,7 +4855,9 @@
     "expected": -21.901560813557875,
     "actual": -21.90156081355787,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.103",
@@ -4057,7 +4867,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.104",
@@ -4067,7 +4879,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / Sesam to OrcaFlex",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.105",
@@ -4077,7 +4891,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.106",
@@ -4087,7 +4903,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.107",
@@ -4097,7 +4915,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.108",
@@ -4107,7 +4927,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.109",
@@ -4117,7 +4939,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798646,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.110",
@@ -4127,7 +4951,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.111",
@@ -4137,7 +4963,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.112",
@@ -4147,7 +4975,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.113",
@@ -4157,7 +4987,9 @@
     "expected": -21.901560813557875,
     "actual": -21.90156081355787,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.114",
@@ -4167,7 +4999,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.115",
@@ -4177,7 +5011,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SubDyn",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.116",
@@ -4187,7 +5023,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.117",
@@ -4197,7 +5035,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.118",
@@ -4207,7 +5047,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.119",
@@ -4217,7 +5059,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.120",
@@ -4227,7 +5071,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.121",
@@ -4237,7 +5083,9 @@
     "expected": 673882.734682156,
     "actual": 673881.9493533589,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.122",
@@ -4247,7 +5095,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.123",
@@ -4257,7 +5107,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.124",
@@ -4267,7 +5119,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901530981639283,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.125",
@@ -4277,7 +5131,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.126",
@@ -4287,7 +5143,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to SACS",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.127",
@@ -4297,7 +5155,9 @@
     "expected": 3339.12,
     "actual": 3339.1000000000004,
     "unit": "kg/m3",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / GRUP 5",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.128",
@@ -4307,7 +5167,9 @@
     "expected": 64.0,
     "actual": 64.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.129",
@@ -4317,7 +5179,9 @@
     "expected": 112.0,
     "actual": 112.0,
     "unit": "count",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.130",
@@ -4327,7 +5191,9 @@
     "expected": 893.5997871407181,
     "actual": 893.5997871407183,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.131",
@@ -4337,7 +5203,9 @@
     "expected": 1954.6929425087706,
     "actual": 1954.6929425087708,
     "unit": "m2",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.132",
@@ -4347,7 +5215,9 @@
     "expected": 851008.932879864,
     "actual": 851008.9328798638,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.133",
@@ -4357,7 +5227,9 @@
     "expected": 673882.734682156,
     "actual": 673882.7346821553,
     "unit": "kg",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.134",
@@ -4367,7 +5239,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.135",
@@ -4377,7 +5251,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.136",
@@ -4387,7 +5263,9 @@
     "expected": -21.901560813557875,
     "actual": -21.901560813557875,
     "unit": "m",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 1e-11,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.137",
@@ -4397,7 +5275,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.138",
@@ -4407,7 +5287,9 @@
     "expected": 0.0,
     "actual": 0.0,
     "unit": "mm",
-    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam"
+    "source": "OpenFAST r-test OC4 SubDyn, revision dd5feaa / OrcaFlex to Sesam",
+    "tolerance": 0,
+    "check_type": "converter comparison"
   },
   {
     "id": "4.139",
@@ -4417,7 +5299,9 @@
     "expected": 673883.0,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3"
+    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "4.140",
@@ -4427,7 +5311,9 @@
     "expected": 673881.0,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3"
+    "source": "Ren et al., Engineering Structures 249 (2021) 113308, Table 3",
+    "tolerance": 1e-11,
+    "check_type": "published"
   },
   {
     "id": "4.141",
@@ -4437,6 +5323,8 @@
     "expected": null,
     "actual": 673882.7346821559,
     "unit": "kg",
-    "source": "NREL/TP-5000-56404 (unconfirmed)"
+    "source": "NREL/TP-5000-56404 (unconfirmed)",
+    "tolerance": 1e-11,
+    "check_type": "gap"
   }
 ]

@@ -4,7 +4,8 @@
     'click_try_audit', 'click_member_diff', 'click_pdf_download',
     'click_showcase', 'click_copy_email', 'click_copy_template',
     'click_cgtrader', 'click_github_oss', 'click_contact_email',
-    'mesh_check_local_file', 'mesh_check_copy_report'
+    'mesh_check_local_file', 'mesh_check_copy_report',
+    'click_request_audit', 'click_pro_pilot', 'mesh_check_error', 'mesh_check_download_report'
   ]);
   const members = new Set(['M104', 'M82', 'M106']);
   const ossRepos = new Set(['fastfarm-preflight', 'hydrodyn-check', 'agent-mesh-preflight']);
@@ -19,16 +20,28 @@
     return {};
   };
 
+  const sources = new Set(['hn','reddit','x','email','readme','cgtrader','github']);
+  const values = new URLSearchParams(location.search).getAll('src');
+  let src = values.length === 1 && sources.has(values[0]) ? values[0] : undefined;
+  try {
+    if (src) sessionStorage.setItem('calverk.source', src);
+    else if (!values.length) {
+      const stored = sessionStorage.getItem('calverk.source');
+      if (sources.has(stored)) src = stored;
+    } else sessionStorage.removeItem('calverk.source');
+  } catch { /* Storage is optional. Keep only the valid page value. */ }
+  const attributed = data => src ? {...data, src} : data;
   const local = location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
   const stub = local && Array.isArray(window.__calverkEvents) ? window.__calverkEvents : null;
   let deliver = stub ? (name, data) => stub.push({name, data}) : () => {};
   window.calverkTrack = (name, data) => {
-    if (events.has(name)) deliver(name, props(name, data));
+    if (events.has(name)) deliver(name, attributed(props(name, data)));
   };
 
   document.addEventListener('click', event => {
     const link = event.target.closest?.('a[href]');
     const tagged = event.target.closest?.('[data-analytics]');
+    if (link?.getAttribute('aria-current') === 'page') return;
     if (link) {
       const href = link.getAttribute('href') || '';
       if (/^https:\/\/www\.cgtrader\.com\//i.test(href)) {
@@ -48,13 +61,7 @@
     if (tagged) window.calverkTrack(tagged.dataset.analytics);
   }, true);
 
-  // Only the real public site can activate transmission. Local/file tests never load a tracker.
-  if (local || location.protocol !== 'https:' || location.hostname !== 'calverk.com') return;
   const {provider, endpoint, websiteId} = ANALYTICS;
-  if (provider !== 'umami' || !endpoint || !websiteId) return;
-  let scriptUrl;
-  try { scriptUrl = new URL(endpoint); } catch { return; }
-  if (scriptUrl.protocol !== 'https:' || scriptUrl.username || scriptUrl.password || scriptUrl.search || scriptUrl.hash) return;
   const paths = new Set([
     '/','/index.html',
     '/assets/','/assets/index.html',
@@ -64,17 +71,26 @@
     '/pro/','/pro/index.html',
     '/contact/','/contact/index.html'
   ]);
-  if (!paths.has(location.pathname)) return;
+  const path = location.pathname;
+  if (!paths.has(path)) return;
   // Only fixed page paths and allowlisted business events can enter the analytics payload.
   window.calverkBeforeSend = (type, payload) => {
     if (type !== 'event' || (payload.name && !events.has(payload.name))) return false;
-    const clean = {website: websiteId, hostname: 'calverk.com', url: location.pathname};
+    const clean = {website: websiteId, hostname: 'calverk.com', url: path};
     if (payload.name) {
       clean.name = payload.name;
-      clean.data = props(payload.name, payload.data);
+      clean.data = attributed(props(payload.name, payload.data));
     }
+    if (!payload.name && src) clean.data = {src};
     return clean;
   };
+  if (stub) stub.push({name: 'pageview', data: attributed({})});
+  // Only the real public site can activate transmission. Local/file tests never load a tracker.
+  if (local || location.protocol !== 'https:' || location.hostname !== 'calverk.com') return;
+  if (provider !== 'umami' || !endpoint || !websiteId) return;
+  let scriptUrl;
+  try { scriptUrl = new URL(endpoint); } catch { return; }
+  if (scriptUrl.protocol !== 'https:' || scriptUrl.username || scriptUrl.password || scriptUrl.search || scriptUrl.hash) return;
   const queued = [];
   deliver = (name, data) => { if (queued.length < 50) queued.push([name, data]); };
   const script = document.createElement('script');

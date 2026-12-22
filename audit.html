@@ -1,12 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-
 <meta name="referrer" content="no-referrer">
-<script defer src="status.js"></script>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self' https://cloud.umami.is/script.js; style-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://gateway.umami.is https://cloud.umami.is">
+<script defer src="status.js"></script>
+<script defer src="viewer-scroll.js"></script>
+<title>Sample revision audit | Calverk</title>
+<meta name="description" content="Inspect three predefined, synthetic changes to a public OC4 model. Download a sample audit.">
+<meta property="og:title" content="Sample revision audit | Calverk">
+<meta property="og:description" content="Inspect three predefined, synthetic changes to a public OC4 model. Download a sample audit.">
+<meta property="og:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta property="og:image:alt" content="Eight-leg offshore platform at blue hour">
+<meta property="og:site_name" content="Calverk">
+<meta property="og:url" content="https://calverk.com/audit.html">
+<meta property="og:type" content="website">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:title" content="Sample revision audit | Calverk">
+<meta name="twitter:description" content="Inspect three predefined, synthetic changes to a public OC4 model. Download a sample audit.">
+<meta name="twitter:image" content="https://calverk.com/assets/media/hero-social.jpg">
+<meta name="twitter:image:alt" content="Eight-leg offshore platform at blue hour">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calverk | Sample revision audit</title>
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/mark.png">
 <link rel="stylesheet" href="legacy.css">
@@ -14,23 +31,7 @@
 <script defer src="assets/lib/three.js"></script>
 <script defer src="viewer.js"></script>
 <script defer src="audit.js"></script>
-<meta name="description" content="Inspect 3 synthetic changes in a public OC4 structural model and download the sample revision audit PDF.">
 <link rel="canonical" href="https://calverk.com/audit.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Calverk">
-<meta property="og:title" content="Calverk | Sample revision audit">
-<meta property="og:description" content="Inspect 3 synthetic changes in a public OC4 structural model and download the sample revision audit PDF.">
-<meta property="og:url" content="https://calverk.com/audit.html">
-<meta property="og:image" content="https://calverk.com/assets/media/hero-social.jpg">
-<meta property="og:image:alt" content="Eight-leg drilling and production platform at blue hour">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="750">
-<meta property="og:image:type" content="image/jpeg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Calverk | Sample revision audit">
-<meta name="twitter:description" content="Inspect 3 synthetic changes in a public OC4 structural model and download the sample revision audit PDF.">
-<meta name="twitter:image" content="https://calverk.com/assets/media/hero-social.jpg">
-<meta name="twitter:image:alt" content="Eight-leg drilling and production platform at blue hour">
 <link rel="describedby" href="llms.txt">
 <link rel="alternate" type="text/markdown" href="audit.md">
 <script type="application/ld+json">{
@@ -49,7 +50,8 @@
   }
 }</script>
 <script defer src="analytics.js"></script>
+<link rel="stylesheet" href="polish.css">
 </head>
-<body class="audit" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/index.html">3D Assets</a><a href="tools/index.html">Open-Source Tools</a><a href="contact/index.html">Contact</a></nav></header><nav class="sub" aria-label="Demo"><a aria-current="page" class="" href="audit.html">Sample revision audit</a><a class="" href="showcase.html" data-analytics="click_showcase">3D platform showcase</a></nav><main><section><h1>Sample revision audit</h1><p>3 synthetic changes in a public structural model (OC4).</p></section>
-<figure><canvas id="world" tabindex="0" aria-label="Drag to orbit, scroll or pinch to zoom. Home resets the view."></canvas><div id="loading" role="status">Loading 3D model…</div><div id="error" role="alert" hidden></div><button id="retry" hidden>Retry</button></figure><aside><div class="row"><h2>Rev A → Rev B</h2><button id="reset">Reset view</button></div>
-<div class="changes"><button data-member="104" aria-pressed="false"><b>M104</b><span>Upper leg diameter<br><strong>1,200 → 1,400 mm</strong></span></button><button data-member="82" aria-pressed="false"><b>M82</b><span>Brace diameter<br><strong>800 → 900 mm</strong></span></button><button data-member="106" aria-pressed="false"><b>M106</b><span>Sleeve length<br><strong>0 → 2,000 mm</strong></span></button></div><a download href="assets/docs/Calverk_OC4_Audit.pdf" data-analytics="click_pdf_download">Download sample report (PDF) ↓</a></aside></main><footer><a class="" href="benchmarks.html">Next: Evidence →</a><a class="primary" href="contact.html">Request an audit →</a></footer></body></html>
+<body class="audit" id="ui"><header class="site-header"><a class="brand" href="index.html" aria-label="Calverk home"><img src="assets/mark.svg" width="31" height="31" alt="">Calverk</a><nav aria-label="Main navigation"><a href="assets/">3D Assets</a><a href="tools/">Open-Source Tools</a><a href="contact/">Contact</a></nav></header><nav class="sub" aria-label="Demo"><span aria-current="page">Sample revision audit</span><a class="" href="showcase.html" data-analytics="click_showcase">3D platform showcase</a></nav><main><section><h1>Sample revision audit</h1><p>3 synthetic changes in a public structural model (OC4). Illustrative viewer. Changes are predefined.</p></section>
+<figure><canvas id="world" tabindex="0" aria-label="Drag to orbit, scroll or pinch to zoom. Home resets the view."></canvas><button type="button" hidden id="orbit-toggle" aria-pressed="false">Tap to orbit</button><div id="loading" role="status">Loading 3D model…</div><div id="error" role="alert" hidden></div><button id="retry" hidden>Retry</button></figure><aside><div class="row"><h2>Rev A → Rev B</h2><button id="reset">Reset view</button></div>
+<div class="changes"><button data-member="104" aria-pressed="false"><b>M104</b><span>Upper leg diameter<br><strong>1,200 → 1,400 mm</strong></span></button><button data-member="82" aria-pressed="false"><b>M82</b><span>Brace outer diameter<br><strong>800 → 900 mm</strong></span></button><button data-member="106" aria-pressed="false"><b>M106</b><span>Sleeve length<br><strong>0 → 2,000 mm</strong></span></button></div><a download href="assets/docs/Calverk_OC4_Audit.pdf" data-analytics="click_pdf_download">Download sample report (PDF) ↓</a></aside></main><footer><a class="" href="benchmarks.html">Next: Evidence →</a><a class="primary" href="contact/#audit" data-analytics="click_request_audit">Request an audit →</a><details class="privacy"><summary>Privacy</summary><p>Optional analytics sends anonymous page and result status only — never file names, geometry, or raw referrers. Page activity includes selected clicks and a fixed source code when supplied.</p></details></footer></body></html>

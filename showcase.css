@@ -7,7 +7,7 @@
 :scope{margin:0;color:#fff;background:#091528;font:14px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;user-select:none;-webkit-user-select:none}
 #scene,#back,#scene:after{position:absolute;inset:0;overflow:hidden}
 :scope{--edge:clamp(24px,3.6vw,76px);--glass:rgba(8,17,29,.68)}
-#scene{cursor:grab;touch-action:none;isolation:isolate}
+#scene{cursor:grab;touch-action:pan-y;isolation:isolate}
 #scene:active{cursor:grabbing}
 :scope[data-mode="2"] #scene{cursor:default}
 #back{background:center/cover;filter:blur(42px) brightness(.78);inset:-55px}
@@ -101,7 +101,7 @@ nav {width:auto;margin:0;gap:2px;}
 nav button, #layers button, #details button, #play {box-shadow:none;border:0;line-height:1.25;}
 #details button {border:1px solid #ffffff30;}
 #layers {gap:0;}
-#back {cursor:inherit;touch-action:none;}
+#back {cursor:inherit;touch-action:pan-y;}
 button:focus-visible, input:focus-visible {outline:1px solid #ffe4b7;outline-offset:3px;box-shadow:none;}
 #orbit input, #split input {min-height:30px;}
 #progress {pointer-events:none;}
